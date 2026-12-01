@@ -2,7 +2,7 @@
 
 Updated: 2 December 2026 (Malaysia time)
 
-**Collection:** 14 distinct reel references supplied as links and extracted from two screenshots. Thirteen reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 15 distinct reel references supplied as links and extracted from two screenshots. Fourteen reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -36,8 +36,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R12 | [Blender automation skills](https://www.instagram.com/reel/DgYFqZWIfTB/) | 3D assets and agent workflow | Caption and strong repository match reviewed; local integration untested | Evaluating Blender automation for props, characters and environments |
 | R13 | [Video-to-animation with RGB MoCap](https://www.instagram.com/reel/DgXpJlVRiAB/) | Motion capture and animation | Caption and strong repository match reviewed; hardware and commercial-use limits recorded | Evaluating humanoid animation production from video |
 | R14 | [Buildify procedural buildings in Blender](https://www.instagram.com/reel/DgZWxwjRQCy/) | Procedural environment art | Reel caption and creator's tool page reviewed; project integration untested | Prototyping modular buildings for the crossroad map |
+| R15 | [OpenGame playable-game workflow](https://www.instagram.com/reel/DgYX_9vqaF1/) | Agent workflow and game prototyping | Reel caption, linked repository and workflow documentation reviewed; integration untested | Browser prototypes and focused game-development checklists |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R14 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R15 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -221,10 +222,28 @@ Review Reference 01 from https://www.instagram.com/reel/DgXt0VCB8yW/ and apply t
 
 **Status:** Relevant environment-production candidate. Source review completed; exact version, setup, export validation and project performance remain untested. No game changes implemented.
 
+## R15 — OpenGame playable-game workflow
+
+**Source:** [Reel](https://www.instagram.com/reel/DgYX_9vqaF1/) · Creator: `who.is.json` · Supplied directly and reviewed on 2 December 2026.
+
+**Review scope:** The exact reel page and visible caption were inspected, followed by the linked repository, setup guide and game workflow documentation. The full video was not analyzed. No installation or execution was performed.
+
+**Observed:** The creator promotes an open-source agent skill for building, remixing and publishing playable games from prompts. The caption explicitly links [nexu-io/opengame](https://github.com/nexu-io/opengame), confirming the project identity.
+
+**Primary sources checked:** The repository documents editable HTML5/Three.js templates and a workflow combining game creation, validation, simulation and browser playtests. Codex is an explicitly supported setup target. The repository lists an Apache-2.0 code license; check individual asset terms before reuse.
+
+**Setup requirements:** The [source setup guide](https://github.com/nexu-io/opengame/blob/main/docs/opengame-setup.md) specifies Git, Git LFS, npm and Node.js 22.18 or later, a local agent with stdio MCP support, and Chrome/Chromium for automated playtests. Installing skill instructions alone does not install Studio or connect MCP. Optional media generation and hosting can require provider credentials or accounts and incur service charges.
+
+**Fit to our game:** The [detailed game workflow](https://github.com/nexu-io/opengame/blob/main/skills/openmotion-game/SKILL.md) describes new single-player browser-game authoring. Although the README advertises Unity/Unreal support, the inspected sources do not establish a native Unity/Quest build, XR input or four-player arena integration. Verify any such integration separately.
+
+**Proposed Codex use:** Evaluate it for a small standalone prototype of one gameplay idea, or adapt its concise design, implementation and playtest sequence to the existing project. Define the core action, win/loss conditions and observable checks before choosing a template. Record template provenance, actual changes and tests performed. Bring a successful design into the main game through its own engine workflow and validate it on the target headset.
+
+**Status:** Reviewed prototyping and workflow candidate. Local setup, Codex connection, generated output and suitability for the main game remain untested. No game changes implemented.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09/R14 for environment work, R07 for enemy performance, R12 for Blender asset production, R13 for video-based animation, and R01/R02/R03/R10 for tool or workflow evaluation.
+2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09/R14 for environment work, R07 for enemy performance, R12 for Blender asset production, R13 for video-based animation, and R01/R02/R03/R10/R15 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes.
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
