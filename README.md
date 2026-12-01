@@ -1,0 +1,24 @@
+# Tmk Gaming
+
+Game-development reel references and practical notes for future Codex work on Zombie 1 and other game projects.
+
+## Start here
+
+- [Game reel reference guide](docs/references/game-reels.md) — all 13 saved reels, source links, review status and proposed applications.
+- [Codex instructions](AGENTS.md) — how to select useful references, validate them and keep the collection current.
+
+## What is covered
+
+The collection covers spell effects and combat feedback, modular environments, rendering and enemy performance, Blender asset production, music, animation and development workflows.
+
+Twelve reel pages were accessible during review; one screenshot-derived URL remains unresolved. Most entries are based on captions or creator explanations, with primary repositories checked where noted. The guide distinguishes reviewed candidates from tested or implemented changes.
+
+## Using the references
+
+For a game task, read the relevant guide entries and the actual game's project instructions. Select ideas that fit its engine, hardware and approved design, then turn them into focused tasks with observable acceptance criteria. Record what was adopted and how it was verified in the target project's normal notes.
+
+This repository currently stores references and development guidance. No game implementation was added as part of this collection.
+
+## Adding more reels
+
+Add each new source to the guide with its URL, creator when known, review scope, useful idea, proposed application and status. Deduplicate by reel ID and keep unresolved sources clearly marked.
