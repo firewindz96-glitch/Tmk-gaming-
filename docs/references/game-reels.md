@@ -1,8 +1,8 @@
 # Game Reel References
 
-Updated: 1 December 2026 (Malaysia time)
+Updated: 2 December 2026 (Malaysia time)
 
-**Collection:** 13 distinct reel references: the original link, 10 extracted from two screenshots and two more links supplied directly. Twelve reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 14 distinct reel references supplied as links and extracted from two screenshots. Thirteen reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -35,8 +35,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R11 | [Spell impact and polish](https://www.instagram.com/reel/Deff1_AtlFi/) | Combat feel and VFX | Page and short caption verified; visual breakdown pending | Polishing anticipation, impact and recovery |
 | R12 | [Blender automation skills](https://www.instagram.com/reel/DgYFqZWIfTB/) | 3D assets and agent workflow | Caption and strong repository match reviewed; local integration untested | Evaluating Blender automation for props, characters and environments |
 | R13 | [Video-to-animation with RGB MoCap](https://www.instagram.com/reel/DgXpJlVRiAB/) | Motion capture and animation | Caption and strong repository match reviewed; hardware and commercial-use limits recorded | Evaluating humanoid animation production from video |
+| R14 | [Buildify procedural buildings in Blender](https://www.instagram.com/reel/DgZWxwjRQCy/) | Procedural environment art | Reel caption and creator's tool page reviewed; project integration untested | Prototyping modular buildings for the crossroad map |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12 and R13 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R14 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -204,10 +205,26 @@ Review Reference 01 from https://www.instagram.com/reel/DgXt0VCB8yW/ and apply t
 
 **Status:** Relevant animation-production research candidate. Primary documentation reviewed; commercial-use suitability, actual hardware performance and character import validation remain unresolved. No installation or capture performed.
 
+## R14 — Buildify procedural buildings in Blender
+
+**Source:** [Reel](https://www.instagram.com/reel/DgZWxwjRQCy/) · Creator: `creative.3d.art` · Supplied directly and reviewed on 2 December 2026.
+
+**Review scope:** The exact reel page and visible caption were inspected. The full video was not analyzed, and the tool was not installed or tested.
+
+**Observed:** The creator presents Buildify as a Blender Geometry Nodes tool for generating and customizing buildings, promoting it as a way to speed up architectural modeling.
+
+**Primary source checked:** [Buildify 1.0 by Pavel Oliva](https://paveloliva.gumroad.com/l/buildify) is a strong name-and-purpose match. Its creator describes a modular Geometry Nodes library that assembles buildings from supplied building modules. The reel does not provide a download link or confirm the version.
+
+**Compatibility and assets:** The creator's page targets Blender 3.2; compatibility with our installed Blender version needs testing. The demonstration asset kits are not included. The page permits commercial project use but excludes selling the node graph or its derivatives. Check the terms of any separately sourced building modules.
+
+**Proposed Codex use:** Evaluate it for the crossroad map by generating one building from modules that match the approved environment style. Treat this as a development-time asset workflow. Verify scale, materials, UVs and the actual export/import path into the game, then check collision, level of detail, draw calls and memory on the target Quest device. Compare modular reuse with R05 and surface variation with R09. Expand to more buildings only after the prototype imports correctly and meets the project's performance needs.
+
+**Status:** Relevant environment-production candidate. Source review completed; exact version, setup, export validation and project performance remain untested. No game changes implemented.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09 for environment work, R07 for enemy performance, R12 for Blender asset production, R13 for video-based animation, and R01/R02/R03/R10 for tool or workflow evaluation.
+2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09/R14 for environment work, R07 for enemy performance, R12 for Blender asset production, R13 for video-based animation, and R01/R02/R03/R10 for tool or workflow evaluation.
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
