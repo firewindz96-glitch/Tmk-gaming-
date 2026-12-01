@@ -2,7 +2,7 @@
 
 Updated: 2 December 2026 (Malaysia time)
 
-**Collection:** 15 distinct reel references supplied as links and extracted from two screenshots. Fourteen reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 16 distinct reel references supplied as links and extracted from two screenshots. Fifteen reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -37,8 +37,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R13 | [Video-to-animation with RGB MoCap](https://www.instagram.com/reel/DgXpJlVRiAB/) | Motion capture and animation | Caption and strong repository match reviewed; hardware and commercial-use limits recorded | Evaluating humanoid animation production from video |
 | R14 | [Buildify procedural buildings in Blender](https://www.instagram.com/reel/DgZWxwjRQCy/) | Procedural environment art | Reel caption and creator's tool page reviewed; project integration untested | Prototyping modular buildings for the crossroad map |
 | R15 | [OpenGame playable-game workflow](https://www.instagram.com/reel/DgYX_9vqaF1/) | Agent workflow and game prototyping | Reel caption, linked repository and workflow documentation reviewed; integration untested | Browser prototypes and focused game-development checklists |
+| R16 | [Four Blender environment and atmosphere lessons](https://www.instagram.com/reel/DfFUstConIH/) | Landscape, sky, space and volumetrics | Reel cards and four tutorial transcripts reviewed; basic independent sky/fog study completed | Environment layout, lighting and atmosphere studies |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R15 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R16 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -240,10 +241,26 @@ Review Reference 01 from https://www.instagram.com/reel/DgXt0VCB8yW/ and apply t
 
 **Status:** Reviewed prototyping and workflow candidate. Local setup, Codex connection, generated output and suitability for the main game remain untested. No game changes implemented.
 
+## R16 — Four Blender environment and atmosphere lessons
+
+**Source:** [Instagram reel](https://www.instagram.com/reel/DfFUstConIH/) · Creator: `picsbymind` · Supplied as a direct link.
+
+**Reviewed:** 2 December 2026. All four recommendation cards were visually inspected. The original tutorial titles and creators were verified on YouTube, and their complete on-page transcripts were read. The full videos were not visually inspected step by step.
+
+**Learning notes:** [Blender environment and atmosphere workflows](../blender/reel-16-environments-and-atmosphere.md).
+
+The reel recommends That3dGuy's large-scale castle environment, Cgslav's sky workflow, WillUrquhart3D's space-scene tutorial and Nico Linde's volumetrics lesson. The linked notes preserve all four exact source URLs, distinguish tutorial observations from our proposed game applications, and record the relevant version and camera limitations.
+
+**Proposed use:** Consult for environment layout and detail, sky/light consistency, and controlled haze or ground fog. Space-scene ideas are optional background/cinematic references. Adapt effects to the actual game engine and hardware before adoption.
+
+**Validation:** A separate sky-and-fog foundation study rendered successfully in Blender 4.3.2/Cycles. It used Nishita sky and a bounded, noise-masked Principled Volume. Cgslav's Blender 5 multiple-scattering sky and the other complete workflows were not reproduced.
+
+**Status:** Tutorial transcripts reviewed; independent foundation study completed; game integration remains proposed.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09/R14 for environment work, R07 for enemy performance, R12 for Blender asset production, R13 for video-based animation, and R01/R02/R03/R10/R15 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes.
+2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09/R14 for environment work, R07 for enemy performance, R12 for Blender asset production, R13 for video-based animation, and R01/R02/R03/R10/R15 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
@@ -252,7 +269,7 @@ Review Reference 01 from https://www.instagram.com/reel/DgXt0VCB8yW/ and apply t
 
 ## Repository layout and reuse
 
-This guide is stored at `docs/references/game-reels.md`, linked from the root [README](../../README.md). The root [AGENTS.md](../../AGENTS.md) tells Codex how to consult, evaluate and extend this collection.
+This guide is stored at `docs/references/game-reels.md`, linked from the root [README](../../README.md). The root [AGENTS.md](../../AGENTS.md) tells Codex how to consult, evaluate and extend this collection. The [R16 Blender learning notes](../blender/reel-16-environments-and-atmosphere.md) contain the four tutorial summaries, practical workflow, foundation-test results and proposed game adaptations.
 
 To reuse the collection in another game repository, adapt the location to that project's established documentation layout. Read and preserve the target project's existing instructions, then add a link to this collection and guidance such as the following:
 
