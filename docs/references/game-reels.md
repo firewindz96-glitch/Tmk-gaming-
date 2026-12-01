@@ -1,0 +1,236 @@
+# Game Reel References
+
+Updated: 1 December 2026 (Malaysia time)
+
+**Collection:** 13 distinct reel references: the original link, 10 extracted from two screenshots and two more links supplied directly. Twelve reel pages were accessible during review. One screenshot-derived link remains unresolved.
+
+**Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
+
+This repository begins as game-development reference storage. The collection records reviewed sources and proposed applications; saving it does not implement changes in a game.
+
+## Standing instruction from the user
+
+Use this conversation to collect reels that may help build the game. Assess each reference and incorporate useful, compatible ideas into the Codex instructions we prepare. The user's wording was: "RMB to apply to our codex if useful."
+
+For every useful reference, retain its source, the relevant idea, a proposed application, any concrete compatibility limits, and its implementation status. A reviewed reference or prepared instruction is not evidence that game code has been changed.
+
+## Project context
+
+Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development workflow in which Ava turns informal ideas into clear, consolidated instructions for Codex. Treat these as prior plans. The reference repository was inspected and was empty before this collection was added. The actual game source, engine version, current implementation and development hardware were not inspected during this review; Codex should verify them in the target game project before integration.
+
+## Reference index
+
+| ID | Reference | Category | Review status | When to consult |
+| --- | --- | --- | --- | --- |
+| R01 | [AI tools for game development](https://www.instagram.com/reel/DgXt0VCB8yW/) | Workflow, music, animation | Caption and named primary repositories reviewed | Development workflow, soundtrack or humanoid animation work |
+| R02 | [Five game-development programs](https://www.instagram.com/reel/Dc1Bi44y6C1/) | Tools | Page and caption verified; complete video list pending | Selecting asset-production tools |
+| R03 | [Five AI development skills](https://www.instagram.com/reel/DgLNfetg8lp/) | Coding and design workflow | Page and caption verified; exact repositories pending | Improving engineering, UI or review workflows |
+| R04 | [Layered stylized effects](https://www.instagram.com/reel/DdevHBXtAE7/) | Materials and VFX | Page and creator's explanation verified | Elemental spells, enemy telegraphs and impact effects |
+| R05 | [Instancing a modular street](https://www.instagram.com/reel/DgKyOvAIYG6/) | Rendering performance | Page and creator's explanation verified | Optimizing repeated buildings and props |
+| R06 | [Unresolved screenshot reference](https://www.instagram.com/reel/Dfe6DRWulgf/) | Unknown | Transcription retained; page unavailable | Resolve the original link before deriving requirements |
+| R07 | [Large enemy crowds in Unreal](https://www.instagram.com/reel/DfjNMnVTHKO/) | Enemy performance | Page and caption verified; implementation details pending | Profiling enemy simulation and rendering |
+| R08 | [Earth-spell feedback upgrades](https://www.instagram.com/reel/De8b2CcJatN/) | Combat feel and VFX | Page and creator's upgrade list verified | Adding readable feedback to spells and boss attacks |
+| R09 | [Vertex-painted modular environments](https://www.instagram.com/reel/DgInYB7xLL9/) | Environment art | Page and creator's explanation verified | Adding grime and variation to repeated street assets |
+| R10 | [A game-development skills collection](https://www.instagram.com/reel/DfZGREyvPUX/) | Agent workflow and art direction | Page and caption verified; exact repository pending | Evaluating game-development checklists and asset consistency |
+| R11 | [Spell impact and polish](https://www.instagram.com/reel/Deff1_AtlFi/) | Combat feel and VFX | Page and short caption verified; visual breakdown pending | Polishing anticipation, impact and recovery |
+| R12 | [Blender automation skills](https://www.instagram.com/reel/DgYFqZWIfTB/) | 3D assets and agent workflow | Caption and strong repository match reviewed; local integration untested | Evaluating Blender automation for props, characters and environments |
+| R13 | [Video-to-animation with RGB MoCap](https://www.instagram.com/reel/DgXpJlVRiAB/) | Motion capture and animation | Caption and strong repository match reviewed; hardware and commercial-use limits recorded | Evaluating humanoid animation production from video |
+
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12 and R13 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+
+## Reference 01 — AI tools for game development
+
+**Source:** [Instagram reel by cindiezhu](https://www.instagram.com/reel/DgXt0VCB8yW/)
+
+**Reviewed:** 1 December 2026. The Instagram caption and visible playback were inspected; the projects below were researched separately using their own repositories.
+
+**Status:** Reviewed. Useful workflow ideas selected for Codex handoffs; music and animation tools retained as candidates for the relevant development stage. No tools installed and no game code modified.
+
+The caption names Godot MCP, Unreal Claude, ACE-Step 1.5, NVIDIA MotionBricks and Claude Code Game Studios. It does not include repository URLs. The links below are independently researched matches; "Godot MCP" in particular is a generic name used by several projects, so its exact match to the creator's intended repository is unconfirmed.
+
+### Decisions for the prior Unity/Quest plan
+
+| Reference | Verified purpose | Proposed application | Decision |
+| --- | --- | --- | --- |
+| [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | A Claude Code template with design, implementation, review and testing workflows, including Unity guidance. | Adapt concise briefs, asset specifications and evidence-based verification to our existing Codex tasks. | Use selected workflow ideas. Its Claude configuration is not a verified native Codex integration. |
+| [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Local music generation and editing. Its API supports audio export, including WAV. | Try creating horror background music, menu tracks or boss music on the development computer, then import selected audio into the game. | Candidate for the soundtrack stage. |
+| [NVIDIA MotionBricks](https://github.com/NVlabs/motionbricks) | Generates skeletal motion between recent and target poses. | Explore humanoid enemy movement and transitions in a separate animation prototype. | Research later; integration and headset performance remain unverified. |
+| [Godot MCP — Coding-Solo candidate](https://github.com/Coding-Solo/godot-mcp) | Lets an MCP client interact with Godot, run projects and inspect debug output. | Reuse the run-and-inspect feedback-loop idea with the project's actual engine tools. | Engine integration applies to Godot projects. |
+| [UnrealClaude](https://github.com/Natfii/UnrealClaude) | Unreal Engine editor integration with an MCP bridge for other coding agents. | Relevant if the actual project uses Unreal. | Engine integration applies to Unreal projects. |
+
+The Game Studios README says its Unity/Godot/Unreal route has not received the same practical validation as its browser-game route. Adapt its useful workflow concepts selectively; validate changes in our own project. [Source](https://github.com/Donchitos/Claude-Code-Game-Studios#engines)
+
+### Asset-production details worth retaining
+
+**Music:** Evaluate the machine and chosen ACE-Step model before setup. The proposed approach is to generate audio during development and ship reviewed audio assets. Check the result's musical fit, loop seams, levels and the rights to any input material. The repository is MIT licensed; that does not by itself establish rights to somebody else's reference recording. [Repository](https://github.com/ACE-Music/ACE-Step-1.5) · [Audio API](https://github.com/ACE-Music/ACE-Step-1.5/blob/main/docs/en/API.md)
+
+**Animation:** NVIDIA's supplied MotionBricks runtime requires an NVIDIA GPU through TensorRT. Its code, models and sample motions have separate licenses; bundled sample BVH/CSV motions are for evaluation and testing. Do not treat those sample clips as cleared commercial game assets. A possible offline baking/retargeting pipeline is a proposal, not a verified export workflow. Check our actual rigs, export path and frame cost before adoption. [Runtime and licenses](https://github.com/NVlabs/motionbricks)
+
+### Ready-to-paste Codex instruction for R01
+
+Review Reference 01 from https://www.instagram.com/reel/DgXt0VCB8yW/ and apply the useful parts to the existing game workflow.
+
+1. Read the project's existing instructions and inspect its engine, engine version, target hardware, current systems and available editor tools. Use the actual repository as the source of truth.
+2. For the next relevant feature, make the task concrete: intended player experience, exact behaviour, required assets and observable acceptance criteria. Implement a focused change, run it, inspect errors and visuals, then report the result and any unverified behaviour.
+3. Consider the concise design, asset-specification and QA ideas in Donchitos/Claude-Code-Game-Studios. Adapt only what helps this project. Preserve the existing project workflow and configuration.
+4. When soundtrack work is needed, evaluate ACE-Music/ACE-Step-1.5 as an optional offline asset-production tool. Check local hardware, generate a small sample, review audio quality and loop suitability, and retain source/version and asset provenance for anything adopted.
+5. When improving humanoid animation, evaluate NVlabs/motionbricks in a separate prototype. Confirm rig compatibility, the export/retargeting path and asset terms. Measure performance on the target device before proposing runtime integration.
+6. Use Godot- or Unreal-specific integrations only when they match the project's actual engine. Record the selected references and decisions in the project's existing reference notes or backlog.
+7. Report what was applied, why it helped, how it was checked and what remains a candidate. Keep reviewed ideas, prepared tasks and implemented changes distinguishable.
+
+## R02 — Five game-development programs
+
+**Source:** [Reel](https://www.instagram.com/reel/Dc1Bi44y6C1/) · Creator: `nomoremicrotransationsstudios` · Screenshot A, 8:04 PM.
+
+**Observed:** The caption introduces five development programs and explicitly mentions Blender and Godot. The other three programs were not verified from the video.
+
+**Proposed Codex use:** Consult when choosing a tool for a specific asset-production job. For the earlier Blender workflow, identify the actual modeling, texturing or animation need first. Evaluate each tool against the existing engine and export requirements; complete the missing video breakdown before treating this as a five-tool recommendation.
+
+**Status:** Saved for tool evaluation; no installation performed.
+
+## R03 — Five AI development skills
+
+**Source:** [Reel](https://www.instagram.com/reel/DgLNfetg8lp/) · Creator: `aimortal.ig` · Screenshot A, 8:06 PM. The resolved ID uses lowercase `l` after `8`.
+
+**Observed:** The creator names Hallmark, Cloudflare's Security Audit, Impeccable, Ponytail and Matt Pocock's Skills, describing design, security-review and engineering workflows. Exact source repositories and their claimed capabilities have not been independently verified.
+
+**Proposed Codex use:** Retain the names for targeted evaluation when design quality or engineering process is the actual task. Identify the correct maintainer, inspect the relevant instructions and check compatibility before adopting a skill. Extract a concise useful checklist when that is sufficient. Keep third-party promotional claims separate from verified capabilities.
+
+**Status:** Candidate references; repository identity and applicability checks pending.
+
+## R04 — Layered stylized effects
+
+**Source:** [Reel](https://www.instagram.com/reel/DdevHBXtAE7/) · Creator: `goodgood3d` · Screenshot A, 8:19 PM.
+
+**Observed:** The creator discusses noise/Voronoi textures, mapping transforms, effect layering, timing and color. Their performance observations describe their own workflow and have not been measured in our project.
+
+**Proposed Codex use:** Use the reference when defining elemental spell effects or enemy attack telegraphs. Specify anticipation, active impact and fade-out, plus adjustable colors, scale and lifetime. Rebuild the chosen effect in the actual engine's material/VFX system. Compare shader cost, transparent overdraw and readability on the target headset.
+
+**Status:** Relevant VFX reference; a specific effect and implementation remain to be selected.
+
+## R05 — Instancing a modular street
+
+**Source:** [Reel](https://www.instagram.com/reel/DgKyOvAIYG6/) · Creator: `gilad3d` · Screenshot B, November 27, 1:51 AM. The verified ID has uppercase `O` and uppercase `I`.
+
+**Observed:** The creator compares draw-call counts for repeated street geometry in Unreal and discusses shared meshes/materials, vertex-painted variants, merging and custom primitive data. These are measurements from the creator's scene; Quest performance remains unmeasured.
+
+**Proposed Codex use:** Apply the question to the crossroad environment: which repeated buildings, wall pieces and props can share assets efficiently? Record a baseline in the real render pipeline, compare appropriate batching/instancing methods, and measure CPU/GPU cost, memory and culling. Evaluate material variation alongside R09.
+
+**Status:** High-priority reference for environment optimization; no numeric performance promise adopted.
+
+## R06 — Unresolved screenshot reference
+
+**Best visual transcription:** [Dfe6DRWulgf](https://www.instagram.com/reel/Dfe6DRWulgf/) · Screenshot B, November 27, 1:53 AM.
+
+**Verification result:** Instagram displayed an unavailable-post message for this transcription. The ninth character could be lowercase `l` or uppercase `I`; the alternative visual reading is `Dfe6DRWuIgf`, which was not verified. The post could also be unavailable independently of transcription. Its subject and creator are unknown.
+
+**Codex handling:** Preserve this entry and its screenshot position. Obtain the original clickable link or video before deriving technical requirements. Do not invent a title, tool or implementation.
+
+**Status:** Saved; original URL confirmation required.
+
+## R07 — Large enemy crowds in Unreal
+
+**Source:** [Reel](https://www.instagram.com/reel/DfjNMnVTHKO/) · Creator: `callme_dixon` · Screenshot B, November 27, 1:56 AM. The verified ID ends with uppercase `O`.
+
+**Observed:** The caption describes the creator's Unreal example with 20,000 enemies at 60 FPS. The caption does not establish the technique, hardware or applicability to our game.
+
+**Proposed Codex use:** Revisit when enemy count becomes a measured bottleneck. Profile simulation, animation, rendering and spawning separately. Possible investigations include pooling, update budgets and distance-based detail; choose them from profiler evidence. Validate the actual gameplay enemy count and target device, including multiplayer behavior where relevant.
+
+**Status:** Performance research reference; full technique breakdown and project benchmarks pending.
+
+## R08 — Earth-spell feedback upgrades
+
+**Source:** [Reel](https://www.instagram.com/reel/De8b2CcJatN/) · Creator: `theabilityforge` · Screenshot B, November 27, 2:03 AM.
+
+**Observed:** The creator builds up an earth attack with spikes, ground cracks, impact feedback, enemy displacement, debris, trails and critical-hit feedback. The reference also uses screen shake and hit-stop.
+
+**Proposed Codex use:** Break a spell or boss attack into independently tunable feedback layers. Preserve the approved damage, cooldown and status-effect design. For our proposed VR implementation, keep head tracking user-driven and favor controller haptics, sound, weapon effects and enemy reactions. Any local impact pause must preserve multiplayer simulation and responsiveness. Evaluate effect readability and frame cost together.
+
+**Status:** Relevant combat-polish reference; proposed VR adaptations are our design choices, not claims made by the reel.
+
+## R09 — Vertex-painted modular environments
+
+**Source:** [Reel](https://www.instagram.com/reel/DgInYB7xLL9/) · Creator: `gilad3d` · Screenshot B, November 27, 2:05 AM. The verified ID uses uppercase `I` as its third character.
+
+**Observed:** The creator varies repeated brick surfaces using vertex-color-controlled material layers, including grime and weathering, in an Unreal example.
+
+**Proposed Codex use:** Use as art direction for varied, worn buildings around the crossroad. Choose a compatible variation method for the actual Unity/render-pipeline setup if that remains our engine. Compare its visual benefit against draw calls, mesh copies, material complexity and memory. Review this entry together with R05.
+
+**Status:** Relevant environment-art reference; implementation method pending project inspection.
+
+## R10 — A game-development skills collection
+
+**Source:** [Reel](https://www.instagram.com/reel/DfZGREyvPUX/) · Creator: `nick_saraev` · Screenshot B, November 27, 6:02 AM.
+
+**Observed:** The caption promotes a collection of 77 game-development skills and describes engine-aware assistance and consistent art direction. It does not provide an exact repository URL. Its identity has not been established, including whether it overlaps with R01.
+
+**Proposed Codex use:** Keep the reference for evaluating focused specialist checklists and a consistent art specification. Identify the exact repository before installation or attributing capabilities to a particular project. Reuse existing project guidance when it already covers the need.
+
+**Status:** Repository identification and compatibility review pending.
+
+## R11 — Spell impact and polish
+
+**Source:** [Reel](https://www.instagram.com/reel/Deff1_AtlFi/) · Creator: `vasilev.yegor` · Screenshot B, November 28, 7:44 PM. The verified ID includes an underscore after `Deff1` and lowercase `l` before `F`.
+
+**Observed:** The short caption identifies spell polish as the topic. The full visual sequence and individual techniques were not analyzed.
+
+**Proposed Codex use:** Revisit the video when polishing a specific spell. Describe the observed anticipation, impact, recovery, sound and feedback before implementing any change. Compare with R04 and R08, and retain the current gameplay rules.
+
+**Status:** Saved for a later visual breakdown.
+
+## R12 — Blender automation skills
+
+**Source:** [Reel](https://www.instagram.com/reel/DgYFqZWIfTB/) · Creator: `omar.xdev` · Supplied directly and reviewed on 1 December 2026.
+
+**Observed:** The creator promotes a GitHub collection of 94 Blender skills covering props, characters, environments, materials, lighting and cameras. The caption does not link the repository.
+
+**Independently checked source:** [arjun988/blender-skills](https://github.com/arjun988/blender-skills) is a strong match: its README lists 94 skills, Codex support through Blender MCP, and Unity/Unreal/Godot export guidance. The pack is MIT licensed. The match to the reel remains an inference. Its instructions rely on a running Blender/MCP setup; a finished game-ready asset from one sentence is not a result verified here.
+
+**Proposed Codex use:** Evaluate for the existing Blender asset-production direction: modular crossroad buildings, arena props, enemy models and scene assembly. Start with one concrete asset specification covering scale, origin, polygon budget, materials, collision needs, rigging where relevant and intended export format. Validate the imported result in the actual game engine and on the target device. Identify the correct repository and adapt only the compatible instructions before installation.
+
+**Status:** Relevant asset-workflow candidate. Codex support is documented by the repository; setup, individual skill review and project import validation remain untested.
+
+## R13 — Video-to-animation with RGB MoCap
+
+**Source:** [Reel](https://www.instagram.com/reel/DgXpJlVRiAB/) · Creator: `stefan_3d_ai` · Supplied directly and reviewed on 1 December 2026.
+
+**Observed:** The creator describes local video-based motion capture using RGB MoCap, including locomotion and acrobatic movement, and makes an 8 GB VRAM claim.
+
+**Independently checked source:** [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap) is a strong name-and-capability match, although the reel does not link it directly. Its documentation describes local Windows processing, contact editing, humanoid retargeting and FBX/BVH export. Our proposed Unity import remains untested.
+
+**Hardware and terms:** The [ExMR backend](https://github.com/twehrbein/ExMR) reports Linux testing at about 8 GB GPU memory; this does not establish a universal Windows RGB MoCap requirement. RGB MoCap's own code is MIT, while its [dependencies and models retain separate terms](https://github.com/toyxyz/toyxyz_RGBMocap/blob/main/THIRD_PARTY_NOTICES.md). ExMR documents educational, research and nonprofit-only code use. Record this as a research candidate; commercial-use suitability of the chosen backend and model pipeline must be resolved before adopting it for the arena business.
+
+**Proposed Codex use:** Evaluate as an offline source of humanoid movement for enemies or bosses, using footage we are entitled to process. Test one short motion, identify the supported skeleton and export path, retarget to the actual character, and inspect foot sliding, ground contact, root motion, looping and transitions. Validate the exported animation in the existing engine before expanding the pipeline. Keep animation generation separate from headset gameplay unless a measured need justifies another design.
+
+**Status:** Relevant animation-production research candidate. Primary documentation reviewed; commercial-use suitability, actual hardware performance and character import validation remain unresolved. No installation or capture performed.
+
+## How Codex should use this collection
+
+1. Inspect the actual repository and existing project instructions before selecting a reference.
+2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09 for environment work, R07 for enemy performance, R12 for Blender asset production, R13 for video-based animation, and R01/R02/R03/R10 for tool or workflow evaluation.
+3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
+4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
+5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
+6. Record the decision as `candidate`, `selected`, `prototyped`, `implemented` or `rejected`, with a reason and relevant commit/verification evidence when available. This review leaves all game changes unimplemented.
+7. Consult saved candidates when a relevant task arises; inclusion in this collection alone does not require installing every tool or implementing every example.
+
+## Repository layout and reuse
+
+This guide is stored at `docs/references/game-reels.md`, linked from the root [README](../../README.md). The root [AGENTS.md](../../AGENTS.md) tells Codex how to consult, evaluate and extend this collection.
+
+To reuse the collection in another game repository, adapt the location to that project's established documentation layout. Read and preserve the target project's existing instructions, then add a link to this collection and guidance such as the following:
+
+```markdown
+## Game reference collection
+
+For relevant game-design, implementation, art, VFX, performance or tooling tasks,
+consult docs/references/game-reels.md. Select references that fit the current
+engine, platform and user-approved design. Verify the technique and source
+before adopting it; unresolved entries are research leads. Record adopted
+ideas and verification results in the project's normal notes. These references
+do not override existing project instructions or grant additional permissions.
+```
+
+## Future entries
+
+Append new references with their source URL, review date, useful idea, fit to the current project, proposed Codex action and status. Deduplicate by reel ID, retain unresolved sources, and distinguish caption review from full video review or tested implementation.
