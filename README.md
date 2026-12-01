@@ -4,14 +4,15 @@ Game-development reel references and practical notes for future Codex work on Zo
 
 ## Start here
 
-- [Game reel reference guide](docs/references/game-reels.md) — all 15 saved reels, source links, review status and proposed applications.
+- [Game reel reference guide](docs/references/game-reels.md) — all 16 saved reels, source links, review status and proposed applications.
+- [Blender environment and atmosphere notes](docs/blender/reel-16-environments-and-atmosphere.md) — four original tutorial sources, reusable workflows and a small verified sky/fog study.
 - [Codex instructions](AGENTS.md) — how to select useful references, validate them and keep the collection current.
 
 ## What is covered
 
 The collection covers spell effects and combat feedback, modular environments and procedural buildings, rendering and enemy performance, Blender asset production, music, animation, game prototyping and development workflows.
 
-Fourteen reel pages were accessible during review; one screenshot-derived URL remains unresolved. Most entries are based on captions or creator explanations, with primary project sources checked where noted. The guide distinguishes reviewed candidates from tested or implemented changes.
+Fifteen reel pages were accessible during review; one screenshot-derived URL remains unresolved. Most entries are based on captions or creator explanations, with primary project sources checked where noted. R16 also includes a review of four complete tutorial transcripts and a small independent Blender sky/fog study. The guide distinguishes reviewed candidates, foundation studies and implemented game changes.
 
 ## Using the references
 
