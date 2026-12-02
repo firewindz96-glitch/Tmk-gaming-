@@ -2,7 +2,7 @@
 
 Updated: 3 December 2026 (Malaysia time)
 
-**Collection:** 18 distinct reel references supplied as links and extracted from two screenshots. Seventeen reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 19 distinct reel references supplied as links and extracted from two screenshots. Eighteen reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -40,8 +40,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R16 | [Four Blender environment and atmosphere lessons](https://www.instagram.com/reel/DfFUstConIH/) | Landscape, sky, space and volumetrics | Reel cards and four tutorial transcripts reviewed; basic independent sky/fog study completed | Environment layout, lighting and atmosphere studies |
 | R17 | [AI studio workflows and audio-driven facial animation](https://www.instagram.com/reel/Df75iENRMu5/) | Agent workflow, music and facial animation | Caption, selected video frames and primary project sources reviewed; integration untested | Development workflow and future speaking-character animation |
 | R18 | [MakeHuman bases for AI-assisted character creation](https://www.instagram.com/reel/DgbgvMXuNta/) | Humanoid models and Blender workflow | Caption, selected video frames and primary tool/export documentation reviewed; integration untested | Building and preparing humanoid character bases for the game |
+| R19 | [Editing animation arcs and spacing in Blender](https://www.instagram.com/reel/DeZqNW-TQlk/) | Character animation and motion polish | Caption, selected video frames and matching product documentation reviewed; integration untested | Polishing attack, jump and other character motions while preserving gameplay timing |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R18 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R19 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -323,10 +324,40 @@ Evaluate one humanoid zombie as a separate asset prototype:
 
 **Status:** Reviewed and saved as a candidate. Local setup, character generation and Unity/Quest integration remain untested.
 
+## R19 — Editing animation arcs and spacing in Blender
+
+**Source:** [Instagram reel](https://www.instagram.com/reel/DeZqNW-TQlk/) · Creator: `clubedeanimacao3d` · Supplied directly and reviewed on 3 December 2026.
+
+**Review scope:** The caption and selected video frames were inspected. The footage shows a character jumping between platforms, a curved motion path with frame points and ease controls, and a Graph Editor comparison. The publisher's product page and relevant Blender manual passages were checked. The full narration was not transcribed and the add-on was not tested.
+
+**Tool identity:** [AnimEasy's Editable Motion Paths 3D](https://animeasy.pro/sp/editable-3d-motion-paths/) is a strong match to the caption's tool name, `#animeasy` tag and displayed features. The reel does not supply a direct product URL; this is an independently researched match.
+
+### Useful idea and tool limits
+
+The publisher describes editing motion trajectories, spacing and acceleration/deceleration in the 3D View, with live updates and Graph Editor cooperation. The standalone listing names Blender 5.0, 5.1 and 5.2. It lists US$25 for a single purchase with one year of updates, separately from the full AnimEasy suite. Recheck compatibility, price and the supplied license when considering setup. [Product source](https://animeasy.pro/sp/editable-3d-motion-paths/)
+
+Blender's [native Motion Paths documentation](https://docs.blender.org/manual/en/latest/animation/motion_paths.html) describes visualizing object origins and bone joints over time, with points marking frames. At equal frame intervals, wider gaps indicate faster movement and closer gaps indicate slower movement. Direct manipulation of arcs and easing in this reference is an add-on feature to evaluate.
+
+The standalone product page does not establish an export workflow or compatibility with every rig, constraint and animation channel. Its editing and playback performance claims have not been reproduced here.
+
+### Proposed Codex application
+
+Use this reference when polishing an existing approved zombie or boss animation:
+
+1. Inspect the actual rig, clip, Blender version, root-motion strategy and game animation events. Duplicate the source action before experimenting.
+2. Choose a useful control or tracked point, such as a hand, foot or torso, and inspect its arc and frame spacing from several views.
+3. Adjust anticipation, acceleration, contact and recovery deliberately. Preserve the intended attack impact frame, foot/hand contacts and overall gameplay timing; review any intentional timing changes together with damage, sound and VFX events.
+4. Inspect the resulting animation data and export requirements. Where constraints or drivers must be converted, evaluate a bake on an export copy. Blender's [Bake Action documentation](https://docs.blender.org/manual/en/3.1/animation/actions.html) describes recording evaluated motion into keyframes; choose settings appropriate to the installed version and rig.
+5. Compare the exported clip in Unity against the Blender preview. Check contacts, clipping, unwanted sliding, root movement, loop boundaries and the alignment of animation with hit detection. Validate playback in a representative scene on the target headset.
+
+**Acceptance criteria:** A clear before/after comparison demonstrates the intended motion improvement; approved gameplay timing and contacts remain correct; exported playback matches the intended poses and trajectory. Apply only changes that pass those checks.
+
+**Status:** Reviewed animation-polish candidate saved. Local add-on compatibility, edited output and Unity/Quest integration remain untested.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09/R14 for environment work, R07 for enemy performance, R12/R18 for Blender asset production, R13 for video-based animation, and R01/R02/R03/R10/R15/R17 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09/R14 for environment work, R07 for enemy performance, R12/R18 for Blender asset production, R13 for video-based animation, R19 for animation arcs and spacing, and R01/R02/R03/R10/R15/R17 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
