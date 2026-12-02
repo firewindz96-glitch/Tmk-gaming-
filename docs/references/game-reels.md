@@ -2,7 +2,7 @@
 
 Updated: 3 December 2026 (Malaysia time)
 
-**Collection:** 17 distinct reel references supplied as links and extracted from two screenshots. Sixteen reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 18 distinct reel references supplied as links and extracted from two screenshots. Seventeen reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -39,8 +39,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R15 | [OpenGame playable-game workflow](https://www.instagram.com/reel/DgYX_9vqaF1/) | Agent workflow and game prototyping | Reel caption, linked repository and workflow documentation reviewed; integration untested | Browser prototypes and focused game-development checklists |
 | R16 | [Four Blender environment and atmosphere lessons](https://www.instagram.com/reel/DfFUstConIH/) | Landscape, sky, space and volumetrics | Reel cards and four tutorial transcripts reviewed; basic independent sky/fog study completed | Environment layout, lighting and atmosphere studies |
 | R17 | [AI studio workflows and audio-driven facial animation](https://www.instagram.com/reel/Df75iENRMu5/) | Agent workflow, music and facial animation | Caption, selected video frames and primary project sources reviewed; integration untested | Development workflow and future speaking-character animation |
+| R18 | [MakeHuman bases for AI-assisted character creation](https://www.instagram.com/reel/DgbgvMXuNta/) | Humanoid models and Blender workflow | Caption, selected video frames and primary tool/export documentation reviewed; integration untested | Building and preparing humanoid character bases for the game |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R17 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R18 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -290,10 +291,42 @@ The reel's zero-cost studio claim is not an established project budget: availabl
 
 **Status:** Reviewed reference and proposed applications saved. No tools installed, facial-animation clip generated, Codex integration configured or game code changed during this review.
 
+## R18 — MakeHuman bases for AI-assisted character creation
+
+**Source:** [Instagram reel](https://www.instagram.com/reel/DgbgvMXuNta/) · Creator: `wasdengine` · Supplied directly and reviewed on 3 December 2026.
+
+**Review scope:** The caption and selected video frames were inspected, including the body comparison and closing tool card. Official WASD Engine and MakeHuman/MPFB documentation were checked. The longer video mentioned by the creator was not reviewed, and the demonstrated generation was not reproduced.
+
+**Observed:** The caption describes two knight characters produced from the same prompt, with MakeHuman available for one of them. The illustrated lesson is to give the agent a configurable human base with existing anatomy, then customize it. This single comparison does not establish a general quality benchmark.
+
+### Verified tools and fit
+
+| Source | What the source documents | Fit to our workflow |
+| --- | --- | --- |
+| [WASD Engine repository](https://github.com/WASDEngine/WASD-Engine) | A Godot 4 workbench that bundles Blender, MPFB and MakeHuman assets. It describes local MCP access for agents including Codex, plus glTF asset export. | An integration candidate; its documented game runtime is Godot. Native Unity/Quest project support and the local Codex connection were not verified. |
+| [MPFB for Blender](https://static.makehumancommunity.org/mpfb/about.html) | Parametric human generation, automatic rigging, Rigify support, and clothing, body parts and material assets inside Blender. | A direct asset-production candidate for humanoid zombies and human NPCs. It can supply a starting body for custom horror proportions, clothing and textures. |
+| [MPFB export guidance](https://static.makehumancommunity.org/mpfb/docs/exporting.html) | A GameEngine rig documented to map to Unity's humanoid system, texture-based GameEngine materials, geometry preparation and FBX export. | A documented route to evaluate in our actual Unity version, with deformation, material and performance checks. |
+
+**Versions:** The [official Blender extension listing](https://extensions.blender.org/add-ons/mpfb/) lists Blender 4.2 LTS or newer. Match the MPFB release and available export features to the Blender installation actually used for the project.
+
+### Proposed Codex task
+
+Evaluate one humanoid zombie as a separate asset prototype:
+
+1. Inspect the approved character references, current rig/animations, Blender and Unity versions, and target Quest budgets. Define the silhouette and proportions before choosing a base.
+2. Create a MakeHuman/MPFB body, then customize its appearance in Blender to match the approved nightmare style. Check hands, feet, joints and face in multiple views. A human base is only a starting point for unusually shaped creatures.
+3. Save an editable master and create an export copy. The [Export Copy feature](https://static.makehumancommunity.org/mpfb/docs/exporting/export_copy.html) prepares a duplicate while preserving the master; it can manage helpers, modifiers and optional facial-animation shapes. Confirm which shape keys must survive for any later R17 facial-animation experiment.
+4. Prepare game materials and geometry, choose the appropriate rig and export through the project's established asset pipeline. Verify scale, orientation, textures, skin weights and animation mapping in Unity.
+5. Preview the existing movement and attack clips. Look for floating feet, distorted joints, clothing penetration and incorrect ground contact. Measure mesh/material cost and performance in a representative scene on the target headset before adopting or creating variants.
+
+**Asset terms and cost:** MakeHuman's [license document](https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.md) separates AGPL program code from CC0 bundled assets and their generated output. Third-party clothing, hair and other downloaded assets may have different terms. The MPFB extension lists GPL-3.0-or-later code. WASD Engine lists GPL-3.0-only for its own distribution; its AI services/subscriptions are separate from source availability. Record provenance for the actual assets selected.
+
+**Status:** Reviewed and saved as a candidate. Local setup, character generation and Unity/Quest integration remain untested.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09/R14 for environment work, R07 for enemy performance, R12 for Blender asset production, R13 for video-based animation, and R01/R02/R03/R10/R15/R17 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09/R14 for environment work, R07 for enemy performance, R12/R18 for Blender asset production, R13 for video-based animation, and R01/R02/R03/R10/R15/R17 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
