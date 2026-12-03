@@ -2,7 +2,7 @@
 
 Updated: 3 December 2026 (Malaysia time)
 
-**Collection:** 19 distinct reel references supplied as links and extracted from two screenshots. Eighteen reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 20 distinct reel references supplied as links and extracted from two screenshots. Nineteen reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -41,8 +41,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R17 | [AI studio workflows and audio-driven facial animation](https://www.instagram.com/reel/Df75iENRMu5/) | Agent workflow, music and facial animation | Caption, selected video frames and primary project sources reviewed; integration untested | Development workflow and future speaking-character animation |
 | R18 | [MakeHuman bases for AI-assisted character creation](https://www.instagram.com/reel/DgbgvMXuNta/) | Humanoid models and Blender workflow | Caption, selected video frames and primary tool/export documentation reviewed; integration untested | Building and preparing humanoid character bases for the game |
 | R19 | [Editing animation arcs and spacing in Blender](https://www.instagram.com/reel/DeZqNW-TQlk/) | Character animation and motion polish | Caption, selected video frames and matching product documentation reviewed; integration untested | Polishing attack, jump and other character motions while preserving gameplay timing |
+| R20 | [Video-to-character animation with RGB MoCap](https://www.instagram.com/reel/DfVa5QcREiX/) | Motion capture and animation | Caption, one demo frame and directly linked primary sources reviewed; same tool as R13 | Evaluating new humanoid clips, with backend/model permissions and contact checks |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R19 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R20 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -354,10 +355,40 @@ Use this reference when polishing an existing approved zombie or boss animation:
 
 **Status:** Reviewed animation-polish candidate saved. Local add-on compatibility, edited output and Unity/Quest integration remain untested.
 
+
+## R20 — Video-to-character animation with an explicit RGB MoCap source
+
+**Source:** [Instagram reel](https://www.instagram.com/reel/DfVa5QcREiX/) · Creator: `devdando` (George Dando) · Supplied directly and reviewed on 3 December 2026.
+
+**Review scope:** The caption and a visible demonstration frame were inspected in the browser. The frame shows a source performer beside a humanoid animation in Blender. The linked project's current README, third-party notices and the ExMR license were checked. The complete narration was not transcribed and the software was not run.
+
+**Tool identity and relationship to R13:** The creator explicitly links `https://github.com/toyxyz/toyxyz_rgbmocap`, which resolves through GitHub to [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap). This is a new reel about the same tool recorded in R13. It adds a direct project attribution; it is not a second independent motion-capture system.
+
+### Useful idea and practical limits
+
+RGB MoCap documents local video-to-human-animation processing, editable contact timing, humanoid retargeting, and source-animation export as FBX/BVH or a portable Blender project. These features make it a candidate for producing new character clips on the development computer. The main Windows workflow requires 64-bit Windows, a compatible NVIDIA GPU/driver and OpenGL 4.3; model files are acquired separately. Confirm the chosen workflow's current requirements against the actual computer before setup. [Project documentation](https://github.com/toyxyz/toyxyz_RGBMocap)
+
+The app's MIT license covers its original code and documentation. It does not relicense model weights, body models or third-party backends. ExMR's published code license permits educational, research and nonprofit use and directs commercial users to request separate terms. For the paid arena project, this remains a research candidate until the selected backend, model assets and intended use have suitable permissions. Another backend's permissive source license alone does not resolve its dependent model terms. [Third-party notices](https://github.com/toyxyz/toyxyz_RGBMocap/blob/main/THIRD_PARTY_NOTICES.md) · [ExMR license](https://github.com/twehrbein/ExMR/blob/main/LICENSE)
+
+### Proposed Codex application
+
+For a future request for a new humanoid clip:
+
+1. Identify the target rig, engine version, animation requirements and permitted capture pipeline. Use footage we are entitled to process.
+2. Start with one short take. Inspect reconstructed poses, limb intersections, foot sliding and support contacts; edit and retarget on a separate working copy.
+3. Export the clip and compare it in the actual game. Check scale, ground contact, root movement, loop seams, transitions and any damage/SFX/VFX events.
+4. Record the chosen backend, model versions, permissions, export settings and observed results before expanding the workflow.
+
+The user's currently approved zombie animation and movement speed remain the baseline. This reference proposes optional new animation production; it does not establish a fix for the current grounding issue. Diagnose that issue in the actual rig, clip and game movement setup before changing approved behavior.
+
+**Acceptance criteria:** A separate test clip plays correctly on the target character, maintains intended contacts and timing, and has recorded permissions for the intended use. Keep the existing approved clips and speed until a specific replacement is requested and validated.
+
+**Status:** Reviewed reference, cross-linked with R13. Installation, captured output, commercial pipeline clearance and Unity/Quest integration remain untested. No game implementation changed.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09/R14 for environment work, R07 for enemy performance, R12/R18 for Blender asset production, R13 for video-based animation, R19 for animation arcs and spacing, and R01/R02/R03/R10/R15/R17 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09/R14 for environment work, R07 for enemy performance, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, and R01/R02/R03/R10/R15/R17 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
