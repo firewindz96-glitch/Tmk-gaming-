@@ -2,7 +2,7 @@
 
 Updated: 3 December 2026 (Malaysia time)
 
-**Collection:** 20 distinct reel references supplied as links and extracted from two screenshots. Nineteen reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 21 distinct reel references supplied as links and extracted from two screenshots. Twenty reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -42,8 +42,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R18 | [MakeHuman bases for AI-assisted character creation](https://www.instagram.com/reel/DgbgvMXuNta/) | Humanoid models and Blender workflow | Caption, selected video frames and primary tool/export documentation reviewed; integration untested | Building and preparing humanoid character bases for the game |
 | R19 | [Editing animation arcs and spacing in Blender](https://www.instagram.com/reel/DeZqNW-TQlk/) | Character animation and motion polish | Caption, selected video frames and matching product documentation reviewed; integration untested | Polishing attack, jump and other character motions while preserving gameplay timing |
 | R20 | [Video-to-character animation with RGB MoCap](https://www.instagram.com/reel/DfVa5QcREiX/) | Motion capture and animation | Caption, one demo frame and directly linked primary sources reviewed; same tool as R13 | Evaluating new humanoid clips, with backend/model permissions and contact checks |
+| R21 | [Stylized water from a simple surface](https://www.instagram.com/reel/DgdKndkNsl-/) | Water, materials and environment art | Caption, selected frames and matching UE5 product/documentation reviewed; Unity/Quest adaptation untested | Aquarium water or flooded areas, with depth, foam and headset-performance checks |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R20 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R21 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -385,10 +386,41 @@ The user's currently approved zombie animation and movement speed remain the bas
 
 **Status:** Reviewed reference, cross-linked with R13. Installation, captured output, commercial pipeline clearance and Unity/Quest integration remain untested. No game implementation changed.
 
+
+## R21 — Stylized water from a simple surface and layered shading
+
+**Source:** [Instagram reel](https://www.instagram.com/reel/DgdKndkNsl-/) · Creator: `rafasc.gamedev` (RafaSC) · Supplied directly and reviewed on 3 December 2026.
+
+**Review scope:** The caption and selected playback frames were inspected in the browser. The demonstration is labelled "Stylized Water · UE5"; observed stages identify depth colour, mesh movement, waves and crest foam. The creator's product page, matching Fab listing and relevant Unity/Epic documentation were reviewed. The complete narration and shader graph were not inspected; no shader or asset was installed or tested.
+
+**Product identity:** [RafaSC's Stylized Water Material](https://rafasc.dev/v2/stylized-water/) and its [Fab listing](https://www.fab.com/listings/63a444e4-623b-4088-9ccf-319bbf898bff) are a strong creator-and-feature match. The reel directs viewers to a Fab link in the bio, but that exact bio-link route was not followed.
+
+### Useful technique and verified limits
+
+A simple starting water surface can gain apparent depth and motion through its material and vertex animation. The matching product describes depth-based colour, refraction, shore/intersection foam and wave-crest foam; it uses a translucent material that reads scene colour and depth. Its format is Unreal Engine, with testing stated for UE 5.8, DirectX 12 / SM6 on Windows. Version 1.0 excludes underwater post-processing and water-line effects. The reported desktop measurements do not establish standalone Quest performance. [Product source](https://www.fab.com/listings/63a444e4-623b-4088-9ccf-319bbf898bff)
+
+Epic documents that World Position Offset moves existing mesh vertices and can affect culling bounds. This supports the general wave-animation idea, but the reel's exact graph remains unknown. [Material inputs](https://dev.epicgames.com/documentation/unreal-engine/material-inputs-in-unreal-engine)
+
+For a Unity adaptation, Shader Graph's Scene Depth node samples the camera depth texture and requires it to be enabled in URP. Unity's Opaque Texture is a separate scene-colour snapshot useful for transparent refraction effects. Inspect the actual pipeline and version before choosing nodes or settings. [Scene Depth node](https://docs.unity.cn/Packages/com.unity.shadergraph@17.4/manual/Scene-Depth-Node.html) · [URP asset reference](https://docs.unity.com/en-us/engine/6000.3/manual/render-pipelines/universal-render-pipeline/urp-reference/universalrp-asset)
+
+### Proposed Codex application
+
+Candidate uses are visible water in the aquarium variant or shallow flooded areas around the crossroad. Adapt the colour and movement to the approved horror environment, keeping the central walking area and enemy entrances readable.
+
+1. Inspect the target Unity version, render pipeline, XR configuration and current scene budget. Build one small water test area with a neutral comparison material.
+2. Add shallow/deep colour, boundary foam and gentle surface movement in separate, adjustable steps. Provide enough mesh vertices for any intended wave displacement and check bounds while it moves.
+3. If using URP depth sampling, check the active quality-level pipeline asset and camera settings. Add scene-colour refraction only when its visual benefit and measured cost justify it.
+4. Compare both eyes in a headset build. Check edge flicker, depth/foam stability, transparent sorting, and interactions with aquarium glass, rain and fog.
+5. Measure GPU/frame time with each feature enabled and disabled in a representative busy scene. Keep a simpler water variant available if the chosen effect exceeds the project's frame budget.
+
+**Acceptance criteria:** The water fits the approved map style, renders consistently in both eyes, preserves gameplay visibility, and stays within the measured headset frame budget with the other scene effects active.
+
+**Status:** Reviewed visual-technique candidate. A matching UE5 product is identified; Unity/Quest implementation, headset performance and any asset acquisition remain unverified. No game implementation changed.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09/R14 for environment work, R07 for enemy performance, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, and R01/R02/R03/R10/R15/R17 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09/R14 for environment work, R21 for water materials, R07 for enemy performance, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, and R01/R02/R03/R10/R15/R17 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
