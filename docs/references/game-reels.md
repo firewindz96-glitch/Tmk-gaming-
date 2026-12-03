@@ -1,8 +1,8 @@
 # Game Reel References
 
-Updated: 3 December 2026 (Malaysia time)
+Updated: 4 December 2026 (Malaysia time)
 
-**Collection:** 21 distinct reel references supplied as links and extracted from two screenshots. Twenty reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 22 distinct reel references supplied as links and extracted from two screenshots. Twenty-one reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -43,8 +43,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R19 | [Editing animation arcs and spacing in Blender](https://www.instagram.com/reel/DeZqNW-TQlk/) | Character animation and motion polish | Caption, selected video frames and matching product documentation reviewed; integration untested | Polishing attack, jump and other character motions while preserving gameplay timing |
 | R20 | [Video-to-character animation with RGB MoCap](https://www.instagram.com/reel/DfVa5QcREiX/) | Motion capture and animation | Caption, one demo frame and directly linked primary sources reviewed; same tool as R13 | Evaluating new humanoid clips, with backend/model permissions and contact checks |
 | R21 | [Stylized water from a simple surface](https://www.instagram.com/reel/DgdKndkNsl-/) | Water, materials and environment art | Caption, selected frames and matching UE5 product/documentation reviewed; Unity/Quest adaptation untested | Aquarium water or flooded areas, with depth, foam and headset-performance checks |
+| R22 | [Elemental tornado spell animation](https://www.instagram.com/reel/Df2X-6fgRsu/) | Animated spell VFX | Caption, fire-tornado frame and related creator listings reviewed; exact package unresolved | Proposed wind effect for The Shroud, with attack timing and Quest checks |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R21 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R22 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -417,10 +418,46 @@ Candidate uses are visible water in the aquarium variant or shallow flooded area
 
 **Status:** Reviewed visual-technique candidate. A matching UE5 product is identified; Unity/Quest implementation, headset performance and any asset acquisition remain unverified. No game implementation changed.
 
+
+## R22 — Elemental tornado spell animation
+
+**Source:** [Instagram reel](https://www.instagram.com/reel/Df2X-6fgRsu/) · Creator: `hovl.vfx` (Hovl Studio) · Supplied directly with "Add this animation" and reviewed on 4 December 2026.
+
+**Review scope:** The caption and a fire-tornado playback frame were inspected in the browser. The caption presents fire, water, a green microbe/toxic-looking element and wind using icons. The visible fire effect has a bright twisting funnel, a broad upper flare, flames around its base and detached flame streaks. This was not a complete frame-by-frame review of all variants, and the original shaders/prefabs were not inspected. Related creator listings and Meta's performance guidance were checked.
+
+### Useful visual idea
+
+Retain the tall spiral silhouette, a readable base on the ground, a stronger central body and smaller surrounding fragments. For our own implementation, build the effect in controllable layers so its size, spin, colour, density, start and fade can be tuned for the actual attack. This is a proposed construction approach; the creator's exact implementation is unverified.
+
+**Suggested game use:** The Shroud's existing wind-attack slot is the clearest candidate. Use a wind-themed tornado inspired by this reference while fitting the approved horror map and boss design. Keep the other elemental treatments as references for future requests.
+
+### Related asset sources and limits
+
+The exact package containing the reel's elemental variants remains unidentified. These are related Hovl resources, not verified copies of the reel effect:
+
+- [Stylized Wind Spells](https://assetstore-fallback.unity.com/packages/vfx/particles/spells/stylized-wind-spells-429332): the publisher lists wind tornado and vortex effects. Its compatibility table lists Built-in, URP and HDRP for Unity 6000.0.67f1.
+- [Wind Tornado](https://assetstore.unity.com/packages/vfx/particles/environment/wind-tornado-247703): a separate wind product with Built-in, URP and HDRP compatibility listed for 6000.0.67f1, 2022.3.12f1 and 2020.3.18f1. The listing also identifies a support-package dependency titled for Unity versions below 2023.
+
+Recheck the selected package, license, dependencies and render-pipeline version before acquiring or importing it. General platform-support claims do not establish Quest stereo correctness or headset performance. No source prefab, animation package or licensed asset was acquired.
+
+### Proposed Codex implementation task
+
+1. Inspect the actual game project, Shroud attack events, Unity version and render pipeline. Confirm the attack's intended location, height, radius and timing.
+2. Create one separate effect prototype from appropriately licensed assets or original meshes/textures. Use a spiral core, restrained surrounding streaks/particles and a ground-contact layer, with exposed controls for colour, rotation, scale and intensity.
+3. Drive anticipation, active motion and dissipation from the attack state. Align the visible hazard with the gameplay hit volume and synchronize the attack through the existing multiplayer system.
+4. Pool and reset the effect for reuse. Test repeated starts, interruption, boss death and scene cleanup so neither particles nor gameplay hit volumes remain active accidentally.
+5. Inspect both eyes at near and far distances in a headset build, including overlapping spells, enemies, rain and fog. Preserve enemy and hazard readability.
+
+Meta recommends limiting overlapping transparent geometry and dense particles, and profiling standalone builds on the headset. Measure CPU/GPU frame time and overdraw with the effect enabled and disabled at the maximum intended simultaneous count. Tune particle density, screen coverage and shader complexity to the game's measured budget. [Android performance guidance](https://developers.meta.com/vr/documentation/unity/unity-mobile-performance-intro/?locale=cs_CZ) · [Testing and performance analysis](https://developers.meta.com/vr/documentation/unity/unity-perf/?device=QUEST)
+
+**Acceptance criteria:** The vortex silhouette reads clearly, its base and gameplay area align, start/end timing matches the attack, both eyes render correctly, repeated use cleans up reliably, and the busiest intended scene stays within the headset frame budget.
+
+**Status:** Requested animation reference saved. The Shroud application is proposed; exact asset identity, acquisition and Unity/Quest integration remain unverified. No game implementation changed.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11 for spell polish, R05/R09/R14 for environment work, R21 for water materials, R07 for enemy performance, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, and R01/R02/R03/R10/R15/R17 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22 for spell polish, R05/R09/R14 for environment work, R21 for water materials, R07 for enemy performance, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, and R01/R02/R03/R10/R15/R17 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
