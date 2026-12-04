@@ -2,7 +2,7 @@
 
 Updated: 4 December 2026 (Malaysia time)
 
-**Collection:** 24 distinct reel references supplied as links and extracted from two screenshots. Twenty-three reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 25 distinct reel references supplied as links and extracted from two screenshots. Twenty-four reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -46,8 +46,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R22 | [Elemental tornado spell animation](https://www.instagram.com/reel/Df2X-6fgRsu/) | Animated spell VFX | Caption, fire-tornado frame and related creator listings reviewed; exact package unresolved | Proposed wind effect for The Shroud, with attack timing and Quest checks |
 | R23 | [Game development skills for Codex](https://www.instagram.com/reel/DfxTJEuyX99/) | Development workflow and Unity debugging | Repository identified on screen and two Unity guides reviewed | Investigating floating zombies and selecting engine-specific guidance |
 | R24 | [Game development skills and profiling](https://www.instagram.com/reel/DghvdHoBQqZ/) | Same skills collection as R23 | Creator caption, repository name on screen and profiling guide reviewed | Measure the cost of rain during a zombie wave on Quest 3S |
+| R25 | [Heroika animation overlays](https://www.instagram.com/reel/DfnIl3MTsx7/) | Character animation in Unreal and Unity | Caption, demonstration frames and Unity layer documentation reviewed | Reuse the Watch Man’s lantern pose across idle and walk animations |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R24 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R25 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -474,10 +475,20 @@ Eric Suerez (`ericdoestech`) shows the same game-development skills repository a
 
 **Review scope.** The on-device comparison is a proposed test. Headset measurements are pending.
 
+## R25 — Reusing an upper-body pose across movement animations
+
+Dixon (`callme_dixon`) shows how *Heroika* handles a character carrying different equipment in Unreal. The reel illustrates the workload with 18 weapons and 10 movement animations, or 180 possible combinations. It then shows a reusable set of movements, an ALS gait and stance example, and a crossbow pose layered onto the moving character. The overlay has separate controls for the spine, head and arms. The production lesson is to author a holding pose once wherever the same grip works across several movements. [Original reel](https://www.instagram.com/reel/DfnIl3MTsx7/)
+
+**Suggested use for Zombie 1.** Try the Watch Man’s lantern carry on a test copy of his Unity Animator. Use his existing idle and walk as the base. Put the lantern-holding pose on an Override layer with an Avatar Mask covering the carrying arm and hand. Include a spine bone only if the shoulder needs it. Keep the root and legs on the base layer. This gives the animator one grip to adjust for both states. [Unity manual on animation layers and masks](https://docs.unity3d.com/6000.0/Documentation/Manual/AnimationLayers.html)
+
+**Acceptance check.** Record the same idle–walk–idle transition with the layer off and on. At matching walk frames, compare planted feet, stride timing and distance travelled. With the layer on, the hand should stay on the lantern handle through both transitions and the lantern should clear the coat. Check that the existing lantern scan can take control of the arm when it starts.
+
+**Review scope.** Reviewed the creator’s caption, sampled reel frames and Unity’s layer documentation on 4 December 2026. The lantern example is a proposed animation test. In-game verification is pending.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22 for spell polish, R05/R09/R14 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, and R01/R02/R03/R10/R15/R17/R23 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22 for spell polish, R05/R09/R14 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, and R01/R02/R03/R10/R15/R17/R23 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
