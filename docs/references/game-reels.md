@@ -2,7 +2,7 @@
 
 Updated: 4 December 2026 (Malaysia time)
 
-**Collection:** 29 distinct reel references supplied as links and extracted from two screenshots. Twenty-eight reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 30 distinct reel references supplied as links and extracted from two screenshots. Twenty-nine reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -51,8 +51,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R27 | [Piloto Studio Super Toon FX](https://www.instagram.com/reel/DgfMdWhS9V5/) | Stylized effects and attack warnings | Reel caption, title card and publisher listings reviewed | Show the Road Warden’s stomp radius before impact |
 | R28 | [Roguelike Cosmic VFX](https://www.instagram.com/reel/De68rXXSnbv/) | Cosmic spell effects | Creator caption, two labeled effect examples and Unity listing reviewed | Give The Shroud’s wind orb a clear silhouette through storm fog |
 | R29 | [Five AI game-development tools](https://www.instagram.com/reel/Dghrk9Jizdr/) | Studio roles, Unreal, Blender, facial animation and music | Caption and sampled frames compared with project documentation | Prototype the Watch Man’s lantern in Blender and check the grip in Unity |
+| R30 | [Motion Sounds for Blender](https://www.instagram.com/reel/DghF6XhDyMh/) | Animation and footstep audio | Reel caption and control panel matched to the Blender extension | Time zombie footsteps to visible sole contact on the crossroad |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R29 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R30 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -535,10 +536,20 @@ Get with Aaditya (`aadit.yaai`) groups five jobs in a game studio. The reel show
 
 **Review scope.** Caption, selected video frames and linked primary documentation checked on 4 December 2026. The lantern is a proposed Blender-to-Unity test. Tool installation, asset creation and in-game verification are pending.
 
+## R30 — Timing zombie footsteps to ground contact
+
+Creative 3D ART (`creative.3d.art`) demonstrates *Motion Sounds*. The panel shows a selected armature, a downward crossing on the Z axis, a choice of one sound or random clips, and volume controls tied to motion speed. The Blender Extensions listing credits Jan-Hendrik Müller and Polyfjord. The add-on places sound strips on Blender’s editing timeline when a bone crosses a chosen height. [Original reel](https://www.instagram.com/reel/DghF6XhDyMh/) · [Motion Sounds on Blender Extensions](https://extensions.blender.org/add-ons/motion-sounds/)
+
+**Proposed use for Zombie 1.** Use a copy of one approved walk cycle and a single pavement sound we own. In Blender, select the left and right foot bones and preview the downward crossings. Scrub each candidate frame to find the first visible sole contact. A foot bone can cross the threshold while the sole is still in the air. In Unity, use the confirmed contact times to set or adjust the existing footstep cues, checking for any event that already plays the sound. R23 covers checking the feet against the street. [Unity manual on animation events](https://docs.unity3d.com/6000.0/Documentation/Manual/AnimationEventsOnImportedClips.html)
+
+**Acceptance check.** Record one zombie emerging from the storm and walking through at least two complete cycles on Quest 3S at its approved speed. Each planted foot should produce one audible step at contact, including across the loop boundary. Listen once with rain muted to catch early or doubled steps, then with the normal storm mix to check audibility.
+
+**Review scope.** Reviewed the caption, sampled Blender panel and official documentation on 4 December 2026. The reel’s individual audio samples and their reuse terms were not verified. The game timing test is pending.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22/R28 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, and R01/R02/R03/R10/R15/R17/R23/R29 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22/R28 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, and R01/R02/R03/R10/R15/R17/R23/R29 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
