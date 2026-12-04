@@ -2,7 +2,7 @@
 
 Updated: 4 December 2026 (Malaysia time)
 
-**Collection:** 28 distinct reel references supplied as links and extracted from two screenshots. Twenty-seven reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 29 distinct reel references supplied as links and extracted from two screenshots. Twenty-eight reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -50,8 +50,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R26 | [WorldClaw editable 3D environments](https://www.instagram.com/reel/DcZpxwhR7zG/) | Environment planning and modular props | Creator’s caption, sampled footage, Tencent paper and release status reviewed | Make the streetlamp, shopfront and sponsor billboard independently editable at one storm-crossroad corner |
 | R27 | [Piloto Studio Super Toon FX](https://www.instagram.com/reel/DgfMdWhS9V5/) | Stylized effects and attack warnings | Reel caption, title card and publisher listings reviewed | Show the Road Warden’s stomp radius before impact |
 | R28 | [Roguelike Cosmic VFX](https://www.instagram.com/reel/De68rXXSnbv/) | Cosmic spell effects | Creator caption, two labeled effect examples and Unity listing reviewed | Give The Shroud’s wind orb a clear silhouette through storm fog |
+| R29 | [Five AI game-development tools](https://www.instagram.com/reel/Dghrk9Jizdr/) | Studio roles, Unreal, Blender, facial animation and music | Caption and sampled frames compared with project documentation | Prototype the Watch Man’s lantern in Blender and check the grip in Unity |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R28 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R29 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -518,10 +519,26 @@ Piloto Studio (`pilotostudiogames`) previews *Roguelike Cosmic VFX*, a set of 24
 
 **Review scope.** Reviewed the caption, sampled effect frames and publisher’s Unity listing on 4 December 2026. The wind treatment is a proposed visual test with the game’s existing effects. Headset verification is pending.
 
+## R29 — Five AI game-development tools
+
+Get with Aaditya (`aadit.yaai`) groups five jobs in a game studio. The reel shows a 49-role Claude setup, Epic’s Unreal MCP plugin, a Blender modeling example, a voice-driven facial performance and a local music generator. R01 and R17 cover related tools. [Original reel](https://www.instagram.com/reel/Dghrk9Jizdr/)
+
+| Job | What Codex can take from the reference |
+| --- | --- |
+| Studio planning and QA | The 49-role breakdown and creative-director example match Claude Code Game Studios. Borrow a focused review role, such as checking a prop against the artist’s brief. [Project](https://github.com/Donchitos/Claude-Code-Game-Studios) |
+| Unreal editor control | The plugin panel shows Epic Games’ **Unreal MCP**. Epic documents the experimental plugin in UE 5.8. This identifies a different integration from the community UnrealClaude project in R17. [Epic’s UE 5.8 manual](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor?application_version=5.8) |
+| Blender modeling | The reel shows a character mesh being extruded. A community connector that supports creating and editing Blender objects is MCP for Blender. The exact connector used in the reel is unconfirmed. [Community project](https://github.com/ahujasid/mcp-for-blender) |
+| Facial animation | NVIDIA’s Audio2Face-3D matches the speech-to-face demonstration. See R17 for facial-rig and export checks before adapting it for Unity. [NVIDIA project](https://github.com/NVIDIA/Audio2Face-3D) |
+| Music | The reel shows a local music-generation interface. The model identity is unconfirmed. ACE-Step 1.5 from R17 is a documented candidate for this role. [ACE-Step project](https://github.com/ACE-Music/ACE-Step-1.5) |
+
+**Proposed first use for Zombie 1.** Block out the Watch Man’s lantern in Blender. Shape the handle to fit the existing hand pose and place the prop origin at the grip. Import a test copy into Unity and attach it to the carrying hand. Replay idle, walk and the start of the lantern scan. From the player’s viewpoint, the handle should stay in the palm, the lantern should clear the coat and its face should point along the scan direction. R25 covers the carrying pose.
+
+**Review scope.** Caption, selected video frames and linked primary documentation checked on 4 December 2026. The lantern is a proposed Blender-to-Unity test. Tool installation, asset creation and in-game verification are pending.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22/R28 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, and R01/R02/R03/R10/R15/R17/R23 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22/R28 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, and R01/R02/R03/R10/R15/R17/R23/R29 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
