@@ -2,7 +2,7 @@
 
 Updated: 4 December 2026 (Malaysia time)
 
-**Collection:** 27 distinct reel references supplied as links and extracted from two screenshots. Twenty-six reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 28 distinct reel references supplied as links and extracted from two screenshots. Twenty-seven reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -49,8 +49,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R25 | [Heroika animation overlays](https://www.instagram.com/reel/DfnIl3MTsx7/) | Character animation in Unreal and Unity | Caption, demonstration frames and Unity layer documentation reviewed | Reuse the Watch Man’s lantern pose across idle and walk animations |
 | R26 | [WorldClaw editable 3D environments](https://www.instagram.com/reel/DcZpxwhR7zG/) | Environment planning and modular props | Creator’s caption, sampled footage, Tencent paper and release status reviewed | Make the streetlamp, shopfront and sponsor billboard independently editable at one storm-crossroad corner |
 | R27 | [Piloto Studio Super Toon FX](https://www.instagram.com/reel/DgfMdWhS9V5/) | Stylized effects and attack warnings | Reel caption, title card and publisher listings reviewed | Show the Road Warden’s stomp radius before impact |
+| R28 | [Roguelike Cosmic VFX](https://www.instagram.com/reel/De68rXXSnbv/) | Cosmic spell effects | Creator caption, two labeled effect examples and Unity listing reviewed | Give The Shroud’s wind orb a clear silhouette through storm fog |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R27 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R28 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -507,10 +508,20 @@ Piloto Studio (`pilotostudiogames`) promotes its *Super Toon FX* bundle for Unit
 
 **Review scope.** Reviewed the creator’s caption, a title card and both product listings on 4 December 2026. The paid pack is a visual reference. The proposed stomp warning awaits an in-game test.
 
+## R28 — A readable wind orb for The Shroud
+
+Piloto Studio (`pilotostudiogames`) previews *Roguelike Cosmic VFX*, a set of 24 Unity effects according to the reel caption. A frame labeled *Eclipse Explosion* shows a compact blue sphere picked out by a bright rim and scattered flecks. *Radial Area Attack* shows narrow columns meeting separate circular marks on the ground. R27 covers the studio’s *Super Toon FX* bundle. [Original reel](https://www.instagram.com/reel/De68rXXSnbv/) · [Unity Asset Store listing](https://assetstore.unity.com/packages/vfx/particles/spells/roguelike-cosmic-vfx-412630)
+
+**Suggested use for Zombie 1.** Borrow the eclipse silhouette for The Shroud’s existing wind orb. Sketch a compact core and a few pale strands curling around it in the casting hand. Keep the strands close to the core so the player can see when the orb forms and when it leaves the hand. R22 supplies the wind-motion reference for the same boss.
+
+**Acceptance check.** Film the cast from player eye height on Quest 3S in the storm crossroad. The caster’s hand should be visible beside the orb during the wind-up, and the departing orb should be easy to follow through the fog. Compare its visible edge at contact with the existing hit area before adopting the effect.
+
+**Review scope.** Reviewed the caption, sampled effect frames and publisher’s Unity listing on 4 December 2026. The wind treatment is a proposed visual test with the game’s existing effects. Headset verification is pending.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, and R01/R02/R03/R10/R15/R17/R23 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22/R28 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, and R01/R02/R03/R10/R15/R17/R23 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
