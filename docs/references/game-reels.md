@@ -2,7 +2,7 @@
 
 Updated: 4 December 2026 (Malaysia time)
 
-**Collection:** 31 distinct reel references supplied as links and extracted from two screenshots. Thirty reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 32 distinct reel references supplied as links and extracted from two screenshots. Thirty-one reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -53,8 +53,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R29 | [Five AI game-development tools](https://www.instagram.com/reel/Dghrk9Jizdr/) | Studio roles, Unreal, Blender, facial animation and music | Caption and sampled frames compared with project documentation | Prototype the Watch Man’s lantern in Blender and check the grip in Unity |
 | R30 | [Motion Sounds for Blender](https://www.instagram.com/reel/DghF6XhDyMh/) | Animation and footstep audio | Reel caption and control panel matched to the Blender extension | Time zombie footsteps to visible sole contact on the crossroad |
 | R31 | [Polyfork low-poly model catalog](https://www.instagram.com/reel/DfauCyAlU0b/) | Configurable 3D props | Reel, catalog, camper van specifications and asset terms reviewed | Try a parked van as a landmark at the storm crossroad |
+| R32 | [Vercel Find Skills](https://www.instagram.com/reel/DgEz228ApV_/) | Finding development guides by task | Reel, Vercel skill instructions and two Unity directory entries reviewed | Select animation or navigation guidance for a floating zombie based on the observed symptom |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R31 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R32 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -555,10 +556,18 @@ GitHub Signals (`githubsignals`) shows the same camper van in three colors and n
 
 **Asset terms and review scope.** Polyfork allows the free mesh to ship inside a commercial game under its own license without attribution. If sharing the standalone mesh in a public repository, its CC BY 4.0 option calls for the model credit, source and license links, and a note about edits. The JavaScript source and HD editions have separate terms. This entry saves the references. The Unity import and headset checks are pending. [Polyfork licensing](https://polyfork.dev/licensing)
 
+## R32 — Finding the right skill for a Unity bug
+
+Aditya Pratap Singh (`aimortal.ig`) shows Vercel’s `find-skills` from `vercel-labs/skills`. It helps an agent search a directory of community skills using a task description. Vercel documents `npx skills find <query>` for discovery and `npx skills add <package>` for installation. The directory pages can also be read directly. [Original reel](https://www.instagram.com/reel/DgEz228ApV_/) · [Vercel Find Skills](https://www.skills.sh/vercel-labs/skills/find-skills) · [Source instructions](https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md)
+
+**Example for Zombie 1.** If a zombie appears to float, pause on a planted-foot frame and compare the sole, character root and pavement as in R23. If the whole character travels above the street and the prefab uses a NavMeshAgent, look up `unity-navmesh` and inspect the navigation surface and agent offset. If the root follows the ground but the sole lifts during a pose or blend, look up `unity-animation` and inspect the active clip and Animator state. Both directory entries target Unity 6.3 LTS, so check the game’s editor and package versions. Use the approved walk clip and speed as the baseline. [Unity navigation skill](https://www.skills.sh/gamedev-skills/awesome-gamedev-agent-skills/unity-navmesh) · [Unity animation skill](https://www.skills.sh/gamedev-skills/awesome-gamedev-agent-skills/unity-animation)
+
+**Review scope.** Checked the reel caption, an identifying frame, Vercel’s instructions and both directory entries on 4 December 2026. The result is a lookup guide. The example still needs a capture from the game to identify the cause.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22/R28 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26/R31 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, and R01/R02/R03/R10/R15/R17/R23/R29 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22/R28 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26/R31 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, and R01/R02/R03/R10/R15/R17/R23/R29/R32 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
