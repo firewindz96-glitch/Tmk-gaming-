@@ -2,7 +2,7 @@
 
 Updated: 4 December 2026 (Malaysia time)
 
-**Collection:** 25 distinct reel references supplied as links and extracted from two screenshots. Twenty-four reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 26 distinct reel references supplied as links and extracted from two screenshots. Twenty-five reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -47,8 +47,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R23 | [Game development skills for Codex](https://www.instagram.com/reel/DfxTJEuyX99/) | Development workflow and Unity debugging | Repository identified on screen and two Unity guides reviewed | Investigating floating zombies and selecting engine-specific guidance |
 | R24 | [Game development skills and profiling](https://www.instagram.com/reel/DghvdHoBQqZ/) | Same skills collection as R23 | Creator caption, repository name on screen and profiling guide reviewed | Measure the cost of rain during a zombie wave on Quest 3S |
 | R25 | [Heroika animation overlays](https://www.instagram.com/reel/DfnIl3MTsx7/) | Character animation in Unreal and Unity | Caption, demonstration frames and Unity layer documentation reviewed | Reuse the Watch Man’s lantern pose across idle and walk animations |
+| R26 | [WorldClaw editable 3D environments](https://www.instagram.com/reel/DcZpxwhR7zG/) | Environment planning and modular props | Creator’s caption, sampled footage, Tencent paper and release status reviewed | Make the streetlamp, shopfront and sponsor billboard independently editable at one storm-crossroad corner |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R25 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R26 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -485,10 +486,20 @@ Dixon (`callme_dixon`) shows how *Heroika* handles a character carrying differen
 
 **Review scope.** Reviewed the creator’s caption, sampled reel frames and Unity’s layer documentation on 4 December 2026. The lantern example is a proposed animation test. In-game verification is pending.
 
+## R26 — WorldClaw and editable street scenes
+
+Matt Wolfe (`mr.eflow`) shows a WorldClaw environment with a satellite dish, towers and small props. Tencent’s paper describes a workflow that establishes terrain and layout first, then adds individually editable textured objects in selected areas. An artist can revisit the placement of one prop while keeping the wider layout. [Original reel](https://www.instagram.com/reel/DcZpxwhR7zG/) · [Tencent research paper](https://arxiv.org/abs/2608.05248)
+
+**Suggested use for Zombie 1.** Block out one corner of the storm crossroad in Blender. Set the pavement height and the view toward a storm spawn first. Build the shopfront, streetlamp and billboard as separate objects with useful pivots, and give the billboard face its own material so a sponsor image can be replaced in Unity. R05 covers reusing pieces of modular street scenery.
+
+**Acceptance check.** Move the lamp to the other side of the shopfront and swap the billboard artwork. Both edits should leave the pavement and building in place. From player eye height on Quest 3S, check that an approaching zombie is still visible through the rain and fog once it emerges from the storm.
+
+**Review scope.** Reviewed the caption, sampled reel frames, research abstract and official repository on 4 December 2026. Tencent’s repository links the paper and project page. Its Releases page listed no runnable generator. The Blender and Unity example is a proposed test. [Official repository](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw) · [Release status](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw/releases)
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22 for spell polish, R05/R09/R14 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, and R01/R02/R03/R10/R15/R17/R23 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22 for spell polish, R05/R09/R14/R26 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, and R01/R02/R03/R10/R15/R17/R23 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
