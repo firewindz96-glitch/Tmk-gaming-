@@ -1,8 +1,8 @@
 # Game Reel References
 
-Updated: 4 December 2026 (Malaysia time)
+Updated: 5 December 2026 (Malaysia time)
 
-**Collection:** 34 distinct reel references supplied as links and extracted from two screenshots. Thirty-three reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 35 Instagram references (34 reels and one carousel) supplied as links and extracted from two screenshots. Thirty-four pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -56,8 +56,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R32 | [Vercel Find Skills](https://www.instagram.com/reel/DgEz228ApV_/) | Finding development guides by task | Reel, Vercel skill instructions and two Unity directory entries reviewed | Select animation or navigation guidance for a floating zombie based on the observed symptom |
 | R33 | [Claude Code development toolkit](https://www.instagram.com/reel/DfZOt8sITSP/) | Planning and checking a game fix | Reel caption reviewed and a matching toolkit’s planning and verification guides checked | Test a Smoker rescue from both players’ perspectives |
 | R34 | [Blender Agent Skills for game props](https://www.instagram.com/reel/DewdXceDG4A/) | Modeling, asset checks and Unity export | Pack identified on screen and its QA and export guides reviewed | Make one street supply crate and check its scale, materials and ground contact in Zombie 1 |
+| R35 | [AirBending, slide 3](https://www.instagram.com/p/DfwUQnQFFFv/?img_index=3) | Tornado meshes and wind-up timing | Selected slide, caption and original artist’s breakdown reviewed | Show The Shroud’s wind gathering before the vortex forms |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R34 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R35 were supplied as direct links. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -582,10 +583,20 @@ The creator `skillwars.ai` describes a Claude Code setup with specialized agents
 
 **Review scope.** Checked the caption, the on-screen project name and the project's QA and export documentation on 4 December 2026. The crate is a proposed first asset. A Blender build, Unity import and headset check are still pending.
 
+## R35 — Wind meshes for The Shroud
+
+Slide 3 of this four-part carousel shows four rotating mesh views in Blender. A numbered color grid covers the surfaces, making it possible to follow the texture around a tapered form and along a curved strip. The post is by `vfx_therapy` and credits Thomas Corvée (`MascoFX`) for the Unreal Engine 5 *AirBending* effect. The broader sequence uses anticipation, a vortex and airborne debris. [Original post, slide 3](https://www.instagram.com/p/DfwUQnQFFFv/?img_index=3) · [Artist’s ArtStation breakdown](https://www.artstation.com/artwork/y4rANx)
+
+Corvée’s development thread explains one detail that is easy to miss in the finished effect. He animated a sheet folding into a paper plane in Blender, then used a brief flash to switch to a clean, static plane mesh. This is a separate element from the tornado meshes pictured on slide 3. [Artist’s process notes](https://realtimevfx.com/t/thomas-corvee-sketch-66-airbending/29949)
+
+**Proposed use in Zombie 1.** Pair this with R22 for The Shroud’s existing wind attack. Start with a few loose scraps circling the intended center on the pavement so players can see where the vortex will form. In Blender, test a numbered grid on a simple funnel and a curved strip before painting the wind streaks. In Unity, align the full vortex with the existing attack event. Compare recordings from both players on Quest 3S during the storm. Each player should be able to point to the center before the attack activates and still see nearby zombies through the outer streaks.
+
+**Review scope.** Checked slide 3, the Instagram caption, the artist’s portfolio link and his process notes on 5 December 2026. The Unity effect and headset checks are proposed work.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22/R28 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26/R31 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18/R34 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, and R01/R02/R03/R10/R15/R17/R23/R29/R32/R33 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22/R28/R35 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26/R31 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18/R34 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, and R01/R02/R03/R10/R15/R17/R23/R29/R32/R33 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
