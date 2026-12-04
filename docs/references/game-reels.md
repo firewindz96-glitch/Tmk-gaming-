@@ -2,7 +2,7 @@
 
 Updated: 4 December 2026 (Malaysia time)
 
-**Collection:** 23 distinct reel references supplied as links and extracted from two screenshots. Twenty-two reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 24 distinct reel references supplied as links and extracted from two screenshots. Twenty-three reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -45,8 +45,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R21 | [Stylized water from a simple surface](https://www.instagram.com/reel/DgdKndkNsl-/) | Water, materials and environment art | Caption, selected frames and matching UE5 product/documentation reviewed; Unity/Quest adaptation untested | Aquarium water or flooded areas, with depth, foam and headset-performance checks |
 | R22 | [Elemental tornado spell animation](https://www.instagram.com/reel/Df2X-6fgRsu/) | Animated spell VFX | Caption, fire-tornado frame and related creator listings reviewed; exact package unresolved | Proposed wind effect for The Shroud, with attack timing and Quest checks |
 | R23 | [Game development skills for Codex](https://www.instagram.com/reel/DfxTJEuyX99/) | Development workflow and Unity debugging | Repository identified on screen and two Unity guides reviewed | Investigating floating zombies and selecting engine-specific guidance |
+| R24 | [Game development skills and profiling](https://www.instagram.com/reel/DghvdHoBQqZ/) | Same skills collection as R23 | Creator caption, repository name on screen and profiling guide reviewed | Measure the cost of rain during a zombie wave on Quest 3S |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R23 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R24 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -465,10 +466,18 @@ Dr. Álvaro Cintas (`drcintas`) shows the GitHub repository name on screen. The 
 
 **Review scope.** Caption, repository frame, README, router and the two Unity guides reviewed. The pack is saved as a reference for future Codex tasks. Installation and in-game testing are pending. R10 describes a similar collection. Its identity remains unconfirmed.
 
+## R24 — Profiling a storm encounter on Quest 3S
+
+Eric Suerez (`ericdoestech`) shows the same game-development skills repository as R23. His reel describes 77 skills for tasks such as choosing an engine, shaping mechanics and preparing a release. The project README listed 79 skills plus a router when checked on 4 December 2026. The caption and sampled video frames confirm the subject and repository name. [Original reel](https://www.instagram.com/reel/DghvdHoBQqZ/) · [Project catalog](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
+
+**Suggested use for Zombie 1.** When a wave stutters at the storm crossroad, run the same route on a Quest 3S with the same enemy count, fog and headset refresh rate. Capture CPU and GPU frame times with rain on, then repeat with only rain switched off for diagnosis. Compare three runs per condition. If rain accounts for the spike, try one change to the effect and repeat with rain enabled. Record the typical and 95th-percentile frame times in milliseconds and check whether approaching zombies remain visible. [Profiling guide](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/performance-optimization/SKILL.md)
+
+**Review scope.** The on-device comparison is a proposed test. Headset measurements are pending.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22 for spell polish, R05/R09/R14 for environment work, R21 for water materials, R07 for enemy performance, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, and R01/R02/R03/R10/R15/R17/R23 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22 for spell polish, R05/R09/R14 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, and R01/R02/R03/R10/R15/R17/R23 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
