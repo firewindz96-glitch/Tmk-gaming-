@@ -2,7 +2,7 @@
 
 Updated: 4 December 2026 (Malaysia time)
 
-**Collection:** 26 distinct reel references supplied as links and extracted from two screenshots. Twenty-five reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 27 distinct reel references supplied as links and extracted from two screenshots. Twenty-six reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -48,8 +48,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R24 | [Game development skills and profiling](https://www.instagram.com/reel/DghvdHoBQqZ/) | Same skills collection as R23 | Creator caption, repository name on screen and profiling guide reviewed | Measure the cost of rain during a zombie wave on Quest 3S |
 | R25 | [Heroika animation overlays](https://www.instagram.com/reel/DfnIl3MTsx7/) | Character animation in Unreal and Unity | Caption, demonstration frames and Unity layer documentation reviewed | Reuse the Watch Man’s lantern pose across idle and walk animations |
 | R26 | [WorldClaw editable 3D environments](https://www.instagram.com/reel/DcZpxwhR7zG/) | Environment planning and modular props | Creator’s caption, sampled footage, Tencent paper and release status reviewed | Make the streetlamp, shopfront and sponsor billboard independently editable at one storm-crossroad corner |
+| R27 | [Piloto Studio Super Toon FX](https://www.instagram.com/reel/DgfMdWhS9V5/) | Stylized effects and attack warnings | Reel caption, title card and publisher listings reviewed | Show the Road Warden’s stomp radius before impact |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R26 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R27 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -496,10 +497,20 @@ Matt Wolfe (`mr.eflow`) shows a WorldClaw environment with a satellite dish, tow
 
 **Review scope.** Reviewed the caption, sampled reel frames, research abstract and official repository on 4 December 2026. Tencent’s repository links the paper and project page. Its Releases page listed no runnable generator. The Blender and Unity example is a proposed test. [Official repository](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw) · [Release status](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw/releases)
 
+## R27 — A ground warning for the Road Warden’s stomp
+
+Piloto Studio (`pilotostudiogames`) promotes its *Super Toon FX* bundle for Unity. The reel groups spells, explosions, rewards and other effects into a shared cartoon style. The studio lists 1,906 effect prefabs across 13 families. Two families are especially relevant to boss design. Ground markers show where an attack will land, and wind-up effects tell the player when to expect it. The studio also notes that its promotional footage uses bloom. [Original reel](https://www.instagram.com/reel/DgfMdWhS9V5/) · [Publisher’s catalog](https://piloto-studio.itch.io/super-toon-fx-1900-vfx) · [Unity Asset Store listing](https://assetstore.unity.com/packages/vfx/particles/spells/super-toon-fx-1900-vfx-437500)
+
+**Proposed use for Zombie 1.** As the Road Warden raises a foot, draw a thin ring on the pavement around the stomp area. Drive its outer edge from the same centre and radius as the damage check. At footfall, replace the warning with a brief impact pulse. An original ring and pulse made with the project’s existing effects are enough to try the idea.
+
+**Acceptance check.** On Quest 3S, watch one stomp at player eye height in the existing rain, fog and lighting. Verify the ring is visible before impact, its edge matches a hit just inside and a miss just outside, and the pulse clears quickly enough to see the boss’s next movement.
+
+**Review scope.** Reviewed the creator’s caption, a title card and both product listings on 4 December 2026. The paid pack is a visual reference. The proposed stomp warning awaits an in-game test.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22 for spell polish, R05/R09/R14/R26 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, and R01/R02/R03/R10/R15/R17/R23 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, and R01/R02/R03/R10/R15/R17/R23 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
