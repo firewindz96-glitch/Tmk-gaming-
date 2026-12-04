@@ -2,7 +2,7 @@
 
 Updated: 4 December 2026 (Malaysia time)
 
-**Collection:** 22 distinct reel references supplied as links and extracted from two screenshots. Twenty-one reel pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 23 distinct reel references supplied as links and extracted from two screenshots. Twenty-two reel pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -44,8 +44,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R20 | [Video-to-character animation with RGB MoCap](https://www.instagram.com/reel/DfVa5QcREiX/) | Motion capture and animation | Caption, one demo frame and directly linked primary sources reviewed; same tool as R13 | Evaluating new humanoid clips, with backend/model permissions and contact checks |
 | R21 | [Stylized water from a simple surface](https://www.instagram.com/reel/DgdKndkNsl-/) | Water, materials and environment art | Caption, selected frames and matching UE5 product/documentation reviewed; Unity/Quest adaptation untested | Aquarium water or flooded areas, with depth, foam and headset-performance checks |
 | R22 | [Elemental tornado spell animation](https://www.instagram.com/reel/Df2X-6fgRsu/) | Animated spell VFX | Caption, fire-tornado frame and related creator listings reviewed; exact package unresolved | Proposed wind effect for The Shroud, with attack timing and Quest checks |
+| R23 | [Game development skills for Codex](https://www.instagram.com/reel/DfxTJEuyX99/) | Development workflow and Unity debugging | Repository identified on screen and two Unity guides reviewed | Investigating floating zombies and selecting engine-specific guidance |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R22 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R23 were supplied as direct links. Sharing query parameters were removed. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -454,10 +455,20 @@ Meta recommends limiting overlapping transparent geometry and dense particles, a
 
 **Status:** Requested animation reference saved. The Shroud application is proposed; exact asset identity, acquisition and Unity/Quest integration remain unverified. No game implementation changed.
 
+## R23 — Game development skills for Codex
+
+Dr. Álvaro Cintas (`drcintas`) shows the GitHub repository name on screen. The caption describes 76 skills across 12 engines. On 4 December 2026, the project's README listed 79 skills plus a router across 12 engines, including nine Unity guides targeting Unity 6.3 LTS. The router uses project files to identify the engine and selects guidance for the task. The asset workflow also describes defining a visual target and checking related assets together in the game. [Original reel](https://www.instagram.com/reel/DfxTJEuyX99/) · [Project and catalog](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) · [Router](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/router/SKILL.md)
+
+**Suggested first use for Zombie 1.** Diagnose why a walking zombie appears above the crossroad. Use one ground enemy and its approved walk clip and speed as the baseline. In Unity, follow it from a storm spawn onto the street. Pause on a planted-foot frame and compare the sole, the visible pavement, the floor collider and the character root. Check which component drives the root. If the prefab uses a NavMeshAgent, compare its base offset and navigation surface against the same pavement. Record where the height difference first appears before choosing a fix. [Unity animation guide](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/unity/unity-animation/SKILL.md) · [Unity navigation guide](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/unity/unity-navmesh/SKILL.md)
+
+**Acceptance check.** Replay the same route at the approved speed. Capture the same planted-foot frame before and after. The planted sole should meet the street during contact, including after the transition out of the storm. Watch the corrected walk in a headset build at player eye level.
+
+**Review scope.** Caption, repository frame, README, router and the two Unity guides reviewed. The pack is saved as a reference for future Codex tasks. Installation and in-game testing are pending. R10 describes a similar collection. Its identity remains unconfirmed.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22 for spell polish, R05/R09/R14 for environment work, R21 for water materials, R07 for enemy performance, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, and R01/R02/R03/R10/R15/R17 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22 for spell polish, R05/R09/R14 for environment work, R21 for water materials, R07 for enemy performance, R12/R18 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, and R01/R02/R03/R10/R15/R17/R23 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
