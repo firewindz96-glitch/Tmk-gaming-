@@ -4,7 +4,7 @@ Game-development reel references and practical notes for future Codex work on Zo
 
 ## Start here
 
-- [Game reel reference guide](docs/references/game-reels.md) — all 23 saved reels, source links, review status and proposed applications.
+- [Game reel reference guide](docs/references/game-reels.md) — all 24 saved reels, source links, review status and proposed applications.
 - [Blender environment and atmosphere notes](docs/blender/reel-16-environments-and-atmosphere.md) — four original tutorial sources, reusable workflows and a small verified sky/fog study.
 - [Codex instructions](AGENTS.md) — how to select useful references, validate them and keep the collection current.
 
@@ -12,7 +12,7 @@ Game-development reel references and practical notes for future Codex work on Zo
 
 The collection covers spell effects and combat feedback, modular environments, procedural buildings and water materials, rendering and enemy performance, Blender asset production, music, character animation and motion polish, game prototyping and development workflows.
 
-Twenty-two reel pages were accessible during review; one screenshot-derived URL remains unresolved. Most entries are based on captions or creator explanations, with primary project sources checked where noted. R16 also includes a review of four complete tutorial transcripts and a small independent Blender sky/fog study. R17 adds a source-checked facial-animation candidate and further tool-identification notes. R18 adds MakeHuman/MPFB guidance for making and exporting humanoid models. R19 covers motion-arc editing. R20 adds a directly linked RGB MoCap reference alongside R13, with contact checks and model-use restrictions. R21 adds a UE5 water-layering reference and proposed Unity/Quest adaptation. R22 records an elemental tornado animation and a proposed use for The Shroud's wind attack. The guide distinguishes reviewed candidates, foundation studies and implemented game changes.
+Twenty-three reel pages were accessible during review. One screenshot-derived URL remains unresolved. Most entries are based on captions or creator explanations, with primary project sources checked where noted. R16 also includes a review of four complete tutorial transcripts and a small independent Blender sky/fog study. R17 adds a source-checked facial-animation candidate and further tool-identification notes. R18 adds MakeHuman/MPFB guidance for making and exporting humanoid models. R19 covers motion-arc editing. R20 adds a directly linked RGB MoCap reference alongside R13, with contact checks and model-use restrictions. R21 adds a UE5 water-layering reference and proposed Unity/Quest adaptation. R22 records an elemental tornado animation and a proposed use for The Shroud's wind attack. R23 and R24 cover the same game-development skills collection, with examples for grounding a walking zombie and profiling a storm encounter on Quest 3S. The guide distinguishes reviewed candidates, foundation studies and implemented game changes.
 
 ## Using the references
 
