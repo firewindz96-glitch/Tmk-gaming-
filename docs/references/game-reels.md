@@ -2,7 +2,7 @@
 
 Updated: 6 December 2026 (Malaysia time)
 
-**Collection:** 37 Instagram references (36 reels and one carousel) supplied as links and extracted from two screenshots. Thirty-six pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 43 Instagram references (42 reels and one carousel) supplied as links and extracted from two screenshots. Forty-two pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -59,8 +59,14 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R35 | [AirBending, slide 3](https://www.instagram.com/p/DfwUQnQFFFv/?img_index=3) | Tornado meshes and wind-up timing | Selected slide, caption and original artist’s breakdown reviewed | Show The Shroud’s wind gathering before the vortex forms |
 | R36 | [Kimodo Motion for Houdini APEX](https://www.instagram.com/reel/DgkNZsLgjz5/) | Character animation from text and poses | Reel, developer’s workflow and project README reviewed | Draft a grounded Witch swipe for the existing melee attack |
 | R37 | [Claude Code Game Studios](https://www.instagram.com/reel/DgjFQYgCFYU/) | Playtest reporting | Toolkit identified on screen and its playtest template reviewed | Review the slow opening and storm entrances in Zombie 1’s two-player Wave 1 |
+| R38 | [Anime lightning textures](https://www.instagram.com/reel/DfYRdjQGYwQ/) | AI-assisted Roblox VFX | Caption and lightning texture sheet inspected | Try a hand-drawn flipbook for a lightning-wand impact |
+| R39 | [Game production tools by task](https://www.instagram.com/reel/DfUrkdIk_-T/) | Level editing, testing, sound and dialogue | Caption and Unreal Claude title card inspected | Trace a sound from an encounter to the event that played it |
+| R40 | [Foot contact in RGB MoCap](https://www.instagram.com/reel/DgFB5LvqXSL/) | Video-based animation cleanup | Creator’s walkthrough outline and project documentation reviewed | Check planted feet after retargeting an animation into Unity |
+| R41 | [MiroFish for the arena launch](https://www.instagram.com/reel/DeaC2hYgubX/) | Simulated feedback on booking copy | Creator’s caption and upstream project reviewed | Find booking questions to test with actual customers |
+| R42 | [Editable billboard art with Unlimited SVG](https://www.instagram.com/reel/Dgk_TC4S8-g/) | Raster-to-vector artwork | Creator’s caption and Baidu’s repository reviewed | Turn an original arena sign into editable shapes |
+| R43 | [A one-page brief and visual check](https://www.instagram.com/reel/DfLJycADPst/) | Small game changes and visual QA | Caption compared with the Game Studios workflow guide | Verify a cooking-game scoreboard change on the headset |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R37 were supplied as direct links. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -611,10 +617,48 @@ The reel by `githubsignals` features Lei Wu’s Houdini APEX integration for NVI
 
 **Review scope.** Checked the reel’s caption and identifying frames, the source project and its playtest template on 6 December 2026. The test above is a future Codex task. No headset session was run for this entry.
 
+## R38 — Anime lightning textures
+
+YorusDevs (`yorusdevs`) shows a grid of white lightning shapes in YorusPhoto while describing anime-style effects for Roblox. The silhouettes vary from one cell to the next. A related tutorial on the creator’s channel covers timing and frame-by-frame playback in Roblox. [YorusDevs’ related VFX tutorial](https://www.youtube.com/watch?v=DKJsMwCeQRM) [Original reel](https://www.instagram.com/reel/DfYRdjQGYwQ/)
+
+**Try in Zombie 1.** Draw a small sheet of original lightning frames and play it once at the lightning wand’s existing impact point. Keep the bolt’s contact point in the same place on every tile. Check from both sides in the storm that the spark appears on the hit frame, stays on the target and fades soon enough to see the enemy again.
+
+## R39 — Game production tools by task
+
+David Iya (`davidiya.co`) presents five repositories for tasks including level creation, playtesting, soundtrack generation and dialogue animation. An on-screen card names Unreal Claude and shows a blockout in the Unreal editor. The caption gives no repository URLs. R01, R17 and R29 have related tool comparisons. [Original reel](https://www.instagram.com/reel/DfUrkdIk_-T/)
+
+**Try in Zombie 1.** For a report of an unexpected sound, give Codex the clip timestamp and the encounter state. Replay the same encounter, isolate music, ambience and enemy sounds one group at a time, and record the emitting object, audio clip and trigger when the sound recurs. This adapts the reel’s playtesting idea to Unity. The Unreal editor tool would be relevant to an Unreal project.
+
+## R40 — Foot contact in RGB MoCap
+
+Michael Tiedtke (`tiedtke.studio`) describes converting video into motion with `toyxyz_RGBMocap`, correcting foot contact and retargeting the result. The project guide explains how to edit the frames when a foot is planted. Flat Ground assumes a single level floor. R13 and R20 cover the same tool. The project lists ExMR, one of the reel’s examples, under educational, research and nonprofit terms. Check the chosen model’s terms before selecting it for arena production. [User guide](https://github.com/toyxyz/toyxyz_RGBMocap/blob/main/docs/USER_GUIDE.md) · [Component notices](https://github.com/toyxyz/toyxyz_RGBMocap/blob/main/THIRD_PARTY_NOTICES.md) [Original reel](https://www.instagram.com/reel/DgFB5LvqXSL/)
+
+**Try in Zombie 1.** Use a separate test clip of a performer shifting weight on flat ground. Mark when each sole plants and lifts, then compare those frames on the source video, the corrected skeleton and the Unity zombie. A planted sole should hold its position relative to the pavement. If the entire character floats through every pose, investigate the root or agent offset using R32 before editing a walk clip.
+
+## R41 — MiroFish for the arena launch
+
+Jack Roberts (`jackroberts___`) proposes giving MiroFish a landing page, price or ad and asking simulated customers how they would react. The project builds agent profiles and simulations from seed material. Its responses can suggest questions for customer research. [MiroFish project](https://github.com/666ghj/MiroFish) [Original reel](https://www.instagram.com/reel/DeaC2hYgubX/)
+
+**Try for VR Room.** Give the simulator a draft of the group booking page and ask which phrases make it hard to tell whether the displayed price covers one player or the group. Turn the recurring ambiguities into a short task for real customers: ask what their group would pay before they tap Book. Use their answers to judge the wording. Simulated reactions alone cannot establish booking demand.
+
+## R42 — Editable billboard art with Unlimited SVG
+
+Nick Saraev (`nick_saraev`) features Baidu’s Unlimited SVG, which redraws raster artwork as structured vector graphics. The result can be edited before export. [Baidu Unlimited SVG](https://github.com/baidu/Unlimited-SVG) [Original reel](https://www.instagram.com/reel/Dgk_TC4S8-g/)
+
+**Try in Zombie 1.** Start with an original emblem for a street billboard. Vectorize the emblem, set the headline as editable type and compare the outline, holes in letters and colors with the approved design. Export a texture for the existing billboard material. Check readability across the street on Quest 3S under rain, fog and neon lighting.
+
+## R43 — A one-page brief and visual check
+
+Alex AI (`nocodealex`) describes a 49-role Claude Code studio, a short brief and saving visual evidence after running the game. Those details match the Claude Code Game Studios template covered in R37. Its workflow guide documents a minimal path from a one-page brief to a played and screenshotted prototype. [Game Studios workflow guide](https://github.com/Donchitos/Claude-Code-Game-Studios/blob/main/docs/WORKFLOW-GUIDE.md) [Original reel](https://www.instagram.com/reel/DfLJycADPst/)
+
+**Try in the VR cooking game.** Use one brief for one visible behavior: the Level 1 scoreboard should distinguish an order for chopped salad ingredients from an order for whole ones. Capture each state in the same headset view and ask a tester to identify the expected ingredient before picking it up. Save the two images and the tester’s answers with the build number.
+
+R38–R43 were reviewed on 6 December 2026. Each application is a proposed project task. No game builds, headset tests or customer research were performed for this batch.
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22/R28/R35 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26/R31 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18/R34 for Blender asset production, R13/R20 for video-based animation, R36 for animation from text and poses, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, R37 for two-player wave playtests, and R01/R02/R03/R10/R15/R17/R23/R29/R32/R33 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22/R28/R35/R38 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26/R31 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18/R34 for Blender asset production, R13/R20/R40 for video-based animation, R36 for animation from text and poses, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, R37 for two-player wave playtests, R39 for audio investigation, R41 for arena booking research, R42 for billboard art, R43 for visual checks, and R01/R02/R03/R10/R15/R17/R23/R29/R32/R33 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
