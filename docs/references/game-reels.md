@@ -1,8 +1,8 @@
 # Game Reel References
 
-Updated: 5 December 2026 (Malaysia time)
+Updated: 6 December 2026 (Malaysia time)
 
-**Collection:** 35 Instagram references (34 reels and one carousel) supplied as links and extracted from two screenshots. Thirty-four pages were accessible during review. One screenshot-derived link remains unresolved.
+**Collection:** 36 Instagram references (35 reels and one carousel) supplied as links and extracted from two screenshots. Thirty-five pages were accessible during review. One screenshot-derived link remains unresolved.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -57,8 +57,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R33 | [Claude Code development toolkit](https://www.instagram.com/reel/DfZOt8sITSP/) | Planning and checking a game fix | Reel caption reviewed and a matching toolkit’s planning and verification guides checked | Test a Smoker rescue from both players’ perspectives |
 | R34 | [Blender Agent Skills for game props](https://www.instagram.com/reel/DewdXceDG4A/) | Modeling, asset checks and Unity export | Pack identified on screen and its QA and export guides reviewed | Make one street supply crate and check its scale, materials and ground contact in Zombie 1 |
 | R35 | [AirBending, slide 3](https://www.instagram.com/p/DfwUQnQFFFv/?img_index=3) | Tornado meshes and wind-up timing | Selected slide, caption and original artist’s breakdown reviewed | Show The Shroud’s wind gathering before the vortex forms |
+| R36 | [Kimodo Motion for Houdini APEX](https://www.instagram.com/reel/DgkNZsLgjz5/) | Character animation from text and poses | Reel, developer’s workflow and project README reviewed | Draft a grounded Witch swipe for the existing melee attack |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R35 were supplied as direct links. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R36 were supplied as direct links. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -593,10 +594,18 @@ Corvée’s development thread explains one detail that is easy to miss in the f
 
 **Review scope.** Checked slide 3, the Instagram caption, the artist’s portfolio link and his process notes on 5 December 2026. The Unity effect and headset checks are proposed work.
 
+## R36 — Text-to-motion for the Witch attack
+
+The reel by `githubsignals` features Lei Wu’s Houdini APEX integration for NVIDIA Kimodo. An animator describes a movement, generates a clip, adjusts a hand, foot or full-body pose on selected frames, then regenerates the motion to fit. The output is an animated KineFX skeleton with Mixamo joint names. Wu demonstrates retargeting it onto other characters. [Original reel](https://www.instagram.com/reel/DgkNZsLgjz5/) · [Developer’s demonstration](https://www.leiwu.co/posts/kimodo-motion-apex) · [Project repository](https://github.com/nuuuuk/houdini-kimodo-apex)
+
+**Proposed Witch clip for Zombie 1.** Start with this prompt: “From a hunched stance, swipe forward with the right hand as soon as the clip starts. Keep the lead foot planted and recover into the same stance.” Mark the lead foot’s planted pose and the hand’s intended contact pose. After retargeting the clip to the Witch, pose the claws by hand since Kimodo does not generate finger motion. In Unity, trigger the existing attack at melee range and compare the hand’s closest approach with the existing hit event. Check a side view for a sliding foot or forward root drift. Use a separate attack clip so the approved walk cycle and speed remain intact.
+
+**Compatibility and review scope.** Wu tested the authoring tool on Windows 11 with Houdini 22.0.466 and an NVIDIA GPU. Use a 30 fps authoring scene to preserve clip timing. The proposed Quest build would play the baked animation. Reviewed the reel caption, a demonstration frame, Wu’s workflow and the README on 6 December 2026. The Witch clip has yet to be generated, retargeted or tested in the game. [Requirements and posing limits](https://github.com/nuuuuk/houdini-kimodo-apex#requirements)
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22/R28/R35 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26/R31 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18/R34 for Blender asset production, R13/R20 for video-based animation, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, and R01/R02/R03/R10/R15/R17/R23/R29/R32/R33 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22/R28/R35 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26/R31 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18/R34 for Blender asset production, R13/R20 for video-based animation, R36 for animation from text and poses, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, and R01/R02/R03/R10/R15/R17/R23/R29/R32/R33 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
