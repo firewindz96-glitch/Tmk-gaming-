@@ -1,8 +1,8 @@
 # Game Reel References
 
-Updated: 6 December 2026 (Malaysia time)
+Updated 8 December 2026 (Malaysia time)
 
-**Collection:** 43 Instagram references (42 reels and one carousel) supplied as links and extracted from two screenshots. Forty-two pages were accessible during review. One screenshot-derived link remains unresolved.
+The index contains **44 Instagram references** (43 reels and one carousel). Reviewers could open 43 of those pages. R06 still has an unresolved screenshot-derived URL. Four additional [marked thumbnails](#marked-thumbnails-awaiting-reel-links) have game-development notes pending their original links.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -65,8 +65,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R41 | [MiroFish for the arena launch](https://www.instagram.com/reel/DeaC2hYgubX/) | Simulated feedback on booking copy | Creator’s caption and upstream project reviewed | Find booking questions to test with actual customers |
 | R42 | [Editable billboard art with Unlimited SVG](https://www.instagram.com/reel/Dgk_TC4S8-g/) | Raster-to-vector artwork | Creator’s caption and Baidu’s repository reviewed | Turn an original arena sign into editable shapes |
 | R43 | [A one-page brief and visual check](https://www.instagram.com/reel/DfLJycADPst/) | Small game changes and visual QA | Caption compared with the Game Studios workflow guide | Verify a cooking-game scoreboard change on the headset |
+| R44 | [Super Toon FX impact effects](https://www.instagram.com/pilotostudiogames/reel/DgaFyiGxc0G/) | Unity spell impacts and visual clarity | Marked thumbnail matched to the publisher’s public reel and caption | Check simultaneous wand hits in the storm on Quest 3S |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -655,10 +656,29 @@ Alex AI (`nocodealex`) describes a 49-role Claude Code studio, a short brief and
 
 R38–R43 were reviewed on 6 December 2026. Each application is a proposed project task. No game builds, headset tests or customer research were performed for this batch.
 
+## R44 — Readable wand impacts in the storm
+
+Marker 4 shows Piloto Studio’s purple *Super Toon FX* title card. The starburst, grid, rainbow edge and game-ready VFX subtitle match the publisher’s 1 December reel. Its caption describes stylized effects for Unity. R27 links the same pack in a separate 3 December post and covers the Road Warden’s ground warning. [Marked reel](https://www.instagram.com/pilotostudiogames/reel/DgaFyiGxc0G/) · [Publisher’s effect catalog](https://piloto-studio.itch.io/super-toon-fx-1900-vfx)
+
+**Try in Zombie 1.** Prototype a compact flash at a lightning-wand hit using an effect already in the project. Have two players hit nearby zombies at the same time in the rainy crossroad. From each Quest 3S, check whether the player can identify which zombie was hit and see its next movement. Compare GPU frame time with the effect enabled and disabled in the same encounter.
+
+**Review scope.** Matched the marked thumbnail to the exact public post and checked its caption and the publisher’s listing on 8 December 2026. The headset test is proposed.
+
+## Marked thumbnails awaiting reel links
+
+On 8 December 2026, TMK marked these additional clips in Instagram Saved. The notes below describe the visible thumbnails. Creator identities and individual reel URLs are still open, so these items are outside the numbered index.
+
+| Marker | What the thumbnail establishes | Proposed game use |
+| --- | --- | --- |
+| 1 | Two health displays both read **22/100**. The lower one has a pale segment beyond the pink fill. The still shows the visual difference but leaves the animation timing open. | Try a short highlight on the portion just lost from Zombie 1’s 3D heart display. After two quick hits and a potion, check that the current health is immediately clear each time. |
+| 2 | A game-studio diagram shows creative and technical director roles. Those roles also appear in the [Claude Code Game Studios project](https://github.com/Donchitos/Claude-Code-Game-Studios) covered by R37. | Reuse R37’s two-player Wave 1 playtest brief. Record one observation about pacing and one about spawn behavior so each can be checked independently. |
+| 6 | The title advertises five websites for Blender animation rigs. The sites themselves are outside the visible frame. | Practice a planted-foot walk cycle with a rig suited to the installed Blender version. Check foot slip in a fixed ground view. [Blender Studio’s Rain rig](https://studio.blender.org/characters/rain/v3/) is an independently sourced practice option. |
+| 7 | A cube viewport and **953 MB** accompany a Blender replacement claim. [Sculta’s own comparison](https://github.com/wrong-nebula/sculta) uses the same figure for its headless Blender baseline and documents GLB export. The reel’s tool identity is provisional. | As a static-prop experiment, export one simple crate to GLB and inspect its dimensions, face normals and pivot in the game’s normal asset pipeline. |
+
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22/R28/R35/R38 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26/R31 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18/R34 for Blender asset production, R13/R20/R40 for video-based animation, R36 for animation from text and poses, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, R37 for two-player wave playtests, R39 for audio investigation, R41 for arena booking research, R42 for billboard art, R43 for visual checks, and R01/R02/R03/R10/R15/R17/R23/R29/R32/R33 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22/R28/R35/R38/R44 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26/R31 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18/R34 for Blender asset production, R13/R20/R40 for video-based animation, R36 for animation from text and poses, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, R37 for two-player wave playtests, R39 for audio investigation, R41 for arena booking research, R42 for billboard art, R43 for visual checks, and R01/R02/R03/R10/R15/R17/R23/R29/R32/R33 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
