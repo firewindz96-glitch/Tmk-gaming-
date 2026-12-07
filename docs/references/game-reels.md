@@ -2,7 +2,7 @@
 
 Updated 8 December 2026 (Malaysia time)
 
-The index contains **44 Instagram references** (43 reels and one carousel). Reviewers could open 43 of those pages. R06 still has an unresolved screenshot-derived URL. Four additional [marked thumbnails](#marked-thumbnails-awaiting-reel-links) have game-development notes pending their original links.
+The index contains **48 Instagram references** (47 reels and one carousel). Reviewers could open 47 of those pages. R06 still has an unresolved screenshot-derived URL. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -66,8 +66,12 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R42 | [Editable billboard art with Unlimited SVG](https://www.instagram.com/reel/Dgk_TC4S8-g/) | Raster-to-vector artwork | Creator’s caption and Baidu’s repository reviewed | Turn an original arena sign into editable shapes |
 | R43 | [A one-page brief and visual check](https://www.instagram.com/reel/DfLJycADPst/) | Small game changes and visual QA | Caption compared with the Game Studios workflow guide | Verify a cooking-game scoreboard change on the headset |
 | R44 | [Super Toon FX impact effects](https://www.instagram.com/pilotostudiogames/reel/DgaFyiGxc0G/) | Unity spell impacts and visual clarity | Marked thumbnail matched to the publisher’s public reel and caption | Check simultaneous wand hits in the storm on Quest 3S |
+| R45 | [Health feedback after a hit](https://www.instagram.com/p/DdhLtbTlTRG/) | Player health and damage feedback | Marker 1 matched to the creator’s caption and a Godot demo frame | Show recent damage on the existing 3D hearts |
+| R46 | [Game-studio roles for a small prototype](https://www.instagram.com/p/Des-Nt-mRh8/) | Development planning and playtesting | Studio diagram and repository URL identified on screen | Separate Wave 1 pacing observations from spawn defects |
+| R47 | [Five game-development tools](https://www.instagram.com/p/DglJKupBJAT/) | Physics, terrain, effects, voxels and navigation | Creator’s tool list, a Jolt Physics frame and project documentation reviewed | Investigate whether a single zombie or only a crowd stalls around a prop |
+| R48 | [Five places to find Blender animation rigs](https://www.instagram.com/p/DglDrNsqoRZ/) | Character animation practice | Marker 6 matched to the caption and sampled catalog screens | Practice and verify planted feet over a walk cycle |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -664,21 +668,46 @@ Marker 4 shows Piloto Studio’s purple *Super Toon FX* title card. The starburs
 
 **Review scope.** Matched the marked thumbnail to the exact public post and checked its caption and the publisher’s listing on 8 December 2026. The headset test is proposed.
 
+[Piloto Studio’s creator profile](https://www.instagram.com/pilotostudiogames/) lists the two Super Toon FX reels (R27 and R44) and the cosmic effects reel (R28). Use the profile to find the studio’s own VFX and 3D work.
+
+## R45 — Showing how much health a hit took
+
+Pebbles (`@pebbles_dev`) recreates a health display in Godot and credits `@mii_misan` for the original example. In marker 1, both bars read 22/100, but the lower bar shows an extra pale segment. According to the creator, the main fill drains over 0.75 seconds, a second bar trails by 0.4 seconds, and the display flashes and shifts sideways when hit. Its color changes to amber at 50% health and red at 25%. The reel’s smooth-drain frame and caption were reviewed. [Original reel](https://www.instagram.com/p/DdhLtbTlTRG/)
+
+**Try in Zombie 1.** Update the 3D hearts to the player’s current HP as soon as a hit lands. Briefly highlight the portion just lost so the player can read the size of the hit. Keep the feedback on the hearts themselves. Test one hit, two hits close together and a potion before the highlight clears. Compare the displayed health with the actual value after each event, and check that the other player’s hearts respond only to changes in their own health.
+
+## R46 — Assigning design and QA roles in a small playtest
+
+`@tunestechtips` shows a three-tier game-studio diagram with creative and technical directors. The caption describes 49 Claude Code roles and recommends starting with a small prototype. The diagram resolves marker 2. A later frame shows the Donchitos/Claude-Code-Game-Studios repository address, confirming that this is a separate reel about the toolkit covered in R37. [Original reel](https://www.instagram.com/p/Des-Nt-mRh8/) · [Game-studio repository shown in the reel](https://github.com/Donchitos/Claude-Code-Game-Studios)
+
+**Try in Zombie 1.** Give a two-player Wave 1 recording to two reviewers. Ask the designer to timestamp the first moment the opening feels rushed. Ask QA to timestamp any zombie that first appears outside the storm. A pacing observation can lead to a timing adjustment. A repeatable spawn error gives the developer a location and an event to investigate.
+
+## R47 — Diagnosing a zombie crowd that stalls
+
+Manish Yadav (`@mrraoai`) names five projects in the caption. Jolt Physics handles rigid-body physics. Terrain3D provides editable terrain for Godot. Effekseer authors particle effects. Voxel Tools works with voxel terrain in Godot. Recast Navigation covers navigation meshes, path queries and crowd movement. The Jolt Physics segment was sampled. [Original reel](https://www.instagram.com/p/DglJKupBJAT/) · [Jolt Physics](https://github.com/jrouwe/JoltPhysics) · [Terrain3D](https://github.com/TokisanGames/Terrain3D) · [Effekseer](https://effekseer.github.io/en/) · [Voxel Tools](https://github.com/Zylann/godot_voxel) · [Recast Navigation](https://github.com/recastnavigation/recastnavigation)
+
+**Try in Zombie 1.** Using the game’s existing Unity navigation, send one zombie from a storm entrance to a fixed target behind a parked van. Repeat with a group from the same entrance. If the single zombie also stalls, inspect the route around the van and the available clearance. If only the group stalls, inspect its spacing and local avoidance. Record where each stall begins. Track foot sliding separately so a navigation change can be judged on its own.
+
+## R48 — Finding a Blender rig for walk-cycle practice
+
+`@turnthetables.sev` identifies all five resources from marker 6. In order, they are Blender Studio’s Character Library, Agora Community, Gumroad (search for “free blender rig”), AnimProps and BlendSwap. The Blender Studio and AnimProps catalog screens are visible in the reel. Choose an individual rig that supports the installed Blender version, and check its terms before distributing it with a game. [Original reel](https://www.instagram.com/p/DglDrNsqoRZ/) · [Blender Studio](https://studio.blender.org/characters/) · [Agora Community](https://agora.community/store/assets) · [Gumroad](https://gumroad.com/) · [AnimProps](https://animprops.com/) · [BlendSwap](https://blendswap.com/)
+
+**Try in Zombie 1.** Use a practice rig such as [Blender Studio’s Rain](https://studio.blender.org/characters/rain/v3/). In a walk that travels across a floor plane, mark where a foot first plants. Scrub until toe-off and check whether the planted sole slides away from that mark or floats above the floor. If testing the motion on the existing zombie rig in Unity, compare the same contacts at the approved walking speed.
+
+Reviewed on 8 December 2026. The four game applications above are proposed tests.
+
 ## Marked thumbnails awaiting reel links
 
-On 8 December 2026, TMK marked these additional clips in Instagram Saved. The notes below describe the visible thumbnails. Creator identities and individual reel URLs are still open, so these items are outside the numbered index.
+Of the marked thumbnails with a clear game-development use, only marker 7 still needs its original Instagram link. Its provisional tool identification sits outside the numbered index.
 
 | Marker | What the thumbnail establishes | Proposed game use |
 | --- | --- | --- |
-| 1 | Two health displays both read **22/100**. The lower one has a pale segment beyond the pink fill. The still shows the visual difference but leaves the animation timing open. | Try a short highlight on the portion just lost from Zombie 1’s 3D heart display. After two quick hits and a potion, check that the current health is immediately clear each time. |
-| 2 | A game-studio diagram shows creative and technical director roles. Those roles also appear in the [Claude Code Game Studios project](https://github.com/Donchitos/Claude-Code-Game-Studios) covered by R37. | Reuse R37’s two-player Wave 1 playtest brief. Record one observation about pacing and one about spawn behavior so each can be checked independently. |
-| 6 | The title advertises five websites for Blender animation rigs. The sites themselves are outside the visible frame. | Practice a planted-foot walk cycle with a rig suited to the installed Blender version. Check foot slip in a fixed ground view. [Blender Studio’s Rain rig](https://studio.blender.org/characters/rain/v3/) is an independently sourced practice option. |
 | 7 | A cube viewport and **953 MB** accompany a Blender replacement claim. [Sculta’s own comparison](https://github.com/wrong-nebula/sculta) uses the same figure for its headless Blender baseline and documents GLB export. WrongNebula announced the modeling tool as Forma and described its scope as procedural modeling. The marked reel’s creator and URL are still unverified. [Developer’s launch post](https://x.com/WrongNebula/status/2128203228391395390) | As a static-prop experiment, export one simple crate to GLB and inspect its dimensions, face normals and pivot in the game’s normal asset pipeline. |
 
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22/R28/R35/R38/R44 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26/R31 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18/R34 for Blender asset production, R13/R20/R40 for video-based animation, R36 for animation from text and poses, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, R37 for two-player wave playtests, R39 for audio investigation, R41 for arena booking research, R42 for billboard art, R43 for visual checks, and R01/R02/R03/R10/R15/R17/R23/R29/R32/R33 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. Use R04/R08/R11/R22/R28/R35/R38/R44 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26/R31 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18/R34 for Blender asset production, R13/R20/R40 for video-based animation, R36 for animation from text and poses, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, R37 for two-player wave playtests, R39 for audio investigation, R41 for arena booking research, R42 for billboard art, R43 for visual checks, R45 for player health feedback, R46 for assigning playtest roles, R47 for route and crowd tests, R48 for walk-cycle practice, and R01/R02/R03/R10/R15/R17/R23/R29/R32/R33 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
