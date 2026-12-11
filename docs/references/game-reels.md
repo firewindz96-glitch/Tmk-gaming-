@@ -1,8 +1,8 @@
 # Game Reel References
 
-Updated 8 December 2026 (Malaysia time)
+Updated 11 December 2026 (Malaysia time)
 
-The index contains **48 Instagram references** (47 reels and one carousel). Reviewers could open 47 of those pages. R06 still has an unresolved screenshot-derived URL. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **49 Instagram references** (48 reels and one carousel). Reviewers could open 47 of those pages. R06 still has an unresolved screenshot-derived URL; R49 is a direct link whose content could not be retrieved. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -70,8 +70,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R46 | [Game-studio roles for a small prototype](https://www.instagram.com/p/Des-Nt-mRh8/) | Development planning and playtesting | Studio diagram and repository URL identified on screen | Separate Wave 1 pacing observations from spawn defects |
 | R47 | [Five game-development tools](https://www.instagram.com/p/DglJKupBJAT/) | Physics, terrain, effects, voxels and navigation | Creator’s tool list, a Jolt Physics frame and project documentation reviewed | Investigate whether a single zombie or only a crowd stalls around a prop |
 | R48 | [Five places to find Blender animation rigs](https://www.instagram.com/p/DglDrNsqoRZ/) | Character animation practice | Marker 6 matched to the caption and sampled catalog screens | Practice and verify planted feet over a walk cycle |
+| R49 | [Unreviewed reel](https://www.instagram.com/reel/Dgx3oohIRFV/) | Unknown | Link retained; page, embed and caption unavailable during review | Resolve content before selecting a game application |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 was supplied as a direct link on 11 December 2026 and awaits content review. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -695,6 +696,16 @@ Manish Yadav (`@mrraoai`) names five projects in the caption. Jolt Physics handl
 **Try in Zombie 1.** Use a practice rig such as [Blender Studio’s Rain](https://studio.blender.org/characters/rain/v3/). In a walk that travels across a floor plane, mark where a foot first plants. Scrub until toe-off and check whether the planted sole slides away from that mark or floats above the floor. If testing the motion on the existing zombie rig in Unity, compare the same contacts at the approved walking speed.
 
 Reviewed on 8 December 2026. The four game applications above are proposed tests.
+
+## R49 — Reel awaiting content review
+
+**Source:** [Original reel](https://www.instagram.com/reel/Dgx3oohIRFV/) · Direct link supplied 11 December 2026 (Malaysia time).
+
+**Review scope:** Attempted the original Instagram page, post and embed variants, exact-ID search, and connected browser access. None returned the reel or its caption. The creator and subject remain unverified. This is an access limitation, not evidence that the reel was deleted or private.
+
+**Proposed Codex use:** Preserve as a research lead. Review the actual clip or a user-supplied recording and caption before identifying techniques, assigning it to a wand or proposing any game change. Do not infer the effect from the other reels in the collection.
+
+**Status:** Unreviewed; no asset, tool installation or game change.
 
 ## Marked thumbnails awaiting reel links
 
