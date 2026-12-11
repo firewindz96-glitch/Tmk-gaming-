@@ -2,7 +2,7 @@
 
 Updated 12 December 2026 (Malaysia time)
 
-The index contains **51 Instagram references** (50 reels and one carousel). Reviewers could open 47 of those pages. R06 still has an unresolved screenshot-derived URL; R49–R51 are direct links whose content could not be retrieved. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **52 Instagram references** (51 reels and one carousel). Reviewers could open 47 of those pages. R06 still has an unresolved screenshot-derived URL; R49–R52 are direct links whose content could not be retrieved. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -73,8 +73,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R49 | [Unreviewed reel](https://www.instagram.com/reel/Dgx3oohIRFV/) | Unknown | Link retained; page, embed and caption unavailable during review | Resolve content before selecting a game application |
 | R50 | [Unreviewed reel](https://www.instagram.com/reel/DgyHGgWTra2/) | Unknown | Link retained; original page, embed and caption inaccessible | Verify content before assigning a game use |
 | R51 | [Unreviewed reel](https://www.instagram.com/reel/Dgz9KSiB6bp/) | Unknown | Link retained; reel and caption inaccessible during review | Verify content before selecting a game application |
+| R52 | [Unreviewed reel](https://www.instagram.com/reel/DgxbTc0hbu_/) | Unknown | Link retained; reel and caption unavailable during review | Review the source before assigning a game application |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51 was supplied on 12 December 2026. These direct links await content review. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51 and R52 were supplied on 12 December 2026. These direct links await content review. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -728,6 +729,16 @@ Reviewed on 8 December 2026. The four game applications above are proposed tests
 **Proposed Codex use:** Retain the link as a research lead. Review the clip or a user-provided recording or screenshot before assigning an effect, asset, tool or game application.
 
 **Status:** Unreviewed. No asset acquisition, installation or game changes.
+
+## R52 — Reel awaiting content review
+
+**Source:** [Original reel](https://www.instagram.com/reel/DgxbTc0hbu_/) · Direct link supplied 12 December 2026 (Malaysia time).
+
+**Review scope:** Web retrieval of the reel, post and embed variants failed, and an exact-ID search returned no results. The connected browser was unavailable without its originating browser context. Creator, subject and techniques remain unverified. These access limitations do not establish that the reel was deleted or made private.
+
+**Proposed Codex use:** Retain as a research lead for Zombie 1 and other game projects. Inspect the actual clip or a supplied recording or screenshot before identifying an effect, tool or application.
+
+**Status:** Unreviewed. No assets acquired, tools installed or game code changed.
 
 ## Marked thumbnails awaiting reel links
 
