@@ -2,7 +2,7 @@
 
 Updated 11 December 2026 (Malaysia time)
 
-The index contains **49 Instagram references** (48 reels and one carousel). Reviewers could open 47 of those pages. R06 still has an unresolved screenshot-derived URL; R49 is a direct link whose content could not be retrieved. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **50 Instagram references** (49 reels and one carousel). Reviewers could open 47 of those pages. R06 still has an unresolved screenshot-derived URL; R49 and R50 are direct links whose content could not be retrieved. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -71,8 +71,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R47 | [Five game-development tools](https://www.instagram.com/p/DglJKupBJAT/) | Physics, terrain, effects, voxels and navigation | Creator’s tool list, a Jolt Physics frame and project documentation reviewed | Investigate whether a single zombie or only a crowd stalls around a prop |
 | R48 | [Five places to find Blender animation rigs](https://www.instagram.com/p/DglDrNsqoRZ/) | Character animation practice | Marker 6 matched to the caption and sampled catalog screens | Practice and verify planted feet over a walk cycle |
 | R49 | [Unreviewed reel](https://www.instagram.com/reel/Dgx3oohIRFV/) | Unknown | Link retained; page, embed and caption unavailable during review | Resolve content before selecting a game application |
+| R50 | [Unreviewed reel](https://www.instagram.com/reel/DgyHGgWTra2/) | Unknown | Link retained; original page, embed and caption inaccessible | Verify content before assigning a game use |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 was supplied as a direct link on 11 December 2026 and awaits content review. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied as direct links on 11 December 2026 and await content review. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -706,6 +707,16 @@ Reviewed on 8 December 2026. The four game applications above are proposed tests
 **Proposed Codex use:** Preserve as a research lead. Review the actual clip or a user-supplied recording and caption before identifying techniques, assigning it to a wand or proposing any game change. Do not infer the effect from the other reels in the collection.
 
 **Status:** Unreviewed; no asset, tool installation or game change.
+
+## R50 — Reel awaiting content review
+
+**Source:** [Original reel](https://www.instagram.com/reel/DgyHGgWTra2/) · Direct link supplied 11 December 2026 (Malaysia time).
+
+**Review scope:** The original Instagram reel, post and embed URLs could not be accessed through web retrieval; exact-ID searches returned no relevant caption or media. Connected browser access was unavailable without the originating browser context. Creator, subject and possible relationship to the remaining marked thumbnail are unverified.
+
+**Proposed Codex use:** Keep as a research lead for the game. Do not assign a wand, attack effect, asset or tool until the actual reel or a supplied screenshot/recording has been reviewed.
+
+**Status:** Unreviewed. No installation, asset acquisition or game changes.
 
 ## Marked thumbnails awaiting reel links
 
