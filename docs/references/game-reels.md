@@ -2,7 +2,7 @@
 
 Updated 16 December 2026 (Malaysia time)
 
-The index contains **57 Instagram references** (56 reels and one carousel). Reviewers could open 47 of those pages. R06 still has an unresolved screenshot-derived URL; R49–R57 are direct links whose content could not be retrieved. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **58 Instagram references** (56 reels, one carousel and one profile). Reviewers could open 47 of those pages. R06 still has an unresolved screenshot-derived URL; R49–R57 are direct links whose content could not be retrieved. R58 is a profile awaiting direct review; an external same-name tool listing is recorded as a research lead. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -79,8 +79,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R55 | [Unreviewed reel](https://www.instagram.com/reel/Dg3ehgLxKPz/) | Unknown | Link retained; reel and caption inaccessible during review | Inspect source before selecting a game application |
 | R56 | [Unreviewed reel](https://www.instagram.com/reel/Dg_Raz8Nwb-/) | Unknown | Link retained; reel and caption unavailable during review | Inspect source before selecting a game application |
 | R57 | [Unreviewed reel](https://www.instagram.com/reel/Dg-hrNTIeUd/) | Unknown | Link retained; reel and caption unavailable during review | Inspect source before selecting a game application |
+| R58 | [Squashy.dev profile](https://www.instagram.com/squashy.dev/) | Game-feel research lead | Instagram profile and same-named website inaccessible; third-party listing reviewed, connection unverified | Compare combat feedback variants before adopting changes |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. These direct links await content review. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. These direct links await content review. R58 is a profile supplied on 16 December 2026. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -794,6 +795,16 @@ Reviewed on 8 December 2026. The four game applications above are proposed tests
 **Proposed Codex use:** Retain as a research lead. Inspect the original clip or a supplied screenshot or recording before assigning an attack effect, asset, tool or other game application.
 
 **Status:** Unreviewed. No tools installed, assets acquired or game code changed.
+
+## R58 — Squashy.dev game-feel research lead
+
+**Source:** [Instagram profile](https://www.instagram.com/squashy.dev/) · Supplied 16 December 2026 (Malaysia time). This is a profile, not an individual reel.
+
+**Review scope:** The Instagram profile and https://squashy.dev/ were inaccessible through web retrieval. A [ThorRank listing](https://thorrank.com/squashy.dev) describes a same-named tool for identifying flat-feeling moments in games, comparing alternative looks side by side and handing a selected option to a development agent. The listing describes waitlist access. Its connection to the Instagram account, current release status, features, engine support and Codex integration are not verified. No individual posts or demonstrations were reviewed.
+
+**Proposed Codex use (our own test, not a verified feature of Squashy):** For Zombie 1 or the interactive zombie game, record a baseline hit with an existing attack. Create two controlled variants in a test scene: one emphasizing impact flash and timing, the other emphasizing a brief enemy reaction and sound. Capture the same camera angle, attack, target and timing side by side. Keep damage, reach, cooldowns and approved mechanics unchanged. Select the variant that improves clarity and perceived impact, and check frame cost on the actual target device. For VR, avoid forced camera movement and verify readability from each player's view. See R04, R08, R11, R27, R38 and R44 for related combat-feedback references.
+
+**Status:** Profile saved; external tool lead only. No waitlist registration, tool installation or game implementation performed.
 
 ## Marked thumbnails awaiting reel links
 
