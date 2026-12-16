@@ -1,8 +1,8 @@
 # Game Reel References
 
-Updated 14 December 2026 (Malaysia time)
+Updated 16 December 2026 (Malaysia time)
 
-The index contains **55 Instagram references** (54 reels and one carousel). Reviewers could open 47 of those pages. R06 still has an unresolved screenshot-derived URL; R49–R55 are direct links whose content could not be retrieved. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **56 Instagram references** (55 reels and one carousel). Reviewers could open 47 of those pages. R06 still has an unresolved screenshot-derived URL; R49–R56 are direct links whose content could not be retrieved. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -77,8 +77,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R53 | [Unreviewed reel](https://www.instagram.com/reel/Dg0S1gbS4xX/) | Unknown | Link retained; reel and caption unavailable during review | Review source before selecting a game application |
 | R54 | [Unreviewed reel](https://www.instagram.com/reel/Dgzr7pVNDps/) | Unknown | Link retained; reel and caption unavailable during review | Inspect the source before selecting a game application |
 | R55 | [Unreviewed reel](https://www.instagram.com/reel/Dg3ehgLxKPz/) | Unknown | Link retained; reel and caption inaccessible during review | Inspect source before selecting a game application |
+| R56 | [Unreviewed reel](https://www.instagram.com/reel/Dg_Raz8Nwb-/) | Unknown | Link retained; reel and caption unavailable during review | Inspect source before selecting a game application |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026. These direct links await content review. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 was supplied on 16 December 2026. These direct links await content review. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -768,6 +769,16 @@ Reviewed on 8 December 2026. The four game applications above are proposed tests
 **Source:** [Original reel](https://www.instagram.com/reel/Dg3ehgLxKPz/) · Direct link supplied 14 December 2026 (Malaysia time).
 
 **Review scope:** The reel and captioned embed were inaccessible through web retrieval. Exact-ID search returned no results. Connected browser access was unavailable without its originating browser context. The creator, subject and techniques remain unverified; this does not establish that the reel has been deleted or made private.
+
+**Proposed Codex use:** Retain as a research lead. Inspect the original clip or a supplied screenshot or recording before assigning an attack effect, asset, tool or other game application.
+
+**Status:** Unreviewed. No tools installed, assets acquired or game code changed.
+
+## R56 — Reel awaiting content review
+
+**Source:** [Original reel](https://www.instagram.com/reel/Dg_Raz8Nwb-/) · Direct link supplied 16 December 2026 (Malaysia time).
+
+**Review scope:** Web retrieval of the original reel and captioned embed failed; exact-ID search returned no results. Connected browser access was unavailable without its originating browser context. Creator, subject and techniques remain unverified. These access limitations do not establish that the reel has been deleted or made private.
 
 **Proposed Codex use:** Retain as a research lead. Inspect the original clip or a supplied screenshot or recording before assigning an attack effect, asset, tool or other game application.
 
