@@ -2,7 +2,7 @@
 
 Updated 17 December 2026 (Malaysia time)
 
-The index contains **59 Instagram references** (57 reels, one carousel and one profile). Reviewers could open 47 of those pages. R06 still has an unresolved screenshot-derived URL; R49–R57 and R59 are direct links whose content could not be retrieved. R58 is a profile awaiting direct review; an external same-name tool listing is recorded as a research lead. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **60 Instagram references** (58 reels, one carousel and one profile). Reviewers could open 47 of those pages. R06 still has an unresolved screenshot-derived URL; R49–R57 and R59–R60 are direct links whose content could not be retrieved. R58 is a profile awaiting direct review; an external same-name tool listing is recorded as a research lead. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -81,8 +81,9 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R57 | [Unreviewed reel](https://www.instagram.com/reel/Dg-hrNTIeUd/) | Unknown | Link retained; reel and caption unavailable during review | Inspect source before selecting a game application |
 | R58 | [Squashy.dev profile](https://www.instagram.com/squashy.dev/) | Game-feel research lead | Instagram profile and same-named website inaccessible; third-party listing reviewed, connection unverified | Compare combat feedback variants before adopting changes |
 | R59 | [Unreviewed reel](https://www.instagram.com/reel/Dg-adBzuD8X/) | Unknown | Link retained; reel and caption unavailable during review | Inspect source before selecting a game application |
+| R60 | [Unreviewed reel](https://www.instagram.com/reel/DhA51fauHap/) | Unknown | Link retained; reel and caption unavailable during review | Inspect source before selecting a game application |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. These direct links await content review. R58 is a profile supplied on 16 December 2026. R59 is a reel supplied on 17 December 2026 awaiting content review. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. These direct links await content review. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026 awaiting content review. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -814,6 +815,16 @@ Reviewed on 8 December 2026. The four game applications above are proposed tests
 **Review scope:** Attempted to open the original reel and captioned embed; neither was accessible through web retrieval. Exact-ID search returned no results. Creator, subject and techniques remain unverified. This does not establish that the reel was deleted or made private.
 
 **Proposed Codex use:** Keep the link as a research lead. Inspect the actual clip or a supplied screenshot or recording before assigning a technique, asset, tool or game application.
+
+**Status:** Unreviewed. No tools installed, assets acquired or game code changed.
+
+## R60 — Reel awaiting content review
+
+**Source:** [Original reel](https://www.instagram.com/reel/DhA51fauHap/) · Direct link supplied 17 December 2026 (Malaysia time).
+
+**Review scope:** The original reel and captioned embed were inaccessible through web retrieval. An exact-ID web search returned no results. Creator, subject and techniques remain unverified. These results do not establish that the reel was deleted or made private.
+
+**Proposed Codex use:** Preserve as a research lead. Review the actual clip or a supplied screenshot or recording before identifying techniques or assigning a game application.
 
 **Status:** Unreviewed. No tools installed, assets acquired or game code changed.
 
