@@ -1,8 +1,8 @@
 # Game Reel References
 
-Updated 17 December 2026 (Malaysia time)
+Updated 20 December 2026 (Malaysia time)
 
-The index contains **60 Instagram references** (58 reels, one carousel and one profile). Reviewers could open 47 of those pages. R06 still has an unresolved screenshot-derived URL; R49–R57 and R59–R60 are direct links whose content could not be retrieved. R58 is a profile awaiting direct review; an external same-name tool listing is recorded as a research lead. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **68 Instagram references** (58 reels, one carousel and nine profiles). See [attack effects by type](#attack-effects-by-type) for a quick comparison. Reviewers could open 47 of the first 60 pages. R06 has an unresolved screenshot-derived URL. R49–R57 and R59–R60 await reel review. R58 is an unverified profile with a related tool lead. R61–R68 are creator profiles reviewed from screenshots. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -82,8 +82,16 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R58 | [Squashy.dev profile](https://www.instagram.com/squashy.dev/) | Game-feel research lead | Instagram profile and same-named website inaccessible; third-party listing reviewed, connection unverified | Compare combat feedback variants before adopting changes |
 | R59 | [Unreviewed reel](https://www.instagram.com/reel/Dg-adBzuD8X/) | Unknown | Link retained; reel and caption unavailable during review | Inspect source before selecting a game application |
 | R60 | [Unreviewed reel](https://www.instagram.com/reel/DhA51fauHap/) | Unknown | Link retained; reel and caption unavailable during review | Inspect source before selecting a game application |
+| R61 | [Kue Labs](https://www.instagram.com/kue_lab/) | Elemental attacks and shields | Profile screenshot and three Godot pack listings | Compare the same attack shape across elements |
+| R62 | [CGHOW](https://www.instagram.com/cghow.com_/) | Area spells and healing | Profile screenshot and related Niagara tutorial outline | Separate the warning circle, strike and recovery |
+| R63 | [YorusDevs](https://www.instagram.com/yorusdevs/) | Blast effects and character motion | Two profile screenshots and related YouTube descriptions | Break up smoke and check foot sliding |
+| R64 | [DotMoss](https://www.instagram.com/dotmoss_/) | Lightning and status cues | Profile screenshot only | Keep the contact point steady and distinguish healing from damage |
+| R65 | [Piloto Studio](https://www.instagram.com/pilotostudiogames/) | Ground impacts and portals | Profile screenshot, studio links and earlier reels | Compare a danger boundary with the impact burst |
+| R66 | [Motion by Krit](https://www.instagram.com/motionbykrit/) | Damage and reward feedback | Profile screenshot and creator’s sound catalog | Make one hit distinct from a miss or pickup |
+| R67 | [Walldoff Assets](https://www.instagram.com/walldoffassets/) | Unity effects and surface hits | Profile screenshot and Unity asset listings | Check where a projected effect lands and when it clears |
+| R68 | [Hovl Studio](https://www.instagram.com/hovl.vfx/) | Elemental spells | Profile screenshot, R22 and related Unity examples | Keep a vortex grounded as it grows |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. These direct links await content review. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026 awaiting content review. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. These direct links await content review. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026 awaiting content review. R61–R68 come from nine screenshots supplied on 20 December 2026. R63 combines both YorusDevs views. R65 indexes the Piloto Studio profile previously linked from R44. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Reference 01 — AI tools for game development
 
@@ -680,7 +688,7 @@ Marker 4 shows Piloto Studio’s purple *Super Toon FX* title card. The starburs
 
 **Review scope.** Matched the marked thumbnail to the exact public post and checked its caption and the publisher’s listing on 8 December 2026. The headset test is proposed.
 
-[Piloto Studio’s creator profile](https://www.instagram.com/pilotostudiogames/) lists the two Super Toon FX reels (R27 and R44) and the cosmic effects reel (R28). Use the profile to find the studio’s own VFX and 3D work.
+[Piloto Studio’s creator profile](#r65--piloto-studio-ground-impacts-and-portals) lists the two Super Toon FX reels (R27 and R44) and the cosmic effects reel (R28). Use the profile to find the studio’s own VFX and 3D work.
 
 ## R45 — Showing how much health a hit took
 
@@ -828,6 +836,79 @@ Reviewed on 8 December 2026. The four game applications above are proposed tests
 
 **Status:** Unreviewed. No tools installed, assets acquired or game code changed.
 
+## Attack effects by type
+
+Start with the effect you need. The links combine earlier reels with the eight creator profiles below.
+
+| Effect | What to look for | Guide entries |
+| --- | --- | --- |
+| Fire and explosions | Flash at contact, separated smoke puffs and a short scorch mark | [R63](#r63--yorusdevs-blast-effects-and-planted-feet) · [R67](#r67--walldoff-surface-hits-and-portals) · [R66](#r66--motion-by-krit-damage-feedback) |
+| Lightning | Changing branches with a steady endpoint | [R38](#r38--anime-lightning-textures) · [R64](#r64--dotmoss-lightning-and-status-cues) · [R44](#r44--readable-wand-impacts-in-the-storm) |
+| Ice and ground spikes | Spear, prison, frost shield, thorn wave and earth cracks | [R61](#r61--kue-labs-elemental-spell-shapes) · [R08](#r08--earth-spell-feedback-upgrades) |
+| Wind and tornadoes | Wind-up, funnel, ground radius and fading wisps | [R35](#r35--wind-meshes-for-the-shroud) · [R22](#r22--elemental-tornado-spell-animation) · [R68](#r68--hovl-studio-bursts-and-tornadoes) · [R61](#r61--kue-labs-elemental-spell-shapes) |
+| Void and energy orbs | Rim, charged core, travelling sphere and release | [R28](#r28--a-readable-wind-orb-for-the-shroud) · [R63](#r63--yorusdevs-blast-effects-and-planted-feet) |
+| Beams and area strikes | Ground circle, central beam, shockwave and stomp | [R62](#r62--cghow-beam-strikes-and-healing-circles) · [R65](#r65--piloto-studio-ground-impacts-and-portals) · [R27](#r27--a-ground-warning-for-the-road-wardens-stomp) |
+| Slashes and spin attacks | Curved trails, repeated strikes and a readable pivot | [R61](#r61--kue-labs-elemental-spell-shapes) · [R63](#r63--yorusdevs-blast-effects-and-planted-feet) · [R68](#r68--hovl-studio-bursts-and-tornadoes) |
+| Hit confirmation | Target flash, sound, visible damage and health loss | [R44](#r44--readable-wand-impacts-in-the-storm) · [R66](#r66--motion-by-krit-damage-feedback) · [R45](#r45--showing-how-much-health-a-hit-took) |
+| Healing, shields and portals | Compare non-attack shapes against hazards | [R64](#r64--dotmoss-lightning-and-status-cues) · [R62](#r62--cghow-beam-strikes-and-healing-circles) · [R61](#r61--kue-labs-elemental-spell-shapes) · [R67](#r67--walldoff-surface-hits-and-portals) |
+
+**Review scope and status for R61–R68.** On 20 December 2026, we reviewed nine profile screenshots. The index links to the accounts shown. Instagram required sign-in to view their grids, so individual posts are identified only where an earlier entry already has a source. Additional links below point to the creators’ own listings, descriptions or chapter guides. These are ideas for testing. No new reels were watched, assets imported or game changes tested in this review.
+
+## R61 — Kue Labs elemental spell shapes
+
+[Kue Labs](https://kue-labs.itch.io/) (@kue_lab) shows three themed sets in the screenshot. The creator’s listings identify five effects in each. The Cryo Thundra artwork also matches the blue set in the screenshot.
+
+| Set | Attack shapes | Control and defense |
+| --- | --- | --- |
+| [Aurea Fyllo](https://kue-labs.itch.io/aurea-fyllo-autumn-godot-3d-vfx-pack) | Maple beam, leaf slashes, autumn vortex, thorn wave | Translucent shield |
+| [Cryo Thundra](https://kue-labs.itch.io/cryo-thundra-ice-godot-vfx-3d-effects) | Ice spear, slashes, blizzard funnel | Ice prison and frost shield |
+| [Sakura Flora](https://kue-labs.itch.io/sakura-flora-godot-vfx-3d-effects) | Flower beam, petal slashes, blossom tornado, thorn wave | Translucent shield |
+
+**Try in Zombie 1.** Sketch an original slash and a shield at the same size. Give the slash a taper and an open leading edge. Keep the shield’s outline closed. Check that a player can tell them apart in a grayscale capture against fog before adding elemental colors. All three packs target Godot. Use the shape comparison when designing original Unity effects.
+
+## R62 — CGHOW beam strikes and healing circles
+
+The @cghow.com_ screenshot separates *Restoration Bloom*, *Celestial Cascade* and *Arcane Burst* into component images. Look for the curling vine and rising specks, the straight column over a rune, and the spiral inside an expanding ring. Ashif Ali’s related [UE5 Niagara beam tutorial](https://cghow.com/magical-beam-strike-aoe-tutorial-ue5-niagara-vfx/) lists a beam material at 0:54, moving streaks at 5:22 and rings at 8:20. The chapter list is a separate source.
+
+**Try in Zombie 1.** For an existing area strike, draw its boundary during the wind-up. Trigger the column at the hit event, then let the specks fade. Compare this with an upward healing cue using a plus shape. Check whether a player can identify the safe and dangerous areas with the colors removed. Build the layers with tools available in the target engine.
+
+## R63 — YorusDevs blast effects and planted feet
+
+The two @yorusdevs screenshots show a dark sphere with a bright violet rim, smoke around a fiery explosion, energy orbs, a beam, a spinning attack, animated textures and a foot-sliding example. R38 covers the creator’s separate lightning reel.
+
+- **Fire wand.** The creator’s related Unreal video covers [ground response at 4:18](https://www.youtube.com/watch?v=8SPHFJUQk1s&t=258s), [smoke breakup at 6:19](https://www.youtube.com/watch?v=8SPHFJUQk1s&t=379s) and [Violet Void at 8:48](https://www.youtube.com/watch?v=8SPHFJUQk1s&t=528s). The creator flags rapid flashes. Try one short, bright contact mark and a few separated smoke puffs. Compare two quick hits in the rain. The second contact and the zombie’s next movement should stay visible.
+- **Animation.** The description of the [Blender boar short](https://www.youtube.com/watch?v=yyf7S3ViJ5I) calls out a planted front hoof as the body travels forward. For a zombie walk, mark the heel or toe supporting the body against a floor grid. Check for drift during contact at gameplay speed and through the loop seam after export. See R30 and R48.
+
+## R64 — DotMoss lightning and status cues
+
+The @dotmoss_ screenshot pairs a rough lightning shape with a blue strike that has a bright contact point. The status studies show green crosses and rings alongside separate orange arrows and angular lines. Their timing, software and exact in-game meanings are unknown.
+
+**Try in Zombie 1.** Draw three variations of the lightning wand’s bolt with the same endpoint. Keep the base fixed at the confirmed hit while changing the branches above it. Review successive frames from both players’ viewpoints. The bolt should stay on the struck target, and a healing cross nearby should remain easy to distinguish from the sparks. See R38 for the texture study.
+
+## R65 — Piloto Studio ground impacts and portals
+
+The @pilotostudiogames screenshot shows an ember-edged crater, a gold radial burst, translucent spheres, a green portal and reward cubes. The [studio’s links](https://pilotostudio.com/links/) lead to its stores. For individual reels, see [R27](#r27--a-ground-warning-for-the-road-wardens-stomp) for ground warnings, [R28](#r28--a-readable-wind-orb-for-the-shroud) for radial attacks and [R44](#r44--readable-wand-impacts-in-the-storm) for simultaneous hits. The screenshot alone does not identify which pack contains each tile.
+
+**Try in Zombie 1.** Compare a thin perimeter before the Road Warden’s stomp with a short burst at footfall. Place one test target just inside the damage radius and one just outside. Both players should see which one is at risk before impact, even with a second spell nearby. Keep decorative sparks from suggesting a larger damage area.
+
+## R66 — Motion by Krit damage feedback
+
+The @motionbykrit screenshot compares damage feedback before and after a change. A number stands out above the struck character in the second view. The other covers include hitboxes, coin pickups, shop purchases, campfire lighting and card reveals. Krit’s [sound catalog](https://motionwithkrit.itch.io/game-feel-sfx-pack) separates impact, damage and reward sounds.
+
+**Try in Zombie 1.** Trigger a small target flash and a short sound from the confirmed hit event. Compare a miss, one hit and two rapid hits against the damage log. A miss should give no hit signal. Each confirmed hit should give one, even when both wands fire. Keep the player’s own health feedback separate as in R45. Try this without moving the headset camera.
+
+## R67 — Walldoff surface hits and portals
+
+The @walldoffassets screenshot shows a scan, bubbles, a pink spray, a glowing sphere and a ring of sparks. Related Unity examples include [Detective Vision](https://www.walldoffassetlibrary.com/assets/detective-vision), [Ink Painting](https://www.walldoffassetlibrary.com/assets/ink-painting) and [Spark Portal](https://www.walldoffassetlibrary.com/assets/spark-portal). The ink example specifies Unity 6000.5+, URP 17.5+ and non-overlapping UVs. Check the actual renderer and asset terms before considering any package.
+
+**Try in Zombie 1.** Use an original, temporary scorch mark for a fire wand hitting a wall. Orient it to the surface at the collision point. Fire at a flat wall, a corner and a moving target. Check that the mark never floats beyond the wall, stays off unrelated objects and clears when the effect is reused. Treat scanning and portals as separate research topics.
+
+## R68 — Hovl Studio bursts and tornadoes
+
+The @hovl.vfx screenshot shows a low green burst, a narrow violet column with a ring and a turquoise funnel. [R22](#r22--elemental-tornado-spell-animation) covers the earlier elemental tornado reel. Hovl’s separate [Unity tornado demo](https://www.youtube.com/watch?v=0jtht7mbPdQ) and [fire and water slash breakdown](https://www.youtube.com/watch?v=oq_nSah5jGI&t=184s) offer related examples. The exact packages behind the three covers remain unconfirmed.
+
+**Try in Zombie 1.** For The Shroud’s wind attack, keep a thin ground ring at the hazard radius. Let the top of the funnel widen independently. Check the ground edge in both eyes while another player casts through the storm. Interrupt the attack and verify that the ring and damage end together. Compare frame time on Quest 3S with and without the decorative wisps.
+
 ## Marked thumbnails awaiting reel links
 
 Of the marked thumbnails with a clear game-development use, only marker 7 still needs its original Instagram link. Its provisional tool identification sits outside the numbered index.
@@ -839,7 +920,7 @@ Of the marked thumbnails with a clear game-development use, only marker 7 still 
 ## How Codex should use this collection
 
 1. Inspect the actual repository and existing project instructions before selecting a reference.
-2. Read entries that match the task. Use R04/R08/R11/R22/R28/R35/R38/R44 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26/R31 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18/R34 for Blender asset production, R13/R20/R40 for video-based animation, R36 for animation from text and poses, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, R37 for two-player wave playtests, R39 for audio investigation, R41 for arena booking research, R42 for billboard art, R43 for visual checks, R45 for player health feedback, R46 for assigning playtest roles, R47 for route and crowd tests, R48 for walk-cycle practice, and R01/R02/R03/R10/R15/R17/R23/R29/R32/R33 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
+2. Read entries that match the task. For combat visuals, start with [attack effects by type](#attack-effects-by-type). Use R04/R08/R11/R22/R28/R35/R38/R44 for spell polish, R27 for boss attack warnings, R05/R09/R14/R26/R31 for environment work, R21 for water materials, R07 for enemy performance, R24 for profiling a storm encounter on Quest 3S, R12/R18/R34 for Blender asset production, R13/R20/R40 for video-based animation, R36 for animation from text and poses, R19 for animation arcs and spacing, R25 for upper-body poses over locomotion, R30 for footstep timing, R37 for two-player wave playtests, R39 for audio investigation, R41 for arena booking research, R42 for billboard art, R43 for visual checks, R45 for player health feedback, R46 for assigning playtest roles, R47 for route and crowd tests, R48 for walk-cycle practice, and R01/R02/R03/R10/R15/R17/R23/R29/R32/R33 for tool or workflow evaluation. R15 is also a candidate for standalone browser prototypes. Consult R17 for audio-driven facial-animation research and R18 for humanoid base meshes, rigging and export preparation. For landscape, sky or atmosphere studies, read R16 and the [Blender learning notes](../blender/reel-16-environments-and-atmosphere.md).
 3. Treat creator explanations as reference evidence. Verify the relevant technique in primary documentation and the current engine/version before relying on it.
 4. Turn a selected idea into an observable requirement, a focused implementation task and appropriate validation. Keep existing user decisions authoritative.
 5. Resolve unknown tool identities and inaccessible sources before using them. Inspect license and asset provenance when importing code, models or content.
