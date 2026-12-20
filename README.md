@@ -4,8 +4,8 @@ Game-development reel references and practical notes for future Codex work on Zo
 
 ## Start here
 
-- [Game reel reference guide](docs/references/game-reels.md) — 79 indexed Instagram references (69 reels, one carousel and nine profiles), with source links, review status and proposed applications. One [marked thumbnail awaits its reel link](docs/references/game-reels.md#marked-thumbnails-awaiting-reel-links).
-- [Developer reels reviewed on 21 December](docs/references/game-reels.md#developer-reels-reviewed-on-21-december-2026) — 11 shared links and 11 additional public reels on boss attacks, foot contact, spell effects and game feedback.
+- [Game reel reference guide](docs/references/game-reels.md) — 80 indexed Instagram references (70 reels, one carousel and nine profiles), with source links, review status and proposed applications. One [marked thumbnail awaits its reel link](docs/references/game-reels.md#marked-thumbnails-awaiting-reel-links).
+- [Developer reels reviewed on 21 December](docs/references/game-reels.md#developer-reels-reviewed-on-21-december-2026) — 12 shared links and 11 additional public reels on [axe impact](docs/references/game-reels.md#r80--making-an-axe-hit-feel-heavy), boss attacks, foot contact, spell effects and game feedback.
 - [Attack effects by type](docs/references/game-reels.md#attack-effects-by-type) — jump to fire, lightning, ice, wind, void, beams, melee attacks and hit feedback. R61–R68 cover eight creator profiles from nine screenshots, with proposed Zombie 1 checks.
 - [Blender game-prop workflow](docs/references/game-reels.md#r34--making-a-game-prop-in-blender-for-unity) — modeling, checking and exporting a prop for Unity, with a Zombie 1 supply crate as an example.
 - [Blender environment and atmosphere notes](docs/blender/reel-16-environments-and-atmosphere.md) — four original tutorial sources, reusable workflows and a small verified sky/fog study.
