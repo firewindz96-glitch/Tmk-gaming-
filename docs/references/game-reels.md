@@ -1,8 +1,8 @@
 # Game Reel References
 
-Updated 20 December 2026 (Malaysia time)
+Updated 21 December 2026 (Malaysia time)
 
-The index contains **68 Instagram references** (58 reels, one carousel and nine profiles). See [attack effects by type](#attack-effects-by-type) for a quick comparison. Reviewers could open 47 of the first 60 pages. R06 has an unresolved screenshot-derived URL. R49–R57 and R59–R60 await reel review. R58 is an unverified profile with a related tool lead. R61–R68 are creator profiles reviewed from screenshots. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **79 Instagram references** (69 reels, one carousel and nine profiles). See [attack effects by type](#attack-effects-by-type) for a quick comparison. The only unresolved reel URL is R06. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 11 shared reels and 11 public finds. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -70,18 +70,18 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R46 | [Game-studio roles for a small prototype](https://www.instagram.com/p/Des-Nt-mRh8/) | Development planning and playtesting | Studio diagram and repository URL identified on screen | Separate Wave 1 pacing observations from spawn defects |
 | R47 | [Five game-development tools](https://www.instagram.com/p/DglJKupBJAT/) | Physics, terrain, effects, voxels and navigation | Creator’s tool list, a Jolt Physics frame and project documentation reviewed | Investigate whether a single zombie or only a crowd stalls around a prop |
 | R48 | [Five places to find Blender animation rigs](https://www.instagram.com/p/DglDrNsqoRZ/) | Character animation practice | Marker 6 matched to the caption and sampled catalog screens | Practice and verify planted feet over a walk cycle |
-| R49 | [Unreviewed reel](https://www.instagram.com/reel/Dgx3oohIRFV/) | Unknown | Link retained; page, embed and caption unavailable during review | Resolve content before selecting a game application |
-| R50 | [Unreviewed reel](https://www.instagram.com/reel/DgyHGgWTra2/) | Unknown | Link retained; original page, embed and caption inaccessible | Verify content before assigning a game use |
-| R51 | [Unreviewed reel](https://www.instagram.com/reel/Dgz9KSiB6bp/) | Unknown | Link retained; reel and caption inaccessible during review | Verify content before selecting a game application |
-| R52 | [Unreviewed reel](https://www.instagram.com/reel/DgxbTc0hbu_/) | Unknown | Link retained; reel and caption unavailable during review | Review the source before assigning a game application |
-| R53 | [Unreviewed reel](https://www.instagram.com/reel/Dg0S1gbS4xX/) | Unknown | Link retained; reel and caption unavailable during review | Review source before selecting a game application |
-| R54 | [Unreviewed reel](https://www.instagram.com/reel/Dgzr7pVNDps/) | Unknown | Link retained; reel and caption unavailable during review | Inspect the source before selecting a game application |
-| R55 | [Unreviewed reel](https://www.instagram.com/reel/Dg3ehgLxKPz/) | Unknown | Link retained; reel and caption inaccessible during review | Inspect source before selecting a game application |
-| R56 | [Unreviewed reel](https://www.instagram.com/reel/Dg_Raz8Nwb-/) | Unknown | Link retained; reel and caption unavailable during review | Inspect source before selecting a game application |
-| R57 | [Unreviewed reel](https://www.instagram.com/reel/Dg-hrNTIeUd/) | Unknown | Link retained; reel and caption unavailable during review | Inspect source before selecting a game application |
-| R58 | [Squashy.dev profile](https://www.instagram.com/squashy.dev/) | Game-feel research lead | Instagram profile and same-named website inaccessible; third-party listing reviewed, connection unverified | Compare combat feedback variants before adopting changes |
-| R59 | [Unreviewed reel](https://www.instagram.com/reel/Dg-adBzuD8X/) | Unknown | Link retained; reel and caption unavailable during review | Inspect source before selecting a game application |
-| R60 | [Unreviewed reel](https://www.instagram.com/reel/DhA51fauHap/) | Unknown | Link retained; reel and caption unavailable during review | Inspect source before selecting a game application |
+| R49 | [Blender texture retouching](https://www.instagram.com/reel/Dgx3oohIRFV/) | Character art | Caption and face texture comparison | Inspect a texture repair from two angles |
+| R50 | [Stylized creature silhouette](https://www.instagram.com/reel/DgyHGgWTra2/) | Character design | Grid preview and brief caption | Judge a small model at gameplay scale |
+| R51 | [Comparing automatic character rigs](https://www.instagram.com/reel/Dgz9KSiB6bp/) | Blender and rigging | Caption, sample and project descriptions | Test skin deformation before adopting a generated rig |
+| R52 | [Modeling, motion capture and lip sync](https://www.instagram.com/reel/DgxbTc0hbu_/) | Animation tools | Caption, illustration and project pages | Choose a tool for a specific animation problem |
+| R53 | [Aurora spell charge and release](https://www.instagram.com/reel/Dg0S1gbS4xX/) | Spell effects | Creator caption and fading particles | Distinguish charge, hit and fade |
+| R54 | [Spear combo poses](https://www.instagram.com/reel/Dgzr7pVNDps/) | Combat animation | Caption and sampled weapon poses | Align the weapon with the hit window |
+| R55 | [Four game development tool leads](https://www.instagram.com/reel/Dg3ehgLxKPz/) | Game art and playtesting | Caption and on-screen demo | Separate art changes from playtest coverage |
+| R56 | [Keeping color in a charged orb](https://www.instagram.com/reel/Dg_Raz8Nwb-/) | Spell color and lighting | Caption and on-screen overlay | Keep the orb edge distinct at full charge |
+| R57 | [Coin pickup sound variations](https://www.instagram.com/reel/Dg-hrNTIeUd/) | Game audio | Caption and on-screen settings, audio unassessed | Tell pickup sequences apart from attack sounds |
+| R58 | [Squashy.dev profile](https://www.instagram.com/squashy.dev/) | Game feel | Site linked by the creator in R57 and R79, profile grid unreviewed | Compare feedback variants before adopting changes |
+| R59 | [Lighting, physics, effects and terrain](https://www.instagram.com/reel/Dg-adBzuD8X/) | Game development tools | Caption and Jolt Physics screen | Diagnose a collision issue separately from rendering |
+| R60 | [Pixel effects with character reactions](https://www.instagram.com/reel/DhA51fauHap/) | Combat timing and sprites | Caption, effect grid and matching project | Compare contact and recovery in an attack |
 | R61 | [Kue Labs](https://www.instagram.com/kue_lab/) | Elemental attacks and shields | Profile screenshot and three Godot pack listings | Compare the same attack shape across elements |
 | R62 | [CGHOW](https://www.instagram.com/cghow.com_/) | Area spells and healing | Profile screenshot and related Niagara tutorial outline | Separate the warning circle, strike and recovery |
 | R63 | [YorusDevs](https://www.instagram.com/yorusdevs/) | Blast effects and character motion | Two profile screenshots and related YouTube descriptions | Break up smoke and check foot sliding |
@@ -90,8 +90,30 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R66 | [Motion by Krit](https://www.instagram.com/motionbykrit/) | Damage and reward feedback | Profile screenshot and creator’s sound catalog | Make one hit distinct from a miss or pickup |
 | R67 | [Walldoff Assets](https://www.instagram.com/walldoffassets/) | Unity effects and surface hits | Profile screenshot and Unity asset listings | Check where a projected effect lands and when it clears |
 | R68 | [Hovl Studio](https://www.instagram.com/hovl.vfx/) | Elemental spells | Profile screenshot, R22 and related Unity examples | Keep a vortex grounded as it grows |
+| R69 | [An ice attack with time to dodge](https://www.instagram.com/yorusdevs/reel/DhJkqPop-ZI/) | Attack timing | @yorusdevs · Caption and sample frames | Read the wind-up before a heavy blow |
+| R70 | [Rigging a flexible body and rigid shell](https://www.instagram.com/yorusdevs/reel/DhJJOKFK5iZ/) | Blender rigging | @yorusdevs · Caption and sample frames | Use separate controls for rigid and flexible parts |
+| R71 | [Animated textures for a monster](https://www.instagram.com/yorusdevs/reel/DhI0_aGOKmf/) | Animated materials | @yorusdevs · Caption and sample frames | Animate surface details without adding bones |
+| R72 | [Reading a spin attack without effects](https://www.instagram.com/yorusdevs/reel/DhG_7p5gbCr/) | Attack animation | @yorusdevs · Caption and sample frames | Check whether a player can predict the spin |
+| R73 | [Stopping foot sliding in Blender](https://www.instagram.com/yorusdevs/reel/DhGkgIBgXac/) | Locomotion | @yorusdevs · Caption and sample frames | Separate foot contact from movement speed |
+| R74 | [Keeping a fist clear of the torso](https://www.instagram.com/yorusdevs/reel/DhGQZ_2hzXL/) | Character silhouettes | @yorusdevs · Caption and sample frames | Check the elbow through a punch |
+| R75 | [Dark magic and a glowing lantern](https://www.instagram.com/hovl.vfx/reel/DhIe5RsyTSg/) | Dark spells | @hovl.vfx · Caption and sample frames | Make a small magical light legible |
+| R76 | [Acid slashes and explosions](https://www.instagram.com/hovl.vfx/reel/DhDHO2tAwpd/) | Acid effects | @hovl.vfx · Caption and sample frames | Separate the swipe from the impact |
+| R77 | [A fiery portal for an entrance](https://www.instagram.com/pilotostudiogames/reel/DhGPJ9sSkmd/) | Spawn effects | @pilotostudiogames · Caption | Make an entrance readable without delaying the encounter |
+| R78 | [Clock hands and a radial burst](https://www.instagram.com/pilotostudiogames/reel/DhBTRYky4_M/) | Time effects | @pilotostudiogames · Caption | Distinguish a timed cue from a damage zone |
+| R79 | [Lighting that grounds a character](https://www.instagram.com/squashy.dev/reel/DhDOLkRICey/) | Lighting | @squashy.dev · Caption and sample frames | Separate a floating look from foot drift |
 
-R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. These direct links await content review. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026 awaiting content review. R61–R68 come from nine screenshots supplied on 20 December 2026. R63 combines both YorusDevs views. R65 indexes the Piloto Studio profile previously linked from R44. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026. R61–R68 come from nine screenshots supplied on 20 December 2026. R63 combines both YorusDevs views. R65 indexes the Piloto Studio profile previously linked from R44. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
+
+## Developer reels reviewed on 21 December 2026
+
+R49–R57 and R59–R60 are the 11 direct links shared earlier. R69–R79 are 11 public posts found through the creators’ related reels. They are indexed separately from personal saves. Review used captions and selected frames where indicated. All tests are proposals. No tools or effects were installed and no gameplay changed.
+
+| Question | Start here |
+| --- | --- |
+| Can the player see the attack coming? | [Heavy strike](#r69--an-ice-attack-with-time-to-dodge) · [Spin without effects](#r72--reading-a-spin-attack-without-effects) · [Punch silhouette](#r74--keeping-a-fist-clear-of-the-torso) |
+| Is the enemy sliding or floating? | [Foot contact](#r73--stopping-foot-sliding-in-blender) · [Contact shadows](#r79--lighting-that-grounds-a-character) |
+| Does a hit look connected? | [Spear path](#r54--spear-combo-poses) · [PixelFX reactions](#r60--pixel-effects-with-character-reactions) · [Acid impacts](#r76--acid-slashes-and-explosions) |
+| Can players read the spell? | [Charged orb](#r56--keeping-color-in-a-charged-orb) · [Lantern](#r75--dark-magic-and-a-glowing-lantern) · [Fire portal](#r77--a-fiery-portal-for-an-entrance) |
 
 ## Reference 01 — AI tools for game development
 
@@ -716,129 +738,107 @@ Manish Yadav (`@mrraoai`) names five projects in the caption. Jolt Physics handl
 
 Reviewed on 8 December 2026. The four game applications above are proposed tests.
 
-## R49 — Reel awaiting content review
+## R49 — Blender texture retouching
 
-**Source:** [Original reel](https://www.instagram.com/reel/Dgx3oohIRFV/) · Direct link supplied 11 December 2026 (Malaysia time).
+[@savedpixel and @rayenbahri_](https://www.instagram.com/reel/Dgx3oohIRFV/) · Shared 11 December 2026 · Caption and face texture comparison reviewed on 21 December 2026.
 
-**Review scope:** Attempted the original Instagram page, post and embed variants, exact-ID search, and connected browser access. None returned the reel or its caption. The creator and subject remain unverified. This is an access limitation, not evidence that the reel was deleted or private.
+The reel shows a textured face on a wireframe from two angles. The post mentions Claude inside Blender but leaves the complete workflow unspecified.
 
-**Proposed Codex use:** Preserve as a research lead. Review the actual clip or a user-supplied recording and caption before identifying techniques, assigning it to a wand or proposing any game change. Do not infer the effect from the other reels in the collection.
+**Proposed test.** On a copy of an original character, mark a visible cheek seam in front and three-quarter views. Recheck both angles in the game under the same light. Eyes, lips and the surrounding texture should stay aligned.
 
-**Status:** Unreviewed; no asset, tool installation or game change.
+## R50 — Stylized creature silhouette
 
-## R50 — Reel awaiting content review
+[@lucasmill.dev](https://www.instagram.com/reel/DgyHGgWTra2/) · Shared 11 December 2026 · Grid preview and brief caption reviewed on 21 December 2026.
 
-**Source:** [Original reel](https://www.instagram.com/reel/DgyHGgWTra2/) · Direct link supplied 11 December 2026 (Malaysia time).
+A low-poly animal sits on a neutral grid with a dark eye mask, pale muzzle and contrasting tail. The caption offers no reproducible method, so the time claim is unverified.
 
-**Review scope:** The original Instagram reel, post and embed URLs could not be accessed through web retrieval; exact-ID searches returned no relevant caption or media. Connected browser access was unavailable without the originating browser context. Creator, subject and possible relationship to the remaining marked thumbnail are unverified.
+**Proposed test.** Preview an original creature at the intended camera distance. Check whether its facing direction and front feet remain obvious against the level floor. Use the clip for visual comparison only.
 
-**Proposed Codex use:** Keep as a research lead for the game. Do not assign a wand, attack effect, asset or tool until the actual reel or a supplied screenshot/recording has been reviewed.
+## R51 — Comparing automatic character rigs
 
-**Status:** Unreviewed. No installation, asset acquisition or game changes.
+[@3d_world_share](https://www.instagram.com/reel/Dgz9KSiB6bp/) · Shared 12 December 2026 · Caption, sample and project descriptions reviewed on 21 December 2026.
 
-## R51 — Reel awaiting content review
+The reel points to [UniRig](https://github.com/VAST-AI-Research/UniRig), [SkinTokens](https://github.com/VAST-AI-Research/SkinTokens) and [Make-It-Animatable](https://github.com/jasongzy/Make-It-Animatable). The SkinTokens project describes TokenRig as generating a skeleton and skin weights from a mesh.
 
-**Source:** [Original reel](https://www.instagram.com/reel/Dgz9KSiB6bp/) · Direct link supplied 12 December 2026 (Malaysia time).
+**Proposed test.** Use an original test mesh without an existing approved rig. Compare the elbow at full flexion, the shoulder during a reach and the knee in a crouch before and after export. Preserve any existing production skeleton. Check model and code terms separately.
 
-**Review scope:** The original reel URL, post variant and embed URL were inaccessible through web retrieval. Exact-ID search returned no results. Connected browser access was unavailable without the originating browser context. The creator and subject remain unverified; this does not establish that the reel has been removed or made private.
+## R52 — Modeling, motion capture and lip sync
 
-**Proposed Codex use:** Retain the link as a research lead. Review the clip or a user-provided recording or screenshot before assigning an effect, asset, tool or game application.
+[@3d_world_share](https://www.instagram.com/reel/DgxbTc0hbu_/) · Shared 12 December 2026 · Caption, illustration and project pages reviewed on 21 December 2026.
 
-**Status:** Unreviewed. No asset acquisition, installation or game changes.
+The three tools have different jobs. [MPFB](https://github.com/makehumancommunity/mpfb2) creates humans in Blender, [FreeMoCap](https://github.com/freemocap/freemocap) records movement, and [Rhubarb Lip Sync](https://github.com/DanielSWolf/rhubarb-lip-sync) makes 2D mouth cues from speech. The caption identifies the animation as an illustration.
 
-## R52 — Reel awaiting content review
+**Proposed test.** To investigate sliding, test one captured walk on a spare humanoid and compare planted foot positions after retargeting. Keep 2D dialogue work separate. See R18 and R40.
 
-**Source:** [Original reel](https://www.instagram.com/reel/DgxbTc0hbu_/) · Direct link supplied 12 December 2026 (Malaysia time).
+## R53 — Aurora spell charge and release
 
-**Review scope:** Web retrieval of the reel, post and embed variants failed, and an exact-ID search returned no results. The connected browser was unavailable without its originating browser context. Creator, subject and techniques remain unverified. These access limitations do not establish that the reel was deleted or made private.
+[@pilotostudiogames](https://www.instagram.com/reel/Dg0S1gbS4xX/) · Shared 12 December 2026 · Creator caption and fading particles reviewed on 21 December 2026.
 
-**Proposed Codex use:** Retain as a research lead for Zombie 1 and other game projects. Inspect the actual clip or a supplied recording or screenshot before identifying an effect, tool or application.
+Piloto’s *Realistic Boreal Magic* caption describes green and violet ribbons that build into a burst. A sampled frame shows the faint violet residue. The pack and its runtime cost were not tested.
 
-**Status:** Unreviewed. No assets acquired, tools installed or game code changed.
+**Proposed test.** Try two thin ribbons that tighten as a wand charges, separate at release and fade after contact. Verify that a cancelled charge produces no impact cue and the next target stays visible.
 
-## R53 — Reel awaiting content review
+## R54 — Spear combo poses
 
-**Source:** [Original reel](https://www.instagram.com/reel/Dg0S1gbS4xX/) · Direct link supplied 12 December 2026 (Malaysia time).
+[@hyeonu_motion](https://www.instagram.com/reel/Dgzr7pVNDps/) · Shared 12 December 2026 · Caption and sampled weapon poses reviewed on 21 December 2026.
 
-**Review scope:** The reel, post and embed URLs were inaccessible via web retrieval. An exact-ID search produced no results, and connected browser access was unavailable without its originating browser context. The creator and subject are unverified; these access limitations do not establish that the reel is deleted or private.
+The artist identifies this as a personal spear combo. Sampled poses show a long diagonal weapon and the hand spaced away from the torso. No timing or collision data is supplied.
 
-**Proposed Codex use:** Preserve the link as a research lead. Inspect the actual clip or a supplied screenshot or recording before assigning a wand, attack effect, tool or other game application.
+**Proposed test.** Record the weapon tip and the active hit volume over a grounded combo. Check a front target, an off-axis target and a miss. Damage should follow contact, with no late hit during the return to idle.
 
-**Status:** Unreviewed. No installation, asset acquisition or game implementation.
+## R55 — Four game development tool leads
 
-## R54 — Reel awaiting content review
+[@tunestechtips](https://www.instagram.com/reel/Dg3ehgLxKPz/) · Shared 14 December 2026 · Caption and on-screen demo reviewed on 21 December 2026.
 
-**Source:** [Original reel](https://www.instagram.com/reel/Dgzr7pVNDps/) · Direct link supplied 12 December 2026 (Malaysia time).
+The caption lists Godot AI, GLSL Studies, MifBlender and Threedog. A screen groups lighting, particles and cameras. Exact repositories and the claim of autonomous playtesting are unverified.
 
-**Review scope:** Web retrieval of the reel, post and embed URLs failed. An exact-ID search yielded no results. The connected browser was unavailable without its originating browser context. The creator and subject remain unverified; the access failures do not establish that the post is deleted or private.
+**Proposed test.** Capture one combat moment with identical inputs. Change only the lighting, then only particles. Compare target visibility and frame time. Treat tool installation as a separate decision after identifying the projects.
 
-**Proposed Codex use:** Keep the link as a research lead. Inspect the clip, caption or a user-supplied recording before deriving techniques or proposing a game application.
+## R56 — Keeping color in a charged orb
 
-**Status:** Unreviewed. No tools installed, assets acquired or game code changed.
+[@yorusdevs](https://www.instagram.com/reel/Dg_Raz8Nwb-/) · Shared 16 December 2026 · Caption and on-screen overlay reviewed on 21 December 2026.
 
-## R55 — Reel awaiting content review
+The first Unreal render loses its dark blue under the glow. The comparison uses a 50% concept-art overlay and moves glow outward. The percentage describes the comparison overlay. The [related chapter starts at 4:52](https://www.youtube.com/watch?v=8SPHFJUQk1s&t=292s). The creator warns of rapid flashes.
 
-**Source:** [Original reel](https://www.instagram.com/reel/Dg3ehgLxKPz/) · Direct link supplied 14 December 2026 (Malaysia time).
+**Proposed test.** At full charge, compare The Shroud’s wind orb to an original color sketch from the same angle. Push the brightest streaks outwards. In fog, look for a readable dark band and an unobscured casting hand.
 
-**Review scope:** The reel and captioned embed were inaccessible through web retrieval. Exact-ID search returned no results. Connected browser access was unavailable without its originating browser context. The creator, subject and techniques remain unverified; this does not establish that the reel has been deleted or made private.
+## R57 — Coin pickup sound variations
 
-**Proposed Codex use:** Retain as a research lead. Inspect the original clip or a supplied screenshot or recording before assigning an attack effect, asset, tool or other game application.
+[@squashy.dev](https://www.instagram.com/reel/Dg-hrNTIeUd/) · Shared 16 December 2026 · Caption and on-screen settings, audio unassessed reviewed on 21 December 2026.
 
-**Status:** Unreviewed. No tools installed, assets acquired or game code changed.
+The caption breaks the sound into pitch, a second note, decay, a high accent and rising pitch across pickups. One screen shows 988 Hz and a second note seven semitones higher. The audio was muted during review.
 
-## R56 — Reel awaiting content review
-
-**Source:** [Original reel](https://www.instagram.com/reel/Dg_Raz8Nwb-/) · Direct link supplied 16 December 2026 (Malaysia time).
-
-**Review scope:** Web retrieval of the original reel and captioned embed failed; exact-ID search returned no results. Connected browser access was unavailable without its originating browser context. Creator, subject and techniques remain unverified. These access limitations do not establish that the reel has been deleted or made private.
-
-**Proposed Codex use:** Retain as a research lead. Inspect the original clip or a supplied screenshot or recording before assigning an attack effect, asset, tool or other game application.
-
-**Status:** Unreviewed. No tools installed, assets acquired or game code changed.
-
-## R57 — Reel awaiting content review
-
-**Source:** [Original reel](https://www.instagram.com/reel/Dg-hrNTIeUd/) · Direct link supplied 16 December 2026 (Malaysia time).
-
-**Review scope:** Web retrieval of the original reel and captioned embed failed; exact-ID search returned no results. Connected browser access was unavailable without its originating browser context. The creator, subject and techniques remain unverified. These access limitations do not establish that the reel has been deleted or made private.
-
-**Proposed Codex use:** Retain as a research lead. Inspect the original clip or a supplied screenshot or recording before assigning an attack effect, asset, tool or other game application.
-
-**Status:** Unreviewed. No tools installed, assets acquired or game code changed.
+**Proposed test.** Compare one XP pickup with three quick pickups during combat. Try a capped pitch rise that resets after a pause. Confirm the player can still hear an attack warning and that the sound follows actual awards.
 
 ## R58 — Squashy.dev game-feel research lead
 
 **Source:** [Instagram profile](https://www.instagram.com/squashy.dev/) · Supplied 16 December 2026 (Malaysia time). This is a profile, not an individual reel.
 
-**Review scope:** The Instagram profile and https://squashy.dev/ were inaccessible through web retrieval. A [ThorRank listing](https://thorrank.com/squashy.dev) describes a same-named tool for identifying flat-feeling moments in games, comparing alternative looks side by side and handing a selected option to a development agent. The listing describes waitlist access. Its connection to the Instagram account, current release status, features, engine support and Codex integration are not verified. No individual posts or demonstrations were reviewed.
+**Review update, 21 December 2026.** @squashy.dev names [squashy.dev](https://squashy.dev/) and its waitlist in both R57 and R79. These public posts confirm the account’s connection to the site. We reviewed their captions and sampled frames. The full profile was inaccessible here. The [ThorRank listing](https://thorrank.com/squashy.dev) is a secondary lead. Current access, engine support and Codex integration remain unverified.
 
 **Proposed Codex use (our own test, not a verified feature of Squashy):** For Zombie 1 or the interactive zombie game, record a baseline hit with an existing attack. Create two controlled variants in a test scene: one emphasizing impact flash and timing, the other emphasizing a brief enemy reaction and sound. Capture the same camera angle, attack, target and timing side by side. Keep damage, reach, cooldowns and approved mechanics unchanged. Select the variant that improves clarity and perceived impact, and check frame cost on the actual target device. For VR, avoid forced camera movement and verify readability from each player's view. See R04, R08, R11, R27, R38 and R44 for related combat-feedback references.
 
-**Status:** Profile saved; external tool lead only. No waitlist registration, tool installation or game implementation performed.
+**Status.** Creator link confirmed. The tool remains unevaluated.
 
-## R59 — Reel awaiting content review
+## R59 — Lighting, physics, effects and terrain
 
-**Source:** [Original reel](https://www.instagram.com/reel/Dg-adBzuD8X/) · Direct link supplied 17 December 2026 (Malaysia time).
+[@artem.novitckii](https://www.instagram.com/reel/Dg-adBzuD8X/) · Shared 17 December 2026 · Caption and Jolt Physics screen reviewed on 21 December 2026.
 
-**Review scope:** Attempted to open the original reel and captioned embed; neither was accessible through web retrieval. Exact-ID search returned no results. Creator, subject and techniques remain unverified. This does not establish that the reel was deleted or made private.
+The reel groups four areas of game development and shows [Jolt Physics](https://github.com/jrouwe/JoltPhysics). The caption offers ten repositories without listing the whole set. Only Jolt was identified in the sampled frames.
 
-**Proposed Codex use:** Keep the link as a research lead. Inspect the actual clip or a supplied screenshot or recording before assigning a technique, asset, tool or game application.
+**Proposed test.** Replay the same attack once with effects hidden and once with them enabled. If the collision misses both times, inspect the range and hit volume first. If the hit registers, check the effect origin and timing. See R47.
 
-**Status:** Unreviewed. No tools installed, assets acquired or game code changed.
+## R60 — Pixel effects with character reactions
 
-## R60 — Reel awaiting content review
+[@aiuniqreate](https://www.instagram.com/reel/DhA51fauHap/) · Shared 17 December 2026 · Caption, effect grid and matching project reviewed on 21 December 2026.
 
-**Source:** [Original reel](https://www.instagram.com/reel/DhA51fauHap/) · Direct link supplied 17 December 2026 (Malaysia time).
+The reel shows a wall of elemental effects and fighter examples. [PixelFX](https://github.com/patch-gg/pixelfx) matches the stated counts of 244 effects and 61 with characters. The project also describes 12 complete moves and sprite sheet export. See the [live gallery](https://patch-gg.github.io/pixelfx/) and [license](https://github.com/patch-gg/pixelfx/blob/main/LICENSE). The caption does not supply a direct repository link.
 
-**Review scope:** The original reel and captioned embed were inaccessible through web retrieval. An exact-ID web search returned no results. Creator, subject and techniques remain unverified. These results do not establish that the reel was deleted or made private.
-
-**Proposed Codex use:** Preserve as a research lead. Review the actual clip or a supplied screenshot or recording before identifying techniques or assigning a game application.
-
-**Status:** Unreviewed. No tools installed, assets acquired or game code changed.
+**Proposed test.** Use the gallery to compare wind-up, release, contact, target reaction and recovery. In a Fire Wand test, trigger the reaction only on a registered hit. Check consecutive hits without pausing the multiplayer clock or headset tracking.
 
 ## Attack effects by type
 
-Start with the effect you need. The links combine earlier reels with the eight creator profiles below.
+Start with the effect you need. The links combine creator profiles with individual reels.
 
 | Effect | What to look for | Guide entries |
 | --- | --- | --- |
@@ -850,9 +850,11 @@ Start with the effect you need. The links combine earlier reels with the eight c
 | Beams and area strikes | Ground circle, central beam, shockwave and stomp | [R62](#r62--cghow-beam-strikes-and-healing-circles) · [R65](#r65--piloto-studio-ground-impacts-and-portals) · [R27](#r27--a-ground-warning-for-the-road-wardens-stomp) |
 | Slashes and spin attacks | Curved trails, repeated strikes and a readable pivot | [R61](#r61--kue-labs-elemental-spell-shapes) · [R63](#r63--yorusdevs-blast-effects-and-planted-feet) · [R68](#r68--hovl-studio-bursts-and-tornadoes) |
 | Hit confirmation | Target flash, sound, visible damage and health loss | [R44](#r44--readable-wand-impacts-in-the-storm) · [R66](#r66--motion-by-krit-damage-feedback) · [R45](#r45--showing-how-much-health-a-hit-took) |
-| Healing, shields and portals | Compare non-attack shapes against hazards | [R64](#r64--dotmoss-lightning-and-status-cues) · [R62](#r62--cghow-beam-strikes-and-healing-circles) · [R61](#r61--kue-labs-elemental-spell-shapes) · [R67](#r67--walldoff-surface-hits-and-portals) |
+| Heavy attacks | Read the pose before the strike | [R69](#r69--an-ice-attack-with-time-to-dodge) · [R72](#r72--reading-a-spin-attack-without-effects) · [R74](#r74--keeping-a-fist-clear-of-the-torso) |
+| Acid, dark magic and auroras | Distinguish slash, burst and charge | [R76](#r76--acid-slashes-and-explosions) · [R75](#r75--dark-magic-and-a-glowing-lantern) · [R53](#r53--aurora-spell-charge-and-release) |
+| Healing, shields and portals | Compare non-attack shapes against hazards | [R77](#r77--a-fiery-portal-for-an-entrance) · [R64](#r64--dotmoss-lightning-and-status-cues) · [R62](#r62--cghow-beam-strikes-and-healing-circles) · [R61](#r61--kue-labs-elemental-spell-shapes) · [R67](#r67--walldoff-surface-hits-and-portals) |
 
-**Review scope and status for R61–R68.** On 20 December 2026, we reviewed nine profile screenshots. The index links to the accounts shown. Instagram required sign-in to view their grids, so individual posts are identified only where an earlier entry already has a source. Additional links below point to the creators’ own listings, descriptions or chapter guides. These are ideas for testing. No new reels were watched, assets imported or game changes tested in this review.
+**Review scope and status for R61–R68.** On 20 December 2026, we reviewed nine profile screenshots. The index links to the accounts shown. Instagram required sign-in for the grids. See the later individual post reviews in R69–R79 for additional public sources. Additional links below point to the creators’ own listings, descriptions or chapter guides. These are ideas for testing. The 20 December review covered screenshots and related sources only.
 
 ## R61 — Kue Labs elemental spell shapes
 
@@ -908,6 +910,94 @@ The @walldoffassets screenshot shows a scan, bubbles, a pink spray, a glowing sp
 The @hovl.vfx screenshot shows a low green burst, a narrow violet column with a ring and a turquoise funnel. [R22](#r22--elemental-tornado-spell-animation) covers the earlier elemental tornado reel. Hovl’s separate [Unity tornado demo](https://www.youtube.com/watch?v=0jtht7mbPdQ) and [fire and water slash breakdown](https://www.youtube.com/watch?v=oq_nSah5jGI&t=184s) offer related examples. The exact packages behind the three covers remain unconfirmed.
 
 **Try in Zombie 1.** For The Shroud’s wind attack, keep a thin ground ring at the hazard radius. Let the top of the funnel widen independently. Check the ground edge in both eyes while another player casts through the storm. Interrupt the attack and verify that the ring and damage end together. Compare frame time on Quest 3S with and without the decorative wisps.
+
+## R69 — An ice attack with time to dodge
+
+[@yorusdevs](https://www.instagram.com/yorusdevs/reel/DhJkqPop-ZI/) · Posted 19 December 2026 · Caption and sample frames reviewed on 21 December 2026.
+
+The creator describes the ice monster holding its arm back longer than the stone boss before the strike. A sampled frame shows the stone attack with dust.
+
+**Proposed test.** Replay the same enemy wind-up at player height and from the LIVE camera. Mark the first recognizable pose and the first active damage frame. A dodge started on the cue should have time to clear the hit area. Keep changes to attack timing subject to game design approval.
+
+## R70 — Rigging a flexible body and rigid shell
+
+[@yorusdevs](https://www.instagram.com/yorusdevs/reel/DhJJOKFK5iZ/) · Posted 19 December 2026 · Caption and sample frames reviewed on 21 December 2026.
+
+The creator contrasts a joint chain for a curling serpent with one bone for a shell and four for a pair of ears. The [related short](https://www.youtube.com/watch?v=SWKnepJ1Fqo) describes the same rigs.
+
+**Proposed test.** For a new creature, animate one rigid plate and a flexible tail through a tight turn. Check that the plate keeps its shape and the tail bends smoothly after export. Keep existing approved rigs intact.
+
+## R71 — Animated textures for a monster
+
+[@yorusdevs](https://www.instagram.com/yorusdevs/reel/DhI0_aGOKmf/) · Posted 19 December 2026 · Caption and sample frames reviewed on 21 December 2026.
+
+A sequence of texture frames drives a blink. The creator also describes using this approach for lava and lightning. A comparison frame shows the three creatures.
+
+**Proposed test.** Try an original pulsing crack on a fire enemy. Keep the outline fixed and change only the texture frames. Check for a seamless loop, clean edges at a distance and correct reset when the enemy respawns.
+
+## R72 — Reading a spin attack without effects
+
+[@yorusdevs](https://www.instagram.com/yorusdevs/reel/DhG_7p5gbCr/) · Posted 18 December 2026 · Caption and sample frames reviewed on 21 December 2026.
+
+The creature tucks into its shell before spinning. The creator suggests hiding the effects and judging the attack by movement alone.
+
+**Proposed test.** Show a melee wind-up without trails or warning particles. Have a tester call the dodge, then restore the effects and compare. The cue should remain visible from both views, and the effects should agree with the hit timing.
+
+## R73 — Stopping foot sliding in Blender
+
+[@yorusdevs](https://www.instagram.com/yorusdevs/reel/DhGkgIBgXac/) · Posted 18 December 2026 · Caption and sample frames reviewed on 21 December 2026.
+
+The boar’s front hoof stays planted as the body passes over it. This is the foot-contact topic in R63. See the [related Blender short](https://www.youtube.com/watch?v=yyf7S3ViJ5I).
+
+**Proposed test.** Mark the ground under a zombie’s planted foot. Record its world position from contact to lift-off at the intended walk speed. If the foot only drifts after export, check root motion and movement speed before changing the original keys.
+
+## R74 — Keeping a fist clear of the torso
+
+[@yorusdevs](https://www.instagram.com/yorusdevs/reel/DhGQZ_2hzXL/) · Posted 18 December 2026 · Caption and sample frames reviewed on 21 December 2026.
+
+The drawing leaves space between the stone creature’s hands and body. The creator calls attention to the elbow during the punch.
+
+**Proposed test.** Review the wind-up, extension and recovery as a solid silhouette. Adjust the original pose if the striking arm merges into the torso or the elbow clips the body. Recheck from the actual game camera.
+
+## R75 — Dark magic and a glowing lantern
+
+[@hovl.vfx](https://www.instagram.com/hovl.vfx/reel/DhIe5RsyTSg/) · Posted 19 December 2026 · Caption and sample frames reviewed on 21 December 2026.
+
+The clip labels a luminous blue core inside an ornate lantern as Dark_orb. A second sampled frame labels a character effect Ghost_blades.
+
+**Proposed test.** For the Watch Man’s lantern, test a small bright core against a darker frame. Check a walk and a turn in the storm. The handle and hand should remain visible, and the light should stay attached to the lantern.
+
+## R76 — Acid slashes and explosions
+
+[@hovl.vfx](https://www.instagram.com/hovl.vfx/reel/DhDHO2tAwpd/) · Posted 17 December 2026 · Caption and sample frames reviewed on 21 December 2026.
+
+Frames labeled Acid Slashes and Acid Explosion show green streaks and a compact yellow center with curled green edges.
+
+**Proposed test.** Compare a Spitter projectile striking a wall with one striking the floor. Align the burst with the collision surface. If there is a persistent damage zone, use a separate floor outline that ends when damage ends.
+
+## R77 — A fiery portal for an entrance
+
+[@pilotostudiogames](https://www.instagram.com/pilotostudiogames/reel/DhGPJ9sSkmd/) · Posted 18 December 2026 · Caption reviewed on 21 December 2026.
+
+The Parallax Gate caption describes an expanding edge, embers and a dark swirling center. The visual samples only showed the stage, so the effect description comes from the creator.
+
+**Proposed test.** For an existing boss entrance, use a broken ring of fire that leaves the center open. Compare the first visible step and the first actionable frame with the current entrance. The cue should reveal the boss without adding wait time.
+
+## R78 — Clock hands and a radial burst
+
+[@pilotostudiogames](https://www.instagram.com/pilotostudiogames/reel/DhBTRYky4_M/) · Posted 16 December 2026 · Caption reviewed on 21 December 2026.
+
+The Realistic Time Spells caption describes a pulsing dial, rotating hands and a burst of golden sparks. This is a caption-based reference.
+
+**Proposed test.** For an existing timed ability, compare a small clock sweep with the current countdown. The hand should finish once at expiry and clear on cancellation. Keep the timer and game speed unchanged.
+
+## R79 — Lighting that grounds a character
+
+[@squashy.dev](https://www.instagram.com/squashy.dev/reel/DhDOLkRICey/) · Posted 17 December 2026 · Caption and sample frames reviewed on 21 December 2026.
+
+A flat view shows two characters and a crate. The caption varies the warmth and angle of the light, shadows, a bright edge and dark contact beneath the feet.
+
+**Proposed test.** Use a fixed camera and a stationary zombie. Compare contact shading on and off. If the feet look grounded while still but slide during a walk, use R73 to measure motion separately.
 
 ## Marked thumbnails awaiting reel links
 
