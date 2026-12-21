@@ -2,7 +2,7 @@
 
 Updated 22 December 2026 (Malaysia time)
 
-The index contains **87 Instagram references** (76 reels, one carousel and ten profiles). The [22 December review](#r82--porsuk-games-and-olive-shakers) adds Porsuk Games and five Olive Shakers reels. See [attack effects by type](#attack-effects-by-type) for a quick comparison. The only unresolved reel URL is R06. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **95 Instagram references** (83 reels, one carousel and eleven profiles). On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. The only unresolved reel URL is R06. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -109,6 +109,14 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R85 | [Sharing the helicopter](https://www.instagram.com/porsukgames/reel/Dgyf6GUBhLZ/) | Multiplayer interaction | @porsukgames · Caption and selected frames | Test simultaneous claims and a disconnect |
 | R86 | [Riding a delivery chute](https://www.instagram.com/porsukgames/reel/Dgv7L4uR4NR/) | Traversal | @porsukgames · Caption and selected frames | Try a second use for an existing route |
 | R87 | [The improvised ladder](https://www.instagram.com/porsukgames/reel/DgtWUoTzhZy/) | Co-op failure and recovery | @porsukgames · Caption and selected frames | Check that a failed shortcut leaves the objective playable |
+| R88 | [GameDevInspire Unity studies](https://www.instagram.com/gamedevinspire/) | Unity animation and interaction | Profile and public reels | Choose an interaction, movement or aim test |
+| R89 | [Door prompts with triggers and raycasts](https://www.instagram.com/gamedevinspire/reel/Df432zjBLPR/) | Interaction | @gamedevinspire · Caption and selected frames | Show a prompt only for a visible door in reach |
+| R90 | [Foot IK on uneven ground](https://www.instagram.com/gamedevinspire/reel/DgDTVWuCTv9/) | Terrain contact | @gamedevinspire · Caption and selected frames | Check sole height and tilt on a slope |
+| R91 | [Procedural hand contact on walls](https://www.instagram.com/gamedevinspire/reel/DfPgtvMNGKg/) | Arm rigging | @gamedevinspire · Caption and selected frames | Make an NPC brace against a wall and release cleanly |
+| R92 | [Silhouettes in a rainy forest](https://www.instagram.com/gamedevinspire/reel/DhDt18bijev/) | Lighting and atmosphere | @gamedevinspire · Caption and selected frames | Keep the enemy visible against rain and fog |
+| R93 | [Aiming while walking](https://www.instagram.com/gamedevinspire/reel/DhBAYjhiIqO/) | Locomotion and aim | @gamedevinspire · Caption and selected frames | Check turning, strafing and the attack release frame |
+| R94 | [Dynamic full body aim](https://www.instagram.com/gamedevinspire/reel/Dg5FkKkCon-/) | Target tracking | @gamedevinspire · Caption and selected frames | Compare the pose with the actual projectile direction |
+| R95 | [Foot sliding and root motion](https://www.instagram.com/gamedevinspire/reel/DfxIFx8uEzI/) | Movement speed | @gamedevinspire · Caption and selected frames | Find out what moves a character during foot contact |
 
 R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026. R61–R68 come from nine screenshots supplied on 20 December 2026. R63 combines both YorusDevs views. R65 indexes the Piloto Studio profile previously linked from R44. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
@@ -1096,6 +1104,82 @@ The store describes chutes that carry olives. The reel also depicts a farmer usi
 Six farmers try to reach a branch by stacking up. The caption says they still fall short. The failed attempt is easy to understand because the goal and the gap are visible together.
 
 **Recovery test.** Use stackable virtual crates beside a ledge. Remove the bottom crate mid-attempt. Check that the route stays open, the objective remains reachable and no reward triggers early. In room-scale VR, keep the stacking entirely virtual.
+
+## R88 — GameDevInspire Unity studies
+
+[@gamedevinspire](https://www.instagram.com/gamedevinspire/) · Reviewed 22 December 2026 (Malaysia time).
+
+The profile links to [GameDevInspire on YouTube](https://www.youtube.com/@gamedevinspire). R89–R91 match the pinned covers in the supplied screenshot. R92–R94 match the partly visible row below them. [R95](#r95--foot-sliding-and-root-motion) is a separate public reel from the same creator.
+
+**Which problem are you seeing?**
+
+| Symptom | What to check first |
+| --- | --- |
+| The hero points one way and the shot goes another | [Aim on a stationary pose](#r94--dynamic-full-body-aim), then [repeat while moving](#r93--aiming-while-walking) |
+| Feet slip on flat ground | [Movement speed and root motion](#r95--foot-sliding-and-root-motion), then [source animation](#r73--stopping-foot-sliding-in-blender) |
+| Feet float or clip through a slope | [Foot placement](#r90--foot-ik-on-uneven-ground) |
+| The wrong object responds or an arm stretches | [Door selection](#r89--door-prompts-with-triggers-and-raycasts) or [wall contact](#r91--procedural-hand-contact-on-walls) |
+| A zombie disappears into the storm | [Silhouette and background contrast](#r92--silhouettes-in-a-rainy-forest) |
+
+**Scope and status.** Reviewed public captions and selected frames on 22 December 2026. Unity documentation below describes implementation options. Check the actual project’s rig, movement controller and installed package versions before choosing one. All tests are proposals. No creator scripts were obtained, and no game changes or playtests were made.
+
+## R89 — Door prompts with triggers and raycasts
+
+[@gamedevinspire](https://www.instagram.com/gamedevinspire/reel/Df432zjBLPR/) · Posted 18 November 2026.
+
+The demo shows a door inside a green volume, a line to the door and a prompt. The caption pairs a proximity trigger with a raycast for direction.
+
+**Zombie 1 test.** Place two doors close together. Track nearby doors with a [trigger](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Collider.OnTriggerEnter.html). Cast a short [ray](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Physics.Raycast.html) from the pointing controller, including solid walls in the query and ignoring the trigger volumes. Show a prompt only when the nearest solid hit belongs to an eligible door. Turn away, step back or block the ray. The prompt should disappear and the input should do nothing.
+
+## R90 — Foot IK on uneven ground
+
+[@gamedevinspire](https://www.instagram.com/gamedevinspire/reel/DgDTVWuCTv9/) · Posted 22 November 2026.
+
+The cover shows a foot target on an incline. The video shows a mannequin on sloped tiles. The exact method used to position the feet is unconfirmed.
+
+**Terrain test.** First check for drift on level ground with [R95](#r95--foot-sliding-and-root-motion). On a ramp, sample the ground beneath each foot independently. Blend the planted sole toward the surface with a small shoe offset, then release the correction as the foot lifts. Walk across the slope in both directions and step off a curb. Look for ankle snapping, a floating heel or a foot glued to empty space.
+
+For a Humanoid rig using Unity’s [Animator IK](https://docs.unity3d.com/6000.0/Documentation/Manual/InverseKinematics.html), check the layer’s IK Pass and the existing `OnAnimatorIK` callback before adding another solver.
+
+## R91 — Procedural hand contact on walls
+
+[@gamedevinspire](https://www.instagram.com/gamedevinspire/reel/DfPgtvMNGKg/) · Posted 2 November 2026.
+
+The creator names Unity Animation Rigging. The Inspector shows a Two Bone IK Constraint while one hand meets a wall.
+
+**NPC test.** On a zombie walking through a narrow passage, move a reachable hand target to the wall and use the [elbow hint](https://docs.unity3d.com/Packages/com.unity.animation.rigging@1.3/manual/constraints/TwoBoneIKConstraint.html) to guide the bend. Fade the constraint out at a doorway, when the surface is out of reach or before the arm attacks. Check that the wrist stays outside the wall and the elbow does not flip. Keep the local VR player’s tracked hands under controller tracking.
+
+## R92 — Silhouettes in a rainy forest
+
+[@gamedevinspire](https://www.instagram.com/gamedevinspire/reel/DhDt18bijev/) · Posted 17 December 2026.
+
+The creator describes a Unity mood study. Dark tree trunks frame a figure against pale mist and a headlight. Rain and reflections remain visible in the foreground. The editor frame counter does not establish performance on Quest.
+
+**Zombie 1 test.** In an original forest encounter, run the same enemy approach with weather off and on. Check whether a player can still distinguish the enemy’s outline and the start of its swing. Compare frame times on the target headset and check both eyes. See [R44](#r44--readable-wand-impacts-in-the-storm) for checking the attack flash in the same conditions.
+
+## R93 — Aiming while walking
+
+[@gamedevinspire](https://www.instagram.com/gamedevinspire/reel/DhBAYjhiIqO/) · Posted 16 December 2026.
+
+The creator describes this as the second aiming demo, adding lower-body movement and blind firing. The scene shows a rigged character with colored direction sectors beneath the feet.
+
+**SUMMON ARENA test.** Repeat [R94](#r94--dynamic-full-body-aim) while the hero moves sideways and a zombie crosses behind. Record the feet, torso and release direction. Check that the hero turns through the hips before the upper body overtwists. When the target disappears, check that the attack follows the existing targeting rules and leaves no stale aim pose. Keep attack timing, range and hit rules unchanged.
+
+## R94 — Dynamic full body aim
+
+[@gamedevinspire](https://www.instagram.com/gamedevinspire/reel/Dg5FkKkCon-/) · Posted 13 December 2026.
+
+The scene shows a target marker, an aim line and a full character rig. The caption identifies procedural aiming. The precise solver is unconfirmed.
+
+**SUMMON ARENA test.** Start with a stationary hero. Move one target left, right and above the hero. On the release frame, draw the intended aim direction and the projectile’s actual initial direction from the same origin. Compare both with the visible weapon. If the lines agree but the weapon points elsewhere, inspect the pose and the rig’s [local aim axis](https://docs.unity3d.com/Packages/com.unity.animation.rigging@1.3/manual/constraints/MultiAimConstraint.html). If the lines disagree, inspect target selection and launch direction before changing the animation. Account for intentional spread or projectile arcs.
+
+## R95 — Foot sliding and root motion
+
+[@gamedevinspire](https://www.instagram.com/gamedevinspire/reel/DfxIFx8uEzI/) · Posted 15 November 2026.
+
+The separate comparison pairs foot sliding with a [root motion](https://docs.unity3d.com/6000.0/Documentation/Manual/RootMotion.html) example on a tiled floor.
+
+**Movement test.** Mark a planted foot’s world position from contact to lift-off during a walk and a run. Compare the distance the character moves per stride with the clip. If a [NavMesh Agent and Animator](https://docs.unity3d.com/Packages/com.unity.ai.navigation@2.0/manual/MixingComponents.html) are both present, pick one system to drive displacement and let the other follow. Repeat the test after a speed change and during a turn. Verify that the foot stays near the mark through stance without changing the intended travel speed or dash distance.
 
 ## Marked thumbnails awaiting reel links
 
