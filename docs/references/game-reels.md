@@ -2,7 +2,7 @@
 
 Updated 21 December 2026 (Malaysia time)
 
-The index contains **80 Instagram references** (70 reels, one carousel and nine profiles). See [attack effects by type](#attack-effects-by-type) for a quick comparison. The only unresolved reel URL is R06. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 shared reels and 11 public finds. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **81 Instagram references** (71 reels, one carousel and nine profiles). See [attack effects by type](#attack-effects-by-type) for a quick comparison. The only unresolved reel URL is R06. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -102,19 +102,20 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R78 | [Clock hands and a radial burst](https://www.instagram.com/pilotostudiogames/reel/DhBTRYky4_M/) | Time effects | @pilotostudiogames · Caption | Distinguish a timed cue from a damage zone |
 | R79 | [Lighting that grounds a character](https://www.instagram.com/squashy.dev/reel/DhDOLkRICey/) | Lighting | @squashy.dev · Caption and sample frames | Separate a floating look from foot drift |
 | R80 | [Making an axe hit feel heavy](https://www.instagram.com/reel/DhGrknzy-o3/) | Melee impact and hit stop | @deathsteelgame · Caption, labels and sampled frames | Compare recoil and hit stop before adding particles |
+| R81 | [Rose Bloom Spiral](https://www.instagram.com/hovl.vfx/reel/DhNDWR9gVLC/) | Floral spells, buffs and debuffs | @hovl.vfx · Cover, caption and sampled frames | Distinguish an attack from a status effect by shape |
 
 R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026. R61–R68 come from nine screenshots supplied on 20 December 2026. R63 combines both YorusDevs views. R65 indexes the Piloto Studio profile previously linked from R44. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
 ## Developer reels reviewed on 21 December 2026
 
-R49–R57, R59–R60 and R80 are the 12 directly shared reels. R69–R79 are 11 public posts found through the creators’ related reels. They are indexed separately from personal saves. Review used captions and selected frames where indicated. All tests are proposals. No tools or effects were installed and no gameplay changed.
+R49–R57, R59–R60 and R80 are the 12 directly shared reels. R69–R79 are 11 public posts found through the creators’ related reels. They are indexed separately from personal saves. [R81](#r81--rose-bloom-spiral) came from a second screenshot of Hovl Studio’s profile. Review used captions and selected frames where indicated. All tests are proposals. No tools or effects were installed and no gameplay changed.
 
 | Question | Start here |
 | --- | --- |
 | Can the player see the attack coming? | [Heavy strike](#r69--an-ice-attack-with-time-to-dodge) · [Spin without effects](#r72--reading-a-spin-attack-without-effects) · [Punch silhouette](#r74--keeping-a-fist-clear-of-the-torso) |
 | Is the enemy sliding or floating? | [Foot contact](#r73--stopping-foot-sliding-in-blender) · [Contact shadows](#r79--lighting-that-grounds-a-character) |
 | Does a hit look connected? | [Axe impact](#r80--making-an-axe-hit-feel-heavy) · [Spear path](#r54--spear-combo-poses) · [PixelFX reactions](#r60--pixel-effects-with-character-reactions) · [Acid impacts](#r76--acid-slashes-and-explosions) |
-| Can players read the spell? | [Charged orb](#r56--keeping-color-in-a-charged-orb) · [Lantern](#r75--dark-magic-and-a-glowing-lantern) · [Fire portal](#r77--a-fiery-portal-for-an-entrance) |
+| Can players read the spell? | [Rose attacks and status effects](#r81--rose-bloom-spiral) · [Charged orb](#r56--keeping-color-in-a-charged-orb) · [Lantern](#r75--dark-magic-and-a-glowing-lantern) · [Fire portal](#r77--a-fiery-portal-for-an-entrance) |
 
 ## Reference 01 — AI tools for game development
 
@@ -853,6 +854,7 @@ Start with the effect you need. The links combine creator profiles with individu
 | Hit confirmation | Recoil, hit stop, target flash, sound and health loss | [R80](#r80--making-an-axe-hit-feel-heavy) · [R44](#r44--readable-wand-impacts-in-the-storm) · [R66](#r66--motion-by-krit-damage-feedback) · [R45](#r45--showing-how-much-health-a-hit-took) |
 | Heavy attacks | Read the pose before the strike | [R69](#r69--an-ice-attack-with-time-to-dodge) · [R72](#r72--reading-a-spin-attack-without-effects) · [R74](#r74--keeping-a-fist-clear-of-the-torso) |
 | Acid, dark magic and auroras | Distinguish slash, burst and charge | [R76](#r76--acid-slashes-and-explosions) · [R75](#r75--dark-magic-and-a-glowing-lantern) · [R53](#r53--aurora-spell-charge-and-release) |
+| Floral attacks, buffs and debuffs | Compare a broad sweep, a foot ring and thorn arches | [R81](#r81--rose-bloom-spiral) |
 | Healing, shields and portals | Compare non-attack shapes against hazards | [R77](#r77--a-fiery-portal-for-an-entrance) · [R64](#r64--dotmoss-lightning-and-status-cues) · [R62](#r62--cghow-beam-strikes-and-healing-circles) · [R61](#r61--kue-labs-elemental-spell-shapes) · [R67](#r67--walldoff-surface-hits-and-portals) |
 
 **Review scope and status for R61–R68.** On 20 December 2026, we reviewed nine profile screenshots. The index links to the accounts shown. Instagram required sign-in for the grids. See the later individual post reviews in R69–R79 for additional public sources. Additional links below point to the creators’ own listings, descriptions or chapter guides. These are ideas for testing. The 20 December review covered screenshots and related sources only.
@@ -964,7 +966,7 @@ The drawing leaves space between the stone creature’s hands and body. The crea
 
 [@hovl.vfx](https://www.instagram.com/hovl.vfx/reel/DhIe5RsyTSg/) · Posted 19 December 2026 · Caption and sample frames reviewed on 21 December 2026.
 
-The clip labels a luminous blue core inside an ornate lantern as Dark_orb. A second sampled frame labels a character effect Ghost_blades.
+The clip labels a luminous blue core inside an ornate lantern as Dark_orb. A second sampled frame labels a character effect Ghost_blades. The cover, labeled Ghost_slashes, shows violet and white arcs wrapping around a bright core.
 
 **Proposed test.** For the Watch Man’s lantern, test a small bright core against a darker frame. Check a walk and a turn in the storm. The handle and hand should remain visible, and the light should stay attached to the lantern.
 
@@ -1019,6 +1021,25 @@ In *DEATH STEEL*, KIM compares five versions of the same axe swing. The caption 
 **Checks.** Trigger impact cues on a confirmed hit. A miss should play the swing without a target flash or recoil. Verify one damage event for a single strike and unchanged damage, reach and cooldowns. Keep hit stop local to the animation so the simulation continues. For Zombie 1 on Quest, keep head tracking uninterrupted and try a controller pulse in place of camera shake.
 
 **Status.** Reference reviewed. The proposed tests have not been run.
+
+## R81 — Rose Bloom Spiral
+
+[Hovl Studio · @hovl.vfx](https://www.instagram.com/hovl.vfx/reel/DhNDWR9gVLC/) · Posted and reviewed on 21 December 2026. Matched the profile screenshot to the public reel. Reviewed the cover, caption and selected frames.
+
+| Example | What the viewer sees |
+| --- | --- |
+| Rose Bloom Spiral (cover) | A large rose marks the center. Loose petals sit inside a thin pink ring. |
+| Rose Cyclone | Two sweeping arcs form a wide circle of petals around the character, leaving the center clear. |
+| Sakura Buff | Pale blossoms and sparks hover above a small, bright ring at the character’s feet. |
+| Rose Debuff Cast | Thorny stems arch over the character and meet above the head. |
+
+**Design idea.** Shape can distinguish three effects that share a pink palette. A wide sweep shows the reach of an attack. A small open ring suggests a benefit. Closing arches suggest a harmful status.
+
+**Proposed test at phone size.** Use an existing circular attack. Draw the warning ring at its actual radius, sweep petals along the edge and open an original flower at the center on the damage event. Put one target just inside and one just outside. Check that only the inside target takes damage and that canceling the cast clears the warning without a bloom. In a muted grayscale replay, check whether viewers can tell the attack, buff and debuff apart.
+
+The other two covers match [R75, Ghost Slashes](#r75--dark-magic-and-a-glowing-lantern) and [R76, acid explosion](#r76--acid-slashes-and-explosions). Hovl Studio’s [Stylized Rose and Sakura Spells](https://assetstore.unity.com/packages/vfx/particles/spells/stylized-rose-and-sakura-spells-447498) is a related Unity listing. The exact package used in the reel is unconfirmed.
+
+**Status.** Reference only. No assets imported or gameplay changed. The test has not been run.
 
 ## Marked thumbnails awaiting reel links
 
