@@ -1,8 +1,8 @@
 # Game Reel References
 
-Updated 21 December 2026 (Malaysia time)
+Updated 22 December 2026 (Malaysia time)
 
-The index contains **81 Instagram references** (71 reels, one carousel and nine profiles). See [attack effects by type](#attack-effects-by-type) for a quick comparison. The only unresolved reel URL is R06. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **87 Instagram references** (76 reels, one carousel and ten profiles). The [22 December review](#r82--porsuk-games-and-olive-shakers) adds Porsuk Games and five Olive Shakers reels. See [attack effects by type](#attack-effects-by-type) for a quick comparison. The only unresolved reel URL is R06. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -103,6 +103,12 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R79 | [Lighting that grounds a character](https://www.instagram.com/squashy.dev/reel/DhDOLkRICey/) | Lighting | @squashy.dev · Caption and sample frames | Separate a floating look from foot drift |
 | R80 | [Making an axe hit feel heavy](https://www.instagram.com/reel/DhGrknzy-o3/) | Melee impact and hit stop | @deathsteelgame · Caption, labels and sampled frames | Compare recoil and hit stop before adding particles |
 | R81 | [Rose Bloom Spiral](https://www.instagram.com/hovl.vfx/reel/DhNDWR9gVLC/) | Floral spells, buffs and debuffs | @hovl.vfx · Cover, caption and sampled frames | Distinguish an attack from a status effect by shape |
+| R82 | [Porsuk Games and Olive Shakers](https://www.instagram.com/porsukgames/) | Co-op design | Profile, six covers and Steam listing | Find the five gameplay studies below |
+| R83 | [Making the shared goal visible](https://www.instagram.com/porsukgames/reel/DhJZ54fzdCg/) | Objective feedback | @porsukgames · Caption and selected frames | Show what a viewer triggered and where it landed |
+| R84 | [Progression around one landmark](https://www.instagram.com/porsukgames/reel/Dg1Es5_BSCc/) | Progression | @porsukgames · Caption and selected frames | Compare two upgrade stages in the same arena |
+| R85 | [Sharing the helicopter](https://www.instagram.com/porsukgames/reel/Dgyf6GUBhLZ/) | Multiplayer interaction | @porsukgames · Caption and selected frames | Test simultaneous claims and a disconnect |
+| R86 | [Riding a delivery chute](https://www.instagram.com/porsukgames/reel/Dgv7L4uR4NR/) | Traversal | @porsukgames · Caption and selected frames | Try a second use for an existing route |
+| R87 | [The improvised ladder](https://www.instagram.com/porsukgames/reel/DgtWUoTzhZy/) | Co-op failure and recovery | @porsukgames · Caption and selected frames | Check that a failed shortcut leaves the objective playable |
 
 R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026. R61–R68 come from nine screenshots supplied on 20 December 2026. R63 combines both YorusDevs views. R65 indexes the Piloto Studio profile previously linked from R44. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
@@ -1040,6 +1046,56 @@ In *DEATH STEEL*, KIM compares five versions of the same axe swing. The caption 
 The other two covers match [R75, Ghost Slashes](#r75--dark-magic-and-a-glowing-lantern) and [R76, acid explosion](#r76--acid-slashes-and-explosions). Hovl Studio’s [Stylized Rose and Sakura Spells](https://assetstore.unity.com/packages/vfx/particles/spells/stylized-rose-and-sakura-spells-447498) is a related Unity listing. The exact package used in the reel is unconfirmed.
 
 **Status.** Reference only. No assets imported or gameplay changed. The test has not been run.
+
+## R82 — Porsuk Games and Olive Shakers
+
+[Porsuk Games · @porsukgames](https://www.instagram.com/porsukgames/) · Reviewed 22 December 2026 (Malaysia time).
+
+The profile links to [Olive Shakers on Steam](https://store.steampowered.com/app/5654840/Olive_Shakers/), which credits EOSGAMES as developer and publisher. The store describes a shared harvest, routes for moving olives and tools that eventually automate the work.
+
+**Review scope.** Matched all six covers in the screenshot to public posts. R83–R87 cover the five gameplay examples. The remaining post promoted a Steam wishlist card and was excluded. The notes draw on captions and selected frames. The game itself was not played.
+
+**How to use these references.** For viewer feedback, start with [R83](#r83--making-the-shared-goal-visible). For co-op, try [R85](#r85--sharing-the-helicopter) before introducing a scarce shared tool. All five tests are proposals. No gameplay, assets or balance settings changed.
+
+## R83 — Making the shared goal visible
+
+[@porsukgames](https://www.instagram.com/porsukgames/reel/DhJZ54fzdCg/) · 19 December 2026
+
+The reel shows olives falling toward a creature under the tree. A visible recipient connects a small action to the team’s long-term goal.
+
+**SUMMON ARENA test.** Record one viewer summon in a crowded fight. Repeat the summon icon from the overlay briefly over the arriving enemy on confirmed spawn. Watch the replay muted on a phone. Can a viewer point to the new enemy and name the action that brought it in? A canceled spawn should leave no marker.
+
+## R84 — Progression around one landmark
+
+[@porsukgames](https://www.instagram.com/porsukgames/reel/Dg1Es5_BSCc/) · 11 December 2026
+
+The tree stays familiar while players move from picking by hand to using tools, chutes and machines. Each upgrade changes what they can accomplish in the same place.
+
+**Progression test.** Record two existing hero levels against the same wave from the same angle. Hide the level number in the replay. Check whether a viewer can identify the newly available skill from its action and result. Preserve the existing unlock rules.
+
+## R85 — Sharing the helicopter
+
+[@porsukgames](https://www.instagram.com/porsukgames/reel/Dgyf6GUBhLZ/) · 10 December 2026
+
+A team saves for a powerful helicopter, but one pilot can fly off with it. The joke raises a practical question about who gets control of shared equipment.
+
+**Co-op test.** In a four-player prototype, have two players try to take the same tool at once. Check that all clients show one holder. Disconnect the holder and confirm the tool becomes available again with no duplicate.
+
+## R86 — Riding a delivery chute
+
+[@porsukgames](https://www.instagram.com/porsukgames/reel/Dgv7L4uR4NR/) · 9 December 2026
+
+The store describes chutes that carry olives. The reel also depicts a farmer using one as a slide. The second use is a visual reference. Its physics and controls are unverified.
+
+**Traversal test.** In a non-VR test scene, let an enemy enter an existing supply route. Run a delivery at the same time. Both should reach their exits once, with normal enemy movement resuming afterward. Keep the player camera independent of the ride.
+
+## R87 — The improvised ladder
+
+[@porsukgames](https://www.instagram.com/porsukgames/reel/DgtWUoTzhZy/) · 8 December 2026
+
+Six farmers try to reach a branch by stacking up. The caption says they still fall short. The failed attempt is easy to understand because the goal and the gap are visible together.
+
+**Recovery test.** Use stackable virtual crates beside a ledge. Remove the bottom crate mid-attempt. Check that the route stays open, the objective remains reachable and no reward triggers early. In room-scale VR, keep the stacking entirely virtual.
 
 ## Marked thumbnails awaiting reel links
 
