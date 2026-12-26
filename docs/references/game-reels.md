@@ -2,7 +2,7 @@
 
 Updated 27 December 2026 (Malaysia time)
 
-The index contains **110 Instagram references** (86 reels, one carousel and 23 profiles). On 27 December we added [Nasim Bano on rendering a night scene](#r110--ten-rendering-changes-for-a-night-scene), [Mergestorm on humanoid rigs and attack transitions](#r109--humanoid-rigs-and-attack-transitions) and [Jeve Dynamics on active ragdoll reactions](#r108--active-ragdoll-hit-reactions-and-recovery). The [26 December review](#game-development-profiles-reviewed-on-26-december-2026) adds 12 creator profiles with checks for attack timing, enemy behavior and level design. On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. R06 remains the only unresolved URL among the numbered reel entries. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **111 Instagram references** (87 reels, one carousel and 23 profiles). On 27 December we added [Bellfall on game prop design](#r111--nine-passes-for-a-game-prop), [Nasim Bano on rendering a night scene](#r110--ten-rendering-changes-for-a-night-scene), [Mergestorm on humanoid rigs and attack transitions](#r109--humanoid-rigs-and-attack-transitions) and [Jeve Dynamics on active ragdoll reactions](#r108--active-ragdoll-hit-reactions-and-recovery). The [26 December review](#game-development-profiles-reviewed-on-26-december-2026) adds 12 creator profiles with checks for attack timing, enemy behavior and level design. On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. R06 remains the only unresolved URL among the numbered reel entries. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -132,6 +132,7 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R108 | [Active ragdoll hit reactions and recovery](https://www.instagram.com/reel/Dha1OSoMrpZ/) | Character physics and combat animation | @jevedynamics · Caption, selected frames, on-screen text and project page | [Test local recoil, running falls and getting up](#r108--active-ragdoll-hit-reactions-and-recovery) |
 | R109 | [Humanoid rigs and attack transitions](https://www.instagram.com/reel/DhY4xjzv3wz/) | Three.js character animation | @mergestormai · Caption, selected frames and project documentation | [Match clips to a rig and test a stop, strike and recovery](#r109--humanoid-rigs-and-attack-transitions) |
 | R110 | [Ten rendering changes for a night scene](https://www.instagram.com/reel/DhZvqKGhVhd/) | Materials, lighting and weather | @aiuniqreate · Caption, selected frames and Three.js documentation | [Test wet ground and glow without hiding an attack warning](#r110--ten-rendering-changes-for-a-night-scene) |
+| R111 | [Nine passes for a game prop](https://www.instagram.com/reel/DhZnhlriG1-/) | 3D prop art and animation | @bellfallonline · Caption, on-screen labels and selected frames | [Check the Fire Wand’s shape, materials and charge cue](#r111--nine-passes-for-a-game-prop) |
 
 R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026. R61–R68 come from nine screenshots supplied on 20 December 2026. R63 combines both YorusDevs views. R65 indexes the Piloto Studio profile previously linked from R44. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
@@ -1381,6 +1382,34 @@ Replay one existing area attack with the same enemy wave, camera path and timing
 Repeat with bloom as the only change. Compare frame times during the summon against the baseline on the target hardware. Keep a change only if the warning stays clear and the scene meets the game’s frame budget. Check the actual engine and render pipeline before choosing any Three.js or Unity implementation.
 
 **Review scope and status.** Reviewed the caption and selected video frames. Checked [Three.js material controls](https://threejs.org/docs/pages/MeshStandardMaterial.html), [bloom](https://threejs.org/docs/pages/UnrealBloomPass.html) and [output tone mapping](https://threejs.org/docs/pages/OutputPass.html). The labels describe the creator’s workflow. The underlying code and assets were not inspected. These are proposed comparisons, with no game changes or performance measurements yet.
+
+## R111 — Nine passes for a game prop
+
+[Bellfall on Instagram](https://www.instagram.com/reel/DhZnhlriG1-/) · @bellfallonline · Reviewed 27 December 2026
+
+**What the reel shows.** Bellfall starts with a plain grey weapon model, pulls its pieces apart in an exploded view, then shows how surface details and motion change the finished prop. The creator describes using a reference photo and revising the AI instructions over several rounds. The useful habit is to ask for one visible change at a time and compare it from the same angle.
+
+### Nine checks for the Fire Wand in Zombie 1
+
+The middle column follows the reel. The last column proposes an original wand design for a future art test.
+
+| Step | Bellfall’s focus | What to try on the wand |
+| --- | --- | --- |
+| 1 | Proportions | Block out the head and handle against the player’s hand. Check the silhouette with the flame off. |
+| 2 | Separate pieces | Give the wrap, metal collar and crystal distinct shapes. Keep the collar independently movable. |
+| 3 | Rounded edges | Bevel the rim just enough to catch a narrow highlight as the wrist turns. |
+| 4 | Fasteners and seams | Place a seam where the collar closes around the shaft. Leave the grip clear. |
+| 5 | Material choice | Give the cloth wrap a visible weave, the brass a warm tone and the crystal a translucent core. |
+| 6 | Surface shine | Rotate the wand under one light. Look for a sharp reflection on the brass and a soft response on the wrap. |
+| 7 | Edge wear | Add small scuffs to the exposed rim and polish where the thumb rests. Keep recessed surfaces intact. |
+| 8 | Engraving | Cut a single ember emblem into the collar so the wand has a recognizable mark up close. |
+| 9 | Moving parts | Let the collar open to expose the crystal during charge and close again on release or cancellation. |
+
+**Proposed play test.** Record the same turn, charge and cast with the collar fixed, then with the collar animated. Keep the lighting and flame effect identical. At normal play speed, ask a viewer to identify when the wand is charged. Repeat with a cancelled cast followed immediately by a second charge. The collar should return to rest, the handle should stay in the hand and the spell should leave from the same point on the same frame. Keep damage and hit detection unchanged.
+
+See [R34 for the Blender prop workflow](#r34--making-a-game-prop-in-blender-for-unity) and [R44 for checking wand impacts in the storm](#r44--readable-wand-impacts-in-the-storm).
+
+**Review scope and status.** Reviewed the caption, the nine on-screen labels and selected frames. The creator’s source files and AI instructions were not reviewed. The wand design and play test are proposals. No game assets or gameplay were changed or tested.
 
 ## Marked thumbnails awaiting reel links
 
