@@ -1,8 +1,8 @@
 # Game Reel References
 
-Updated 26 December 2026 (Malaysia time)
+Updated 27 December 2026 (Malaysia time)
 
-The index contains **107 Instagram references** (83 reels, one carousel and 23 profiles). The [26 December review](#game-development-profiles-reviewed-on-26-december-2026) adds 12 creator profiles with checks for attack timing, enemy behavior and level design. On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. R06 remains the only unresolved URL among the numbered reel entries. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **108 Instagram references** (84 reels, one carousel and 23 profiles). On 27 December we added [Jeve Dynamics on active ragdoll reactions](#r108--active-ragdoll-hit-reactions-and-recovery). The [26 December review](#game-development-profiles-reviewed-on-26-december-2026) adds 12 creator profiles with checks for attack timing, enemy behavior and level design. On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. R06 remains the only unresolved URL among the numbered reel entries. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -129,6 +129,7 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R105 | [Maeko Studio](https://www.instagram.com/maekostudio/) | Water and environment effects | Screenshot only | [Protect target visibility against mist and droplets](#r105--maeko-studio-and-water-effects) |
 | R106 | [kyroDev](https://www.instagram.com/kyr.odev/) | Roblox attack previews | Screenshot only | [Check the direction of a slash, portal or beam](#r106--kyrodev-and-directed-attacks) |
 | R107 | [Gabriel Aguiar](https://www.instagram.com/gabrielaguiarvfx/) | Unity ice, tornado and impact VFX | Screenshot and three related creator sources | [Match each spell shape to the place and time it hits](#r107--gabriel-aguiar-and-unity-attack-effects) |
+| R108 | [Active ragdoll hit reactions and recovery](https://www.instagram.com/reel/Dha1OSoMrpZ/) | Character physics and combat animation | @jevedynamics · Caption, selected frames, on-screen text and project page | [Test local recoil, running falls and getting up](#r108--active-ragdoll-hit-reactions-and-recovery) |
 
 R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026. R61–R68 come from nine screenshots supplied on 20 December 2026. R63 combines both YorusDevs views. R65 indexes the Piloto Studio profile previously linked from R44. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
@@ -878,6 +879,7 @@ Start with the effect you need. The links combine creator profiles with individu
 | Beams and area strikes | Ground circle, central beam, shockwave and stomp | [R62](#r62--cghow-beam-strikes-and-healing-circles) · [R65](#r65--piloto-studio-ground-impacts-and-portals) · [R27](#r27--a-ground-warning-for-the-road-wardens-stomp) · [R106](#r106--kyrodev-and-directed-attacks) · [R103](#r103--draterion-games-and-spell-shapes) |
 | Slashes and spin attacks | Curved trails, repeated strikes and a readable pivot | [R61](#r61--kue-labs-elemental-spell-shapes) · [R63](#r63--yorusdevs-blast-effects-and-planted-feet) · [R68](#r68--hovl-studio-bursts-and-tornadoes) · [R100](#r100--targi-vfx-and-elemental-slashes) |
 | Hit confirmation | Recoil, hit stop, target flash, sound and health loss | [R80](#r80--making-an-axe-hit-feel-heavy) · [R44](#r44--readable-wand-impacts-in-the-storm) · [R66](#r66--motion-by-krit-damage-feedback) · [R45](#r45--showing-how-much-health-a-hit-took) · [R107](#r107--gabriel-aguiar-and-unity-attack-effects) |
+| Knockback and recovery | Local recoil, momentum during a fall and the transition back to pursuit | [R108](#r108--active-ragdoll-hit-reactions-and-recovery) · [R95](#r95--foot-sliding-and-root-motion) |
 | Heavy attacks | Read the pose before the strike | [R69](#r69--an-ice-attack-with-time-to-dodge) · [R72](#r72--reading-a-spin-attack-without-effects) · [R74](#r74--keeping-a-fist-clear-of-the-torso) · [R99](#r99--rbstuds-and-boss-warnings) |
 | Acid, dark magic and auroras | Distinguish slash, burst and charge | [R76](#r76--acid-slashes-and-explosions) · [R75](#r75--dark-magic-and-a-glowing-lantern) · [R53](#r53--aurora-spell-charge-and-release) · [R103](#r103--draterion-games-and-spell-shapes) |
 | Floral attacks, buffs and debuffs | Compare a broad sweep, a foot ring and thorn arches | [R81](#r81--rose-bloom-spiral) |
@@ -1308,6 +1310,25 @@ The covers show a line of bright ice spikes, a blue funnel with a narrow base an
 | Impact | Place one compact flash at the confirmed contact point. | A grazing hit flashes at the edge of the target. A miss produces no target flash. Check again at phone size with bloom reduced. |
 
 For Zombie 1, verify the render pipeline and device support before choosing how to draw these effects. Compare a simple mesh or particle version on the headset first.
+
+## R108 — Active ragdoll hit reactions and recovery
+
+[Jeve Dynamics on Instagram](https://www.instagram.com/reel/Dha1OSoMrpZ/) · @jevedynamics · Posted 26 December 2026 · Reviewed 27 December 2026
+
+**What the reel shows.** The blue figure marks the intended walking pose. The solid body follows it, with colored points and lines showing where the two poses separate. A hit can push part of the body away from the pose. In one example the character reaches toward the spot that was hit. In another, a runner carries forward momentum into a fall. The on-screen explanation identifies getting up as an animation.
+
+**SUMMON ARENA proposal.** Start with one runner. Use the existing hit result to drive the reaction. Let the hit location guide which part recoils and let the current combat rules decide whether the runner falls. Keep damage, knockback strength and cooldowns unchanged. The reaction should never award a second hit.
+
+| Replay | What should happen |
+| --- | --- |
+| Graze the left shoulder, then repeat on the right | The struck side recoils first and the runner keeps moving. A near miss causes no flinch or damage. |
+| Apply the same knockdown to a stationary zombie and a running one on open ground | The runner carries motion into the fall. Neither character receives the knockback impulse twice. |
+| Knock a surviving runner down beside a tree | Start the get-up from where the body settled. Resume pursuit from a clear position without snapping back to the old path, sliding through the trunk or attacking while prone. |
+| Repeat a crowded summon with and without the effect | Compare the worst frame time and time to first visible spawn. If the crowd exceeds the game's frame budget, try full physics on nearby knockdowns only and simpler reactions for distant units. |
+
+For the replay, mark the contact point, the physical body and the navigation position. Compare [R80 on hit timing](#r80--making-an-axe-hit-feel-heavy), [R95 on foot sliding](#r95--foot-sliding-and-root-motion) and [R47 on stalled crowds](#r47--diagnosing-a-zombie-crowd-that-stalls).
+
+**Review scope and status.** Candidate only. Reviewed the caption, selected frames, on-screen text and the [Jeve Playground project page](https://kethdev.itch.io/jeve-playground), which describes a Windows physics sandbox. The exact joint settings and performance in our games remain unknown. No demo was run and no game code was changed.
 
 ## Marked thumbnails awaiting reel links
 
