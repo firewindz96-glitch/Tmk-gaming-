@@ -1,8 +1,8 @@
 # Game Reel References
 
-Updated 22 December 2026 (Malaysia time)
+Updated 26 December 2026 (Malaysia time)
 
-The index contains **95 Instagram references** (83 reels, one carousel and eleven profiles). On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. The only unresolved reel URL is R06. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **107 Instagram references** (83 reels, one carousel and 23 profiles). The [26 December review](#game-development-profiles-reviewed-on-26-december-2026) adds 12 creator profiles with checks for attack timing, enemy behavior and level design. On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. R06 remains the only unresolved URL among the numbered reel entries. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -117,6 +117,18 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R93 | [Aiming while walking](https://www.instagram.com/gamedevinspire/reel/DhBAYjhiIqO/) | Locomotion and aim | @gamedevinspire · Caption and selected frames | Check turning, strafing and the attack release frame |
 | R94 | [Dynamic full body aim](https://www.instagram.com/gamedevinspire/reel/Dg5FkKkCon-/) | Target tracking | @gamedevinspire · Caption and selected frames | Compare the pose with the actual projectile direction |
 | R95 | [Foot sliding and root motion](https://www.instagram.com/gamedevinspire/reel/DfxIFx8uEzI/) | Movement speed | @gamedevinspire · Caption and selected frames | Find out what moves a character during foot contact |
+| R96 | [AuraGames](https://www.instagram.com/auragame335/) | Enemy perception and cover | Screenshot and perception documentation | [Trace why a pursuer loses a target or attacks through cover](#r96--auragames-and-enemy-sight) |
+| R97 | [Sean Pinnock](https://www.instagram.com/seanybaby2/) | Prototype testing and VFX | Screenshot and Talos FAQ | [Compare the same short encounter with effects on and off](#r97--sean-pinnock-and-playable-prototypes) |
+| R98 | [Nico Perin 3D](https://www.instagram.com/nicoperin3d/) | Level layout and prop scale | Screenshot only | [Check routes around props before adding detail](#r98--nico-perin-and-walkable-streets) |
+| R99 | [Rbstuds](https://www.instagram.com/rbstuds/) | Boss scale and area warnings | Screenshot only | [Leave a visible escape lane under a large boss](#r99--rbstuds-and-boss-warnings) |
+| R100 | [Targi VFX](https://www.instagram.com/targivfx/) | Elemental slashes and water | Screenshot and Unreal sources | [Compare a curved strike with its actual reach](#r100--targi-vfx-and-elemental-slashes) |
+| R101 | [Artifex Ludica](https://www.instagram.com/artifexludicaen/) | Weapon timing and animation | Screenshot only | [Separate outbound contact, return and catch](#r101--artifex-ludica-and-returning-attacks) |
+| R102 | [Hady Studios](https://www.instagram.com/hadystudiosgames/) | Unity spell timing | Screenshot and pack documentation | [Separate release, contact and target reaction](#r102--hady-studios-and-spell-timing) |
+| R103 | [Draterion Games](https://www.instagram.com/drateriongames/) | RPG attack shapes | Screenshot only | [Show the difference between a ground trap and a travelling spell](#r103--draterion-games-and-spell-shapes) |
+| R104 | [PhantomByte](https://www.instagram.com/playphantombyte/) | Wand charges and void spells | Screenshot only | [Keep a charged spell distinct from a damaging area](#r104--phantombyte-and-spell-contrast) |
+| R105 | [Maeko Studio](https://www.instagram.com/maekostudio/) | Water and environment effects | Screenshot only | [Protect target visibility against mist and droplets](#r105--maeko-studio-and-water-effects) |
+| R106 | [kyroDev](https://www.instagram.com/kyr.odev/) | Roblox attack previews | Screenshot only | [Check the direction of a slash, portal or beam](#r106--kyrodev-and-directed-attacks) |
+| R107 | [Gabriel Aguiar](https://www.instagram.com/gabrielaguiarvfx/) | Unity ice, tornado and impact VFX | Screenshot and three related creator sources | [Match each spell shape to the place and time it hits](#r107--gabriel-aguiar-and-unity-attack-effects) |
 
 R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026. R61–R68 come from nine screenshots supplied on 20 December 2026. R63 combines both YorusDevs views. R65 indexes the Piloto Studio profile previously linked from R44. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
@@ -859,17 +871,17 @@ Start with the effect you need. The links combine creator profiles with individu
 | Effect | What to look for | Guide entries |
 | --- | --- | --- |
 | Fire and explosions | Flash at contact, separated smoke puffs and a short scorch mark | [R63](#r63--yorusdevs-blast-effects-and-planted-feet) · [R67](#r67--walldoff-surface-hits-and-portals) · [R66](#r66--motion-by-krit-damage-feedback) |
-| Lightning | Changing branches with a steady endpoint | [R38](#r38--anime-lightning-textures) · [R64](#r64--dotmoss-lightning-and-status-cues) · [R44](#r44--readable-wand-impacts-in-the-storm) |
-| Ice and ground spikes | Spear, prison, frost shield, thorn wave and earth cracks | [R61](#r61--kue-labs-elemental-spell-shapes) · [R08](#r08--earth-spell-feedback-upgrades) |
-| Wind and tornadoes | Wind-up, funnel, ground radius and fading wisps | [R35](#r35--wind-meshes-for-the-shroud) · [R22](#r22--elemental-tornado-spell-animation) · [R68](#r68--hovl-studio-bursts-and-tornadoes) · [R61](#r61--kue-labs-elemental-spell-shapes) |
-| Void and energy orbs | Rim, charged core, travelling sphere and release | [R28](#r28--a-readable-wind-orb-for-the-shroud) · [R63](#r63--yorusdevs-blast-effects-and-planted-feet) |
-| Beams and area strikes | Ground circle, central beam, shockwave and stomp | [R62](#r62--cghow-beam-strikes-and-healing-circles) · [R65](#r65--piloto-studio-ground-impacts-and-portals) · [R27](#r27--a-ground-warning-for-the-road-wardens-stomp) |
-| Slashes and spin attacks | Curved trails, repeated strikes and a readable pivot | [R61](#r61--kue-labs-elemental-spell-shapes) · [R63](#r63--yorusdevs-blast-effects-and-planted-feet) · [R68](#r68--hovl-studio-bursts-and-tornadoes) |
-| Hit confirmation | Recoil, hit stop, target flash, sound and health loss | [R80](#r80--making-an-axe-hit-feel-heavy) · [R44](#r44--readable-wand-impacts-in-the-storm) · [R66](#r66--motion-by-krit-damage-feedback) · [R45](#r45--showing-how-much-health-a-hit-took) |
-| Heavy attacks | Read the pose before the strike | [R69](#r69--an-ice-attack-with-time-to-dodge) · [R72](#r72--reading-a-spin-attack-without-effects) · [R74](#r74--keeping-a-fist-clear-of-the-torso) |
-| Acid, dark magic and auroras | Distinguish slash, burst and charge | [R76](#r76--acid-slashes-and-explosions) · [R75](#r75--dark-magic-and-a-glowing-lantern) · [R53](#r53--aurora-spell-charge-and-release) |
+| Lightning | Changing branches with a steady endpoint | [R38](#r38--anime-lightning-textures) · [R64](#r64--dotmoss-lightning-and-status-cues) · [R44](#r44--readable-wand-impacts-in-the-storm) · [R102](#r102--hady-studios-and-spell-timing) |
+| Ice and ground spikes | Spear, prison, frost shield, thorn wave and earth cracks | [R61](#r61--kue-labs-elemental-spell-shapes) · [R08](#r08--earth-spell-feedback-upgrades) · [R107](#r107--gabriel-aguiar-and-unity-attack-effects) |
+| Wind and tornadoes | Wind-up, funnel, ground radius and fading wisps | [R35](#r35--wind-meshes-for-the-shroud) · [R22](#r22--elemental-tornado-spell-animation) · [R68](#r68--hovl-studio-bursts-and-tornadoes) · [R61](#r61--kue-labs-elemental-spell-shapes) · [R107](#r107--gabriel-aguiar-and-unity-attack-effects) |
+| Void and energy orbs | Rim, charged core, travelling sphere and release | [R28](#r28--a-readable-wind-orb-for-the-shroud) · [R63](#r63--yorusdevs-blast-effects-and-planted-feet) · [R104](#r104--phantombyte-and-spell-contrast) |
+| Beams and area strikes | Ground circle, central beam, shockwave and stomp | [R62](#r62--cghow-beam-strikes-and-healing-circles) · [R65](#r65--piloto-studio-ground-impacts-and-portals) · [R27](#r27--a-ground-warning-for-the-road-wardens-stomp) · [R106](#r106--kyrodev-and-directed-attacks) · [R103](#r103--draterion-games-and-spell-shapes) |
+| Slashes and spin attacks | Curved trails, repeated strikes and a readable pivot | [R61](#r61--kue-labs-elemental-spell-shapes) · [R63](#r63--yorusdevs-blast-effects-and-planted-feet) · [R68](#r68--hovl-studio-bursts-and-tornadoes) · [R100](#r100--targi-vfx-and-elemental-slashes) |
+| Hit confirmation | Recoil, hit stop, target flash, sound and health loss | [R80](#r80--making-an-axe-hit-feel-heavy) · [R44](#r44--readable-wand-impacts-in-the-storm) · [R66](#r66--motion-by-krit-damage-feedback) · [R45](#r45--showing-how-much-health-a-hit-took) · [R107](#r107--gabriel-aguiar-and-unity-attack-effects) |
+| Heavy attacks | Read the pose before the strike | [R69](#r69--an-ice-attack-with-time-to-dodge) · [R72](#r72--reading-a-spin-attack-without-effects) · [R74](#r74--keeping-a-fist-clear-of-the-torso) · [R99](#r99--rbstuds-and-boss-warnings) |
+| Acid, dark magic and auroras | Distinguish slash, burst and charge | [R76](#r76--acid-slashes-and-explosions) · [R75](#r75--dark-magic-and-a-glowing-lantern) · [R53](#r53--aurora-spell-charge-and-release) · [R103](#r103--draterion-games-and-spell-shapes) |
 | Floral attacks, buffs and debuffs | Compare a broad sweep, a foot ring and thorn arches | [R81](#r81--rose-bloom-spiral) |
-| Healing, shields and portals | Compare non-attack shapes against hazards | [R77](#r77--a-fiery-portal-for-an-entrance) · [R64](#r64--dotmoss-lightning-and-status-cues) · [R62](#r62--cghow-beam-strikes-and-healing-circles) · [R61](#r61--kue-labs-elemental-spell-shapes) · [R67](#r67--walldoff-surface-hits-and-portals) |
+| Healing, shields and portals | Compare non-attack shapes against hazards | [R77](#r77--a-fiery-portal-for-an-entrance) · [R64](#r64--dotmoss-lightning-and-status-cues) · [R62](#r62--cghow-beam-strikes-and-healing-circles) · [R61](#r61--kue-labs-elemental-spell-shapes) · [R67](#r67--walldoff-surface-hits-and-portals) · [R106](#r106--kyrodev-and-directed-attacks) |
 
 **Review scope and status for R61–R68.** On 20 December 2026, we reviewed nine profile screenshots. The index links to the accounts shown. Instagram required sign-in for the grids. See the later individual post reviews in R69–R79 for additional public sources. Additional links below point to the creators’ own listings, descriptions or chapter guides. These are ideas for testing. The 20 December review covered screenshots and related sources only.
 
@@ -1180,6 +1192,122 @@ The scene shows a target marker, an aim line and a full character rig. The capti
 The separate comparison pairs foot sliding with a [root motion](https://docs.unity3d.com/6000.0/Documentation/Manual/RootMotion.html) example on a tiled floor.
 
 **Movement test.** Mark a planted foot’s world position from contact to lift-off during a walk and a run. Compare the distance the character moves per stride with the clip. If a [NavMesh Agent and Animator](https://docs.unity3d.com/Packages/com.unity.ai.navigation@2.0/manual/MixingComponents.html) are both present, pick one system to drive displacement and let the other follow. Repeat the test after a speed change and during a turn. Verify that the foot stays near the mark through stance without changing the intended travel speed or dash distance.
+
+## Game development profiles reviewed on 26 December 2026
+
+R96–R107 are twelve creator profiles identified from the supplied screenshots. Instagram required sign-in to see the grids. The links below use the handles on the screenshots. The reel covers establish subjects and visual shapes only. Supporting sources are linked where available. Individual reel URLs, full playback and personal saved status remain unverified for this group.
+
+**Status** · All twelve are candidates for future work. The tests below are proposals. No game changes, packages or third-party assets were added.
+
+| Start with a problem | First check | Related studies |
+| --- | --- | --- |
+| An attack appears to hit empty space | Compare the release direction, first collision and target flash in the same replay. | [Aim](#r94--dynamic-full-body-aim) · [Release](#r102--hady-studios-and-spell-timing) · [Beam](#r106--kyrodev-and-directed-attacks) · [Impact](#r107--gabriel-aguiar-and-unity-attack-effects) |
+| A boss attack hides the safe area | Pause the warning on a phone, then compare the visible boundary with actual damage. | [Boss scale](#r99--rbstuds-and-boss-warnings) · [Slash reach](#r100--targi-vfx-and-elemental-slashes) · [Trap vs arc](#r103--draterion-games-and-spell-shapes) · [Orb contrast](#r104--phantombyte-and-spell-contrast) |
+| A pursuer gets stuck or hits through a wall | Draw the route and last visible target position separately. | [Perception](#r96--auragames-and-enemy-sight) · [Route clearance](#r98--nico-perin-and-walkable-streets) |
+| A summon or a busy scene stutters | Replay the same encounter, changing one visual layer at a time. | [Summons](#r97--sean-pinnock-and-playable-prototypes) · [Spray and foam](#r105--maeko-studio-and-water-effects) |
+| A returning attack hits twice | Compare the hit log with the permitted contacts for each part of the flight. | [Returning attacks](#r101--artifex-ludica-and-returning-attacks) |
+
+### R96 — AuraGames and enemy sight
+
+[@auragame335](https://www.instagram.com/auragame335/) · Screenshot and perception documentation
+
+The NPC follow, hiding and plugin comparison covers raise a useful question. When the player turns a corner, what does a pursuer still know? The horror lighting and weather covers suggest a second test under different lighting. The [AuraGame seller page](https://www.fab.com/sellers/AuraGame) and related [Advanced Perception System guide](https://auragame33-sys.github.io/aps-docs/) give context for sight, confidence and memory. The specific plugin in the clips remains unconfirmed.
+
+**Zombie 1.** Walk past a doorway, go behind a solid wall and leave by another exit. Mark the last visible position and the current attack target separately. For an enemy that relies on sight alone, the marker should stop at the doorway, a blocked melee attack should do no damage through the wall, and seeing the player again should restore pursuit. Repeat with the lights dimmed. Check the existing rules for hearing before treating a turn toward sound as a bug.
+
+### R97 — Sean Pinnock and playable prototypes
+
+[@seanybaby2](https://www.instagram.com/seanybaby2/) · Screenshot and Talos FAQ
+
+The three covers show playable environments, a bright ring around a dark center and a cockpit view. The [Talos FAQ](https://talosengine.ai/faq/) describes running a playtest against a goal and inspecting changes. The covers give no benchmark for build time or runtime cost.
+
+**SUMMON ARENA.** Replay a fixed wave with a plain summon marker, then with a bright rim around it. Record the spawn event, the first frame showing the enemy and the longest frame around that event. Choose the simpler version if the ring delays the first visible enemy or hides which enemy arrived. Keep the spawn timing and camera identical between runs.
+
+### R98 — Nico Perin and walkable streets
+
+[@nicoperin3d](https://www.instagram.com/nicoperin3d/) · Screenshot only
+
+The Hearthwick covers put a player figure next to unfinished buildings, a roofed well, narrow streets and a bridge. Use the figure to judge the width of each route before detailing roofs and walls.
+
+**SUMMON ARENA.** Place plain shapes for a tree, well and wall at a bend. Send the hero and the widest enemy through from both directions, then change the target while they turn. Both characters should leave the bend without snagging or pacing between two points. Repeat after adding the visible meshes. If only the second pass fails, compare the collision shapes with the original layout.
+
+### R99 — Rbstuds and boss warnings
+
+[@rbstuds](https://www.instagram.com/rbstuds/) · Screenshot only
+
+One cover frames a towering boss above three players. Another shows a black orb, birds and violet spikes. The covers do not establish whether the two belong to one encounter.
+
+**SUMMON ARENA.** Try a boss wind-up with a raised arm and a ground outline. Add a dark orb above the arena as a separate visual experiment. In a muted phone recording, pause just before impact and ask a viewer to point to the safe lane. Check that a unit in that lane takes no damage and that the outline stays visible beneath the boss and other enemies.
+
+### R100 — Targi VFX and elemental slashes
+
+[@targivfx](https://www.instagram.com/targivfx/) · Screenshot and Unreal sources
+
+The covers compare four elemental swords and show a crescent mesh beside a flame arc. Waterfall and stream studies appear alongside them. The related [combat showcase](https://www.fab.com/listings/4676c705-750c-4888-92cb-9c420c64e610?lang=en) uses Unreal Niagara. Its [water system notes](https://forums.unrealengine.com/t/targi-vfx-stylized-water-system-rivers-lakes-oceans-waterfalls/2884269) distinguish rendered water from liquid simulation.
+
+**Melee test.** Draw the active sweep. Place targets inside the arc, just outside it and behind the attacker. Compare a short ember trail with a broken ice edge on the same swing. The same targets should take damage in both runs. Any bright extension beyond the sweep should fade before it can be mistaken for a second hit. For a fight near water, compare the edge against [R105](#r105--maeko-studio-and-water-effects).
+
+### R101 — Artifex Ludica and returning attacks
+
+[@artifexludicaen](https://www.instagram.com/artifexludicaen/) · Screenshot only
+
+The four covers show an axe throw, a pixel fire effect, a mechanical walk cycle and an endless runner. The most useful combat problem is how to distinguish the outward and return paths of a thrown object.
+
+**Prototype.** Give an original returning projectile a separate trail on each leg. Test a stationary target, a target that crosses the return path and a complete miss. Log contacts by throw, target and leg. Check that each permitted contact applies once, the catch never damages the owner and the trail ends at the hand. For a walking enemy, pair the leg example with [R90](#r90--foot-ik-on-uneven-ground) and check that planted feet stay put as the body moves.
+
+### R102 — Hady Studios and spell timing
+
+[@hadystudiosgames](https://www.instagram.com/hadystudiosgames/) · Screenshot and pack documentation
+
+The Unity 6 lightning cover advertises 120 spells. The [Stylized Magic documentation](https://hadystudios.com/packs/stylized-magic) describes cast clips with release events and separate reactions. The demo leaves damage to the game. It specifies URP and lists mobile as unsupported. The mobile label on a separate sailing demo says nothing about the spell pack.
+
+**Zombie 1.** Log the wand tip, release direction, collision point and damage event for a lightning shot. Cast once at a zombie, once at a wall and once into open space. All valid casts should show a release. Only the zombie hit should trigger a damage reaction. A wall can show a surface spark. Keep the headset camera steady and measure any original effect on Quest 3S before accepting it.
+
+### R103 — Draterion Games and spell shapes
+
+[@drateriongames](https://www.instagram.com/drateriongames/) · Screenshot only
+
+The Castel Erium RPG covers label **Grasp of the Grave** and **Abyssal Serpent**. They show a row of test targets and distinct green and purple icons. A third cover mentions a Night Paladin, but the full skill name is cut off. The following behaviors are original proposals.
+
+**Combat test.** Compare a ground trap that closes inward with a narrow, travelling arc. Put one dummy in the trap, one across the arc and one outside both. Show the trap boundary before it closes and keep the moving tip visible. Replay in grayscale. The viewer should be able to predict which dummy gets hit from shape and movement alone. Compare those predictions with actual damage events.
+
+### R104 — PhantomByte and spell contrast
+
+[@playphantombyte](https://www.instagram.com/playphantombyte/) · Screenshot only
+
+The Arcane Ascension covers contrast a small bright center surrounded by runes with **Nightfall**, a dark sphere outlined in white. The center and rim provide two ways to show a spell even when its color is hard to see.
+
+**Zombie 1.** Test a compact ring at the wand tip against bright and dark walls. Put a second ring on the floor only when an area attack has a confirmed location. Cancel the charge halfway. The wand ring should clear immediately, the floor should remain safe and the player should still see the nearest zombie in both eyes.
+
+### R105 — Maeko Studio and water effects
+
+[@maekostudio](https://www.instagram.com/maekostudio/) · Screenshot only
+
+A waterfall cover has trailing strands, spray, a rainbow and a circular pool. A separate cover isolates droplets. The other pinned image shows a prop in a crate, but the cover alone does not identify a technique or license.
+
+**Environment test.** Compare the same encounter beside a plain waterfall, with foam added, then with spray and droplets added. Keep the camera fixed. Check the enemy silhouette, the ground warning and frame time on the target device at each step. Remove the first extra layer that obscures an attack or pushes the scene past its frame budget. See [R21](#r21--stylized-water-from-a-simple-surface-and-layered-shading) for water layering.
+
+### R106 — KyroDev and directed attacks
+
+[@kyr.odev](https://www.instagram.com/kyr.odev/) · Screenshot only
+
+The Roblox covers include a blue diagonal slash, a bright Eye Portal burst and an Ocean Dragon beam. Read these as three shapes for a new attack. A slash traces a path, a burst marks a point and a beam connects two positions. Claude and ForgeGUI appear in the cover text. The screenshots do not show how the tools were configured.
+
+**SUMMON ARENA.** Extend [R94](#r94--dynamic-full-body-aim) with a beam. Draw the weapon tip, aim ray and first collision while the hero turns past a moving enemy. The beam must begin at the tip and end at the first valid collision. Move a wall in front of the enemy. The beam should stop at the wall with no enemy damage flash. On a miss, show no target burst.
+
+### R107 — Gabriel Aguiar and Unity attack effects
+
+[@gabrielaguiarvfx](https://www.instagram.com/gabrielaguiarvfx/) · Screenshot and three related creator sources
+
+The covers show a line of bright ice spikes, a blue funnel with a narrow base and a compact star-shaped flash. The creator’s related [ice tutorial](https://www.youtube.com/watch?v=gfOaGvNQ28U), [tornado breakdown](https://gabrielaguiarproductions.artstation.com/projects/OyByPv) and [impact tutorial](https://www.youtube.com/watch?v=T_zktTRBCCA) give three separate starting points. The descriptions cover the same subjects. An exact match to the Instagram clips remains unverified.
+
+| Study | Proposed use | Check in a replay |
+| --- | --- | --- |
+| Ice spikes | Advance the visible tip along the ground with the damage wave. | Place three targets in line and one off to the side. The three hits should follow the tip in order and the fourth target should remain untouched. |
+| Tornado | Give The Shroud’s funnel a clear footprint. Keep the upper wisps decorative. | Place one target inside and one outside the gameplay radius. The inside target should be affected. A passing wisp should have no effect outside the ring. |
+| Impact | Place one compact flash at the confirmed contact point. | A grazing hit flashes at the edge of the target. A miss produces no target flash. Check again at phone size with bloom reduced. |
+
+For Zombie 1, verify the render pipeline and device support before choosing how to draw these effects. Compare a simple mesh or particle version on the headset first.
 
 ## Marked thumbnails awaiting reel links
 
