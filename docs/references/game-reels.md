@@ -2,7 +2,7 @@
 
 Updated 27 December 2026 (Malaysia time)
 
-The index contains **111 Instagram references** (87 reels, one carousel and 23 profiles). On 27 December we added [Bellfall on game prop design](#r111--nine-passes-for-a-game-prop), [Nasim Bano on rendering a night scene](#r110--ten-rendering-changes-for-a-night-scene), [Mergestorm on humanoid rigs and attack transitions](#r109--humanoid-rigs-and-attack-transitions) and [Jeve Dynamics on active ragdoll reactions](#r108--active-ragdoll-hit-reactions-and-recovery). The [26 December review](#game-development-profiles-reviewed-on-26-december-2026) adds 12 creator profiles with checks for attack timing, enemy behavior and level design. On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. R06 remains the only unresolved URL among the numbered reel entries. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **112 Instagram references** (88 reels, one carousel and 23 profiles). On 27 December we added [Solunar Studios on sword combat feedback](#r112--sword-combat-feedback-from-swing-to-impact), [Bellfall on game prop design](#r111--nine-passes-for-a-game-prop), [Nasim Bano on rendering a night scene](#r110--ten-rendering-changes-for-a-night-scene), [Mergestorm on humanoid rigs and attack transitions](#r109--humanoid-rigs-and-attack-transitions) and [Jeve Dynamics on active ragdoll reactions](#r108--active-ragdoll-hit-reactions-and-recovery). The [26 December review](#game-development-profiles-reviewed-on-26-december-2026) adds 12 creator profiles with checks for attack timing, enemy behavior and level design. On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. R06 remains the only unresolved URL among the numbered reel entries. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -133,6 +133,7 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R109 | [Humanoid rigs and attack transitions](https://www.instagram.com/reel/DhY4xjzv3wz/) | Three.js character animation | @mergestormai · Caption, selected frames and project documentation | [Match clips to a rig and test a stop, strike and recovery](#r109--humanoid-rigs-and-attack-transitions) |
 | R110 | [Ten rendering changes for a night scene](https://www.instagram.com/reel/DhZvqKGhVhd/) | Materials, lighting and weather | @aiuniqreate · Caption, selected frames and Three.js documentation | [Test wet ground and glow without hiding an attack warning](#r110--ten-rendering-changes-for-a-night-scene) |
 | R111 | [Nine passes for a game prop](https://www.instagram.com/reel/DhZnhlriG1-/) | 3D prop art and animation | @bellfallonline · Caption, on-screen labels and selected frames | [Check the Fire Wand’s shape, materials and charge cue](#r111--nine-passes-for-a-game-prop) |
+| R112 | [Sword combat feedback from swing to impact](https://www.instagram.com/reel/DhaETgAPWhC/) | Melee combat and hit confirmation | @solunar.studios · Caption, on-screen labels and selected frames | [Compare a Knight hit with a near miss on a phone](#r112--sword-combat-feedback-from-swing-to-impact) |
 
 R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026. R61–R68 come from nine screenshots supplied on 20 December 2026. R63 combines both YorusDevs views. R65 indexes the Piloto Studio profile previously linked from R44. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
@@ -880,8 +881,8 @@ Start with the effect you need. The links combine creator profiles with individu
 | Wind and tornadoes | Wind-up, funnel, ground radius and fading wisps | [R35](#r35--wind-meshes-for-the-shroud) · [R22](#r22--elemental-tornado-spell-animation) · [R68](#r68--hovl-studio-bursts-and-tornadoes) · [R61](#r61--kue-labs-elemental-spell-shapes) · [R107](#r107--gabriel-aguiar-and-unity-attack-effects) |
 | Void and energy orbs | Rim, charged core, travelling sphere and release | [R28](#r28--a-readable-wind-orb-for-the-shroud) · [R63](#r63--yorusdevs-blast-effects-and-planted-feet) · [R104](#r104--phantombyte-and-spell-contrast) |
 | Beams and area strikes | Ground circle, central beam, shockwave and stomp | [R62](#r62--cghow-beam-strikes-and-healing-circles) · [R65](#r65--piloto-studio-ground-impacts-and-portals) · [R27](#r27--a-ground-warning-for-the-road-wardens-stomp) · [R106](#r106--kyrodev-and-directed-attacks) · [R103](#r103--draterion-games-and-spell-shapes) |
-| Slashes and spin attacks | Curved trails, repeated strikes and a readable pivot | [R61](#r61--kue-labs-elemental-spell-shapes) · [R63](#r63--yorusdevs-blast-effects-and-planted-feet) · [R68](#r68--hovl-studio-bursts-and-tornadoes) · [R100](#r100--targi-vfx-and-elemental-slashes) |
-| Hit confirmation | Recoil, hit stop, target flash, sound and health loss | [R80](#r80--making-an-axe-hit-feel-heavy) · [R44](#r44--readable-wand-impacts-in-the-storm) · [R66](#r66--motion-by-krit-damage-feedback) · [R45](#r45--showing-how-much-health-a-hit-took) · [R107](#r107--gabriel-aguiar-and-unity-attack-effects) |
+| Slashes and spin attacks | Curved trails, repeated strikes and a readable pivot | [R112](#r112--sword-combat-feedback-from-swing-to-impact) · [R61](#r61--kue-labs-elemental-spell-shapes) · [R63](#r63--yorusdevs-blast-effects-and-planted-feet) · [R68](#r68--hovl-studio-bursts-and-tornadoes) · [R100](#r100--targi-vfx-and-elemental-slashes) |
+| Hit confirmation | Recoil, hit stop, target flash, sound and health loss | [R112](#r112--sword-combat-feedback-from-swing-to-impact) · [R80](#r80--making-an-axe-hit-feel-heavy) · [R44](#r44--readable-wand-impacts-in-the-storm) · [R66](#r66--motion-by-krit-damage-feedback) · [R45](#r45--showing-how-much-health-a-hit-took) · [R107](#r107--gabriel-aguiar-and-unity-attack-effects) |
 | Attack transitions | Planted feet, strike timing and recovery after a cancelled attack | [R109](#r109--humanoid-rigs-and-attack-transitions) · [R95](#r95--foot-sliding-and-root-motion) · [R93](#r93--aiming-while-walking) |
 | Knockback and recovery | Local recoil, momentum during a fall and the transition back to pursuit | [R108](#r108--active-ragdoll-hit-reactions-and-recovery) · [R95](#r95--foot-sliding-and-root-motion) |
 | Heavy attacks | Read the pose before the strike | [R69](#r69--an-ice-attack-with-time-to-dodge) · [R72](#r72--reading-a-spin-attack-without-effects) · [R74](#r74--keeping-a-fist-clear-of-the-torso) · [R99](#r99--rbstuds-and-boss-warnings) |
@@ -1410,6 +1411,44 @@ The middle column follows the reel. The last column proposes an original wand de
 See [R34 for the Blender prop workflow](#r34--making-a-game-prop-in-blender-for-unity) and [R44 for checking wand impacts in the storm](#r44--readable-wand-impacts-in-the-storm).
 
 **Review scope and status.** Reviewed the caption, the nine on-screen labels and selected frames. The creator’s source files and AI instructions were not reviewed. The wand design and play test are proposals. No game assets or gameplay were changed or tested.
+
+## R112 — Sword combat feedback from swing to impact
+
+[Solunar Studios on Instagram](https://www.instagram.com/reel/DhaETgAPWhC/) · @solunar.studios · Posted 26 December 2026 · Reviewed 27 December 2026
+
+**What the reel shows.** A swordsman performs the same combo against a straw dummy in a split screen with feedback off and on. The reel isolates individual cues before showing them together. A curved trail traces the sword’s path. A bright diagonal streak crosses the dummy at contact, the dummy flashes and tips back, and pieces of straw scatter. The distinction matters when several enemies overlap. A trail tells the viewer where the blade went. The target’s reaction tells them who took the hit.
+
+### Thirteen cues in the comparison
+
+The first two columns follow the reel’s labels. The last column proposes how to test each cue with the Knight in SUMMON ARENA.
+
+| Order | Cue | What to check |
+| --- | --- | --- |
+| 1 | Attack assist | Test facing separately. Keep the target fixed through the swing and check that the Knight cannot reach a zombie outside the existing range. |
+| 2 | Slash trail | Trace the blade during the swing, including on a miss. Fade the arc before the next attack. |
+| 3 | Blade impact | Place the short cut mark at the registered contact point. |
+| 4 | Hit sparks | Emit a few sparks from that point. Check that they stay on the correct side of the target. |
+| 5 | Shockwave | Try one small pulse on a confirmed finisher. Keep it distinct from an area damage warning. |
+| 6 | Landing dust | Tie dust to a foot planting on the ground, even when the sword misses. |
+| 7 | Dummy reaction | Recoil only the struck enemy in the direction of the blow. |
+| 8 | Flying straw | Match debris to the target. Try a few cloth fibres on a clothed zombie. |
+| 9 | Hit flash | Briefly highlight the struck silhouette so it stands out in a crowd. |
+| 10 | Hit stop | Try a brief pose hold on the finishing blow. Keep other enemies, summon timers and the simulation running. |
+| 11 | Camera shake | Compare the finisher with and without a small camera movement. Keep the HUD stable and the next attacker visible. |
+| 12 | Sword sound | Play a swing sound as the blade travels, including on a miss. |
+| 13 | Impact sound | Trigger the contact sound once per confirmed strike. A missed swing should have no impact sound. |
+
+### Knight hit and near-miss test
+
+Record a grounded combo against one zombie, then repeat with the zombie just outside reach. For a third clip, put a second zombie behind the first and outside the hit volume. Use the same camera, attack timing and damage rules. Leave assist unchanged for this comparison.
+
+1. Compare the original clips with versions that add only a blade trail, then add recoil and a target flash. Check the video against the hit log one strike at a time.
+2. Show the clips muted at phone size and normal speed. A viewer should be able to point to the enemy that took damage and identify the miss. No unstruck enemy should flash or recoil.
+3. Restore audio and check that the miss has a swing sound alone. Add the other cues one at a time. Keep the next attack readable and confirm that hit counts, HP changes and summon timing match the original clips.
+
+See [R54 for checking weapon reach](#r54--spear-combo-poses) and [R80 for comparing recoil and hit stop](#r80--making-an-axe-hit-feel-heavy).
+
+**Review scope and status.** Reviewed the caption, on-screen labels and selected video frames. The two sound cues come from the labels. Playback was muted, so their sound and timing were not assessed. The Knight checks are proposed tests. No game code, assets or combat settings were changed.
 
 ## Marked thumbnails awaiting reel links
 
