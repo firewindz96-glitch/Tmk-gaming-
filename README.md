@@ -4,7 +4,8 @@ Game-development reel references and practical notes for future Codex work on Zo
 
 ## Start here
 
-- [Game reel reference guide](docs/references/game-reels.md) — 111 indexed Instagram references (87 reels, one carousel and 23 profiles), with source links, review status and proposed applications. One [marked thumbnail awaits its reel link](docs/references/game-reels.md#marked-thumbnails-awaiting-reel-links).
+- [Game reel reference guide](docs/references/game-reels.md) — 112 indexed Instagram references (88 reels, one carousel and 23 profiles), with source links, review status and proposed applications. One [marked thumbnail awaits its reel link](docs/references/game-reels.md#marked-thumbnails-awaiting-reel-links).
+- [Solunar Studios on sword combat feedback](docs/references/game-reels.md#r112--sword-combat-feedback-from-swing-to-impact) — compare 13 cues and check whether viewers can tell a Knight hit from a near miss on a phone.
 - [Bellfall’s nine passes for a game prop](docs/references/game-reels.md#r111--nine-passes-for-a-game-prop) — check the Fire Wand’s silhouette, materials and charge animation in Zombie 1.
 - [Ten rendering changes for a night scene](docs/references/game-reels.md#r110--ten-rendering-changes-for-a-night-scene) — compare wet ground, shadows, fog and glow while keeping attack warnings readable on a phone.
 - [Mergestorm on humanoid rigs and attack transitions](docs/references/game-reels.md#r109--humanoid-rigs-and-attack-transitions) — match Mixamo or Quaternius clips to a skeleton, measure foot sliding and check whether a cancelled strike still deals damage.
