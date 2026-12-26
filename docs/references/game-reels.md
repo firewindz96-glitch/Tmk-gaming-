@@ -2,7 +2,7 @@
 
 Updated 27 December 2026 (Malaysia time)
 
-The index contains **109 Instagram references** (85 reels, one carousel and 23 profiles). On 27 December we added [Mergestorm on humanoid rigs and attack transitions](#r109--humanoid-rigs-and-attack-transitions) and [Jeve Dynamics on active ragdoll reactions](#r108--active-ragdoll-hit-reactions-and-recovery). The [26 December review](#game-development-profiles-reviewed-on-26-december-2026) adds 12 creator profiles with checks for attack timing, enemy behavior and level design. On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. R06 remains the only unresolved URL among the numbered reel entries. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **110 Instagram references** (86 reels, one carousel and 23 profiles). On 27 December we added [Nasim Bano on rendering a night scene](#r110--ten-rendering-changes-for-a-night-scene), [Mergestorm on humanoid rigs and attack transitions](#r109--humanoid-rigs-and-attack-transitions) and [Jeve Dynamics on active ragdoll reactions](#r108--active-ragdoll-hit-reactions-and-recovery). The [26 December review](#game-development-profiles-reviewed-on-26-december-2026) adds 12 creator profiles with checks for attack timing, enemy behavior and level design. On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. R06 remains the only unresolved URL among the numbered reel entries. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -131,6 +131,7 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R107 | [Gabriel Aguiar](https://www.instagram.com/gabrielaguiarvfx/) | Unity ice, tornado and impact VFX | Screenshot and three related creator sources | [Match each spell shape to the place and time it hits](#r107--gabriel-aguiar-and-unity-attack-effects) |
 | R108 | [Active ragdoll hit reactions and recovery](https://www.instagram.com/reel/Dha1OSoMrpZ/) | Character physics and combat animation | @jevedynamics · Caption, selected frames, on-screen text and project page | [Test local recoil, running falls and getting up](#r108--active-ragdoll-hit-reactions-and-recovery) |
 | R109 | [Humanoid rigs and attack transitions](https://www.instagram.com/reel/DhY4xjzv3wz/) | Three.js character animation | @mergestormai · Caption, selected frames and project documentation | [Match clips to a rig and test a stop, strike and recovery](#r109--humanoid-rigs-and-attack-transitions) |
+| R110 | [Ten rendering changes for a night scene](https://www.instagram.com/reel/DhZvqKGhVhd/) | Materials, lighting and weather | @aiuniqreate · Caption, selected frames and Three.js documentation | [Test wet ground and glow without hiding an attack warning](#r110--ten-rendering-changes-for-a-night-scene) |
 
 R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026. R61–R68 come from nine screenshots supplied on 20 December 2026. R63 combines both YorusDevs views. R65 indexes the Piloto Studio profile previously linked from R44. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
@@ -1349,6 +1350,37 @@ For the replay, mark the contact point, the physical body and the navigation pos
 | Interrupt the strike before contact, then resume pursuit | If the game permits cancellation, the cancelled swing causes no late hit. The next valid strike still lands once. Check that the feet release and the enemy resumes moving without snapping. |
 
 **Review scope and status.** Reviewed the caption, selected frames, the animation guide and the [Stride demo notes](https://github.com/marginsystems/threejs-game-rendering/blob/main/example/motion/README.md). To inspect the comparison, open [Stride](https://marginsystems.github.io/threejs-game-rendering/example/motion/), choose **Foot view** at **0.25×** and toggle **Foot planting**. This is a proposed test. No demo was run, no tools were installed and no game code changed.
+
+## R110 — Ten rendering changes for a night scene
+
+[Nasim Bano on Instagram](https://www.instagram.com/reel/DhZvqKGhVhd/) · @aiuniqreate · Reviewed 27 December 2026
+
+**What changed on screen.** A motorcycle ride starts with grey surfaces. A shadow appears beneath the rear wheel, reflected signs break into patches on the road, and the final shot shows rain, tyre spray and glowing neon. The creator describes several rounds of work in Three.js. The useful part for Codex is to name one visible change and show what it did from the same camera.
+
+### Ten steps from the reel
+
+The middle column follows the creator’s sequence. The last column proposes how to judge each change in SUMMON ARENA.
+
+| Step | Rendering technique | What to compare in the game |
+| --- | --- | --- |
+| 1 | High-poly models | Compare the hero’s silhouette at normal camera distance. Add geometry only where the outline visibly improves. |
+| 2 | Physically based rendering (PBR) textures | Check that metal armour, leather and stone still look distinct when the hero moves into shade. |
+| 3 | Emissive maps | Light the markings on a charged weapon while keeping the grip and blade edge visible. |
+| 4 | Image-based lighting | Turn the hero under the same sky. Look for a readable outline on the shaded side. |
+| 5 | Soft shadows | Check that the runner’s feet look grounded at a stop. Compare [R79](#r79--lighting-that-grounds-a-character) if the shadow looks detached. |
+| 6 | Planar reflection | Try a single flat wet patch. A reflected warning must never look like a second danger zone. |
+| 7 | Roughness map | Vary how sharply the ground reflects light. Keep broken highlights in puddles and a clear boundary around the real attack. |
+| 8 | Atmospheric fog | Separate the distant trees from the wave. The first runner’s wind-up must remain visible, as in [R92](#r92--silhouettes-in-a-rainy-forest). |
+| 9 | GPU particles | Compare rain and impact spray during a crowded summon. Watch the warning edge and record the slowest frames. |
+| 10 | Bloom and ACES tone mapping | Test the glow and tone mapping separately. Preserve colour in the spell core and keep the HP and EXP labels legible. See [R56](#r56--keeping-color-in-a-charged-orb). |
+
+### First test for SUMMON ARENA
+
+Replay one existing area attack with the same enemy wave, camera path and timing. Save a baseline, then change only the ground roughness. Compare the last frame before impact on a phone at stream size. A viewer should be able to point to the safe side of the boundary in both versions. If reflections resemble a second warning, reduce the reflected highlights first. Leave damage, range and timing unchanged.
+
+Repeat with bloom as the only change. Compare frame times during the summon against the baseline on the target hardware. Keep a change only if the warning stays clear and the scene meets the game’s frame budget. Check the actual engine and render pipeline before choosing any Three.js or Unity implementation.
+
+**Review scope and status.** Reviewed the caption and selected video frames. Checked [Three.js material controls](https://threejs.org/docs/pages/MeshStandardMaterial.html), [bloom](https://threejs.org/docs/pages/UnrealBloomPass.html) and [output tone mapping](https://threejs.org/docs/pages/OutputPass.html). The labels describe the creator’s workflow. The underlying code and assets were not inspected. These are proposed comparisons, with no game changes or performance measurements yet.
 
 ## Marked thumbnails awaiting reel links
 
