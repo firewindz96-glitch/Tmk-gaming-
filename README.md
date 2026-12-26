@@ -4,7 +4,8 @@ Game-development reel references and practical notes for future Codex work on Zo
 
 ## Start here
 
-- [Game reel reference guide](docs/references/game-reels.md) — 110 indexed Instagram references (86 reels, one carousel and 23 profiles), with source links, review status and proposed applications. One [marked thumbnail awaits its reel link](docs/references/game-reels.md#marked-thumbnails-awaiting-reel-links).
+- [Game reel reference guide](docs/references/game-reels.md) — 111 indexed Instagram references (87 reels, one carousel and 23 profiles), with source links, review status and proposed applications. One [marked thumbnail awaits its reel link](docs/references/game-reels.md#marked-thumbnails-awaiting-reel-links).
+- [Bellfall’s nine passes for a game prop](docs/references/game-reels.md#r111--nine-passes-for-a-game-prop) — check the Fire Wand’s silhouette, materials and charge animation in Zombie 1.
 - [Ten rendering changes for a night scene](docs/references/game-reels.md#r110--ten-rendering-changes-for-a-night-scene) — compare wet ground, shadows, fog and glow while keeping attack warnings readable on a phone.
 - [Mergestorm on humanoid rigs and attack transitions](docs/references/game-reels.md#r109--humanoid-rigs-and-attack-transitions) — match Mixamo or Quaternius clips to a skeleton, measure foot sliding and check whether a cancelled strike still deals damage.
 - [Jeve Dynamics on active ragdolls](docs/references/game-reels.md#r108--active-ragdoll-hit-reactions-and-recovery) — a 27 December study of how a running zombie could react to a hit, fall with momentum and get back up without sliding.
