@@ -4,6 +4,7 @@ Game-development reel references and practical notes for future Codex work on Zo
 
 ## Start here
 
+- **[Browse reels by category](docs/references/reels-by-category.md)** — jump to [combat](docs/references/reels-by-category.md#combat-and-hit-feedback), [spells](docs/references/reels-by-category.md#spells-and-vfx), [animation](docs/references/reels-by-category.md#animation-and-rigging) or [creator profiles](docs/references/reels-by-category.md#creator-profiles). Each title opens Instagram and each R number opens the development notes.
 - [Game reel reference guide](docs/references/game-reels.md) — 112 indexed Instagram references (88 reels, one carousel and 23 profiles), with source links, review status and proposed applications. One [marked thumbnail awaits its reel link](docs/references/game-reels.md#marked-thumbnails-awaiting-reel-links).
 - [Solunar Studios on sword combat feedback](docs/references/game-reels.md#r112--sword-combat-feedback-from-swing-to-impact) — compare 13 cues and check whether viewers can tell a Knight hit from a near miss on a phone.
 - [Bellfall’s nine passes for a game prop](docs/references/game-reels.md#r111--nine-passes-for-a-game-prop) — check the Fire Wand’s silhouette, materials and charge animation in Zombie 1.
@@ -33,4 +34,4 @@ This repository currently stores references and development guidance. No game im
 
 ## Adding more reels
 
-Add each new source to the guide with its URL, creator when known, review scope, useful idea, proposed application and status. Deduplicate by reel ID or profile URL, distinguish profiles from individual posts, and keep unresolved sources clearly marked.
+Add each new source to the guide with its URL, creator when known, review scope, useful idea, proposed application and status. Deduplicate by reel ID or profile URL, distinguish profiles from individual posts, and keep unresolved sources clearly marked. Update the [category guide](docs/references/reels-by-category.md) and its counts when adding or resolving an entry.
