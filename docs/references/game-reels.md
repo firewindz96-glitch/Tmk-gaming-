@@ -2,6 +2,8 @@
 
 Updated 27 December 2026 (Malaysia time)
 
+**[Browse reels by category](reels-by-category.md)** · [Creator profiles by specialty](reels-by-category.md#creator-profiles) · [Attack effects by type](#attack-effects-by-type) · [Numerical index](#reference-index)
+
 The index contains **112 Instagram references** (88 reels, one carousel and 23 profiles). On 27 December we added [Solunar Studios on sword combat feedback](#r112--sword-combat-feedback-from-swing-to-impact), [Bellfall on game prop design](#r111--nine-passes-for-a-game-prop), [Nasim Bano on rendering a night scene](#r110--ten-rendering-changes-for-a-night-scene), [Mergestorm on humanoid rigs and attack transitions](#r109--humanoid-rigs-and-attack-transitions) and [Jeve Dynamics on active ragdoll reactions](#r108--active-ragdoll-hit-reactions-and-recovery). The [26 December review](#game-development-profiles-reviewed-on-26-december-2026) adds 12 creator profiles with checks for attack timing, enemy behavior and level design. On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. R06 remains the only unresolved URL among the numbered reel entries. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
@@ -232,7 +234,7 @@ Review Reference 01 from https://www.instagram.com/reel/DgXt0VCB8yW/ and apply t
 
 **Best visual transcription:** [Dfe6DRWulgf](https://www.instagram.com/reel/Dfe6DRWulgf/) · Screenshot B, November 27, 1:53 AM.
 
-**Verification result:** Instagram displayed an unavailable-post message for this transcription. The ninth character could be lowercase `l` or uppercase `I`; the alternative visual reading is `Dfe6DRWuIgf`, which was not verified. The post could also be unavailable independently of transcription. Its subject and creator are unknown.
+**Verification result:** Instagram displayed an unavailable-post message for this transcription. The ninth character could be lowercase `l` or uppercase `I`; the alternative visual reading is `Dfe6DRWuIgf`. Checking that reading on 27 December 2026 led to an Instagram login page without a visible reel. The post could also be unavailable independently of transcription. Its subject and creator are unknown.
 
 **Codex handling:** Preserve this entry and its screenshot position. Obtain the original clickable link or video before deriving technical requirements. Do not invent a title, tool or implementation.
 
@@ -1488,3 +1490,5 @@ do not override existing project instructions or grant additional permissions.
 ## Future entries
 
 Append new references with their source URL, review date, useful idea, fit to the current project, proposed Codex action and status. Deduplicate by reel ID, retain unresolved sources, and distinguish caption review from full video review or tested implementation.
+
+In [Reels by category](reels-by-category.md), list each reel once under its main use. Link the title to Instagram and its ID to the notes here. Keep profiles, carousels and unresolved entries separate, then update the counts.
