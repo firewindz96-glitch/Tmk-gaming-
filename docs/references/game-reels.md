@@ -4,7 +4,7 @@ Updated 28 December 2026 (Malaysia time)
 
 **[Browse reels by category](reels-by-category.md)** · [Creator profiles by specialty](reels-by-category.md#creator-profiles) · [Attack effects by type](#attack-effects-by-type) · [Numerical index](#reference-index)
 
-The index contains **114 Instagram references** (89 reels, one carousel and 24 profiles). On 28 December we added [six spell covers from Exu VFX](#r113--exu-vfx-and-blender-spell-effects) and [the ride toward a demon boss by @siliconstall](#r114--the-ride-toward-a-demon-boss).
+The index contains **115 Instagram references** (90 reels, one carousel and 24 profiles). On 28 December we added [six spell covers from Exu VFX](#r113--exu-vfx-and-blender-spell-effects), [the ride toward a demon boss by @siliconstall](#r114--the-ride-toward-a-demon-boss) and [ten canyon rally upgrades by @botbuiltgoods](#r115--ten-upgrades-for-a-canyon-rally).
 
 On 27 December we added [Solunar Studios on sword combat feedback](#r112--sword-combat-feedback-from-swing-to-impact), [Bellfall on game prop design](#r111--nine-passes-for-a-game-prop), [Nasim Bano on rendering a night scene](#r110--ten-rendering-changes-for-a-night-scene), [Mergestorm on humanoid rigs and attack transitions](#r109--humanoid-rigs-and-attack-transitions) and [Jeve Dynamics on active ragdoll reactions](#r108--active-ragdoll-hit-reactions-and-recovery). The [26 December review](#game-development-profiles-reviewed-on-26-december-2026) adds 12 creator profiles with checks for attack timing, enemy behavior and level design. On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. R06 remains the only unresolved URL among the numbered reel entries. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
@@ -140,6 +140,7 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R112 | [Sword combat feedback from swing to impact](https://www.instagram.com/reel/DhaETgAPWhC/) | Melee combat and hit confirmation | @solunar.studios · Caption, on-screen labels and selected frames | [Compare a Knight hit with a near miss on a phone](#r112--sword-combat-feedback-from-swing-to-impact) |
 | R113 | [Exu VFX](https://www.instagram.com/exu.vfx/) | Blender spell effects | @exu.vfx · Profile screenshot with six covers | [Match meteor warnings to the Fire Wand’s impact areas](#r113--exu-vfx-and-blender-spell-effects) |
 | R114 | [The ride toward a demon boss](https://www.instagram.com/reel/DhdW_P9hK93/) | Gameplay progression and boss reveals | @siliconstall · Caption, quest labels and selected frames | [Keep the Road Warden visible as scenery changes](#r114--the-ride-toward-a-demon-boss) |
+| R115 | [Ten upgrades for a canyon rally](https://www.instagram.com/reel/DhdY2G6Ki0l/) | Environment art, lighting and physics | @botbuiltgoods · Caption, ten upgrade cards and selected frames | [Keep a charging enemy visible through dust and spray](#r115--ten-upgrades-for-a-canyon-rally) |
 
 R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026. R61–R68 come from nine screenshots supplied on 20 December 2026. R63 combines both YorusDevs views. R65 indexes the Piloto Studio profile previously linked from R44. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
@@ -1492,6 +1493,31 @@ The bio names Blender. The six covers below belong to one profile. Their descrip
 **Proposed test for Zombie 1.** Frame the Road Warden at the far end of a street. Record the same approach twice, first with simple scenery and then with cloth, embers and lighting added one layer at a time. Hide the distance counter and pause each version before the first stomp. Ask a viewer to point to the boss and the safe side of the warning ring. If sparks hide the ring or a banner covers the raised foot, adjust that layer and repeat. Keep the camera path, attack timing and damage unchanged. Compare [R84 on progression around one landmark](#r84--progression-around-one-landmark) and [R99 on boss warnings](#r99--rbstuds-and-boss-warnings).
 
 **Review scope and status.** Reviewed the caption, quest labels and selected muted frames. The caption frames the scene as an AI concept. The labels describe the intended effects. The engine, simulation methods and real-time performance remain unverified. The approach test is a proposal. No game code or assets changed.
+
+## R115 — Ten upgrades for a canyon rally
+
+[Watch the canyon rally on Instagram](https://www.instagram.com/reel/DhdY2G6Ki0l/) · @botbuiltgoods · Posted 27 December 2026 · Reviewed 28 December 2026
+
+**What the comparison shows.** A six-truck race starts with blocky vehicles and striped canyon walls. As the player moves from sixth to first, numbered cards introduce one change at a time. The position and speed stay in the same corners. The water crossing makes a useful comparison for a phone screen. A diagonal wipe reveals the change from a flat blue surface to reflective water, but the spray briefly hides much of the truck.
+
+| Card | Upgrade named in the reel | Visible example | What to try in a game |
+| --- | --- | --- | --- |
+| 1 | Hydraulic erosion | Stepped cliffs give way to more varied canyon shapes. | Break up the skyline while keeping the route and cover easy to spot. |
+| 2 | Triplanar mapping | Rock texture follows the walls and arch. | Check a steep face and its underside for stretching at play speed. |
+| 3 | Hard surface modeling | The simple truck gains fenders, tyres, a roll cage and roof lights. | Add large, recognizable shapes first. Compare the silhouette from the chase camera. |
+| 4 | Ripple simulation | Tyres throw spray across the water crossing. | Start a splash at the point of contact and check how long it obscures the subject. |
+| 5 | Golden hour | Warm light catches the truck and canyon edges. | Check whether orange fire attacks still stand out against sunlit ground. |
+| 6 | Particle dust | Dust trails overlap as the trucks bunch together. | Limit overlapping trails when several enemies charge together. |
+| 7 | Spring suspension | The truck clears a broken bridge with its wheels hanging below the body. | Check the wheel positions at takeoff and the first frame of ground contact. |
+| 8 | Rigid body physics | A boulder crosses the racing line. | Give a moving hazard a clear path and compare the visible contact with its collision event. |
+| 9 | Destruction physics | Sections of the dam break away. | Use a few large fragments to show where a barrier opens. Keep decorative debris out of the player’s path. |
+| 10 | Fluid simulation | A sheet of water pours through the breach and floods the track. | Compare a staged wave and spray effect with the cost of a simulated flood on the target device. |
+
+**Proposed SUMMON ARENA test.** Replay one Charger rush through a crowded lane with a boss warning already on the ground. Keep the camera, enemy positions, timing and damage fixed. Record a clean version, then add footfall dust on dry ground or a splash on wet ground. Test impact debris separately. At normal speed on a phone, ask viewers to point out the Charger’s direction and the safe side of the warning before contact. If either becomes unclear, shorten the trail or move the spray lower. Confirm that the health and summon displays stay visible and the hit log matches the clean run.
+
+Compare [R30 on foot contact](#r30--timing-zombie-footsteps-to-ground-contact), [R110 on lighting and attack visibility](#r110--ten-rendering-changes-for-a-night-scene) and [R114 on keeping a boss visible during an approach](#r114--the-ride-toward-a-demon-boss).
+
+**Review scope and status.** Reviewed the caption, all ten upgrade labels and selected muted frames. The creator describes both versions as AI-made. The engine, prompt, underlying simulations and frame cost remain unverified. These are visual references and proposed tests. No gameplay changes were made.
 
 ## Marked thumbnails awaiting reel links
 

@@ -1,6 +1,6 @@
 # TMK Gaming · Reels by category
 
-**88 reels in 11 topics** · [1 reel to verify](#needs-verification) · [1 carousel](#carousel) · [24 creator profiles](#creator-profiles)
+**89 reels in 11 topics** · [1 reel to verify](#needs-verification) · [1 carousel](#carousel) · [24 creator profiles](#creator-profiles)
 
 Choose a topic, then tap a **title** to open Instagram or an **R number** to read the review and proposed game test. Each reel appears once, under its main use.
 
@@ -13,15 +13,15 @@ Choose a topic, then tap a **title** to open Instagram or an **R number** to rea
 | [Movement and aiming](#movement-and-aiming)<br>Planted feet, hand contact, strafing and aim | 8 |
 | [Animation and rigging](#animation-and-rigging)<br>Motion capture, skeletons, facial animation and transitions | 10 |
 | [Game art and props](#game-art-and-props)<br>Character models, textures, equipment and signs | 9 |
-| [Environments and lighting](#environments-and-lighting)<br>Level layouts, buildings, water, weather and shadows | 8 |
+| [Environments and lighting](#environments-and-lighting)<br>Level layouts, terrain, lighting, water and weather | 9 |
 | [Gameplay and co-op](#gameplay-and-co-op)<br>Shared goals, progression, traversal and interactions | 7 |
 | [Performance and physics](#performance-and-physics)<br>Crowds, collisions, navigation, rendering and Quest 3S | 5 |
 | [Sound design](#sound-design)<br>Footsteps and pickup sounds | 2 |
 | [AI and development tools](#ai-and-development-tools)<br>Codex, tool selection, debugging and prototypes | 10 |
 | [Playtesting and production](#playtesting-and-production)<br>Test plans, visual checks, bug reports and launch research | 5 |
-| **Categorized** | **88** |
+| **Categorized** | **89** |
 | [Needs verification](#needs-verification) | 1 |
-| **Total reel entries** | **89** |
+| **Total reel entries** | **90** |
 
 [Compare attacks by effect](game-reels.md#attack-effects-by-type) · [All sources in ID order](game-reels.md#reference-index)
 
@@ -115,6 +115,7 @@ Choose a topic, then tap a **title** to open Instagram or an **R number** to rea
 
 | Reel on Instagram | Game notes |
 | --- | --- |
+| [Ten upgrades for a canyon rally](https://www.instagram.com/reel/DhdY2G6Ki0l/)<br>`@botbuiltgoods` | [R115](game-reels.md#r115--ten-upgrades-for-a-canyon-rally) · Keep a Charger and a boss warning visible through dust, spray and debris. |
 | [Four Blender environment lessons](https://www.instagram.com/reel/DfFUstConIH/)<br>`@picsbymind` | [R16](game-reels.md#r16--four-blender-environment-and-atmosphere-lessons) · Study landscape layout, sky and atmospheric depth. |
 | [Buildify in Blender](https://www.instagram.com/reel/DgZWxwjRQCy/)<br>`@creative.3d.art` | [R14](game-reels.md#r14--buildify-procedural-buildings-in-blender) · Prototype modular buildings for a street corner. |
 | [WorldClaw environments](https://www.instagram.com/reel/DcZpxwhR7zG/)<br>`@mr.eflow` | [R26](game-reels.md#r26--worldclaw-and-editable-street-scenes) · Make the streetlamp, shopfront and sign separately editable. |
@@ -192,7 +193,7 @@ Choose a topic, then tap a **title** to open Instagram or an **R number** to rea
 
 ## Needs verification
 
-[R06](game-reels.md#r06--unresolved-screenshot-reference) · **27 November, 1:53 AM.** The screenshot leaves one letter in the URL unclear. The first reading was unavailable and the alternate reading led to an Instagram login page. The topic and creator remain unknown. This entry counts toward the 89 reel entries.
+[R06](game-reels.md#r06--unresolved-screenshot-reference) · **27 November, 1:53 AM.** The screenshot leaves one letter in the URL unclear. The first reading was unavailable and the alternate reading led to an Instagram login page. The topic and creator remain unknown. This entry counts toward the 90 reel entries.
 
 A separate [Blender tool thumbnail](game-reels.md#marked-thumbnails-awaiting-reel-links) has no source link and sits outside the numbered collection.
 
