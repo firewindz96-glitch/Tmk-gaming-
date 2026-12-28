@@ -1,10 +1,12 @@
 # Game Reel References
 
-Updated 27 December 2026 (Malaysia time)
+Updated 28 December 2026 (Malaysia time)
 
 **[Browse reels by category](reels-by-category.md)** · [Creator profiles by specialty](reels-by-category.md#creator-profiles) · [Attack effects by type](#attack-effects-by-type) · [Numerical index](#reference-index)
 
-The index contains **112 Instagram references** (88 reels, one carousel and 23 profiles). On 27 December we added [Solunar Studios on sword combat feedback](#r112--sword-combat-feedback-from-swing-to-impact), [Bellfall on game prop design](#r111--nine-passes-for-a-game-prop), [Nasim Bano on rendering a night scene](#r110--ten-rendering-changes-for-a-night-scene), [Mergestorm on humanoid rigs and attack transitions](#r109--humanoid-rigs-and-attack-transitions) and [Jeve Dynamics on active ragdoll reactions](#r108--active-ragdoll-hit-reactions-and-recovery). The [26 December review](#game-development-profiles-reviewed-on-26-december-2026) adds 12 creator profiles with checks for attack timing, enemy behavior and level design. On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. R06 remains the only unresolved URL among the numbered reel entries. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
+The index contains **114 Instagram references** (89 reels, one carousel and 24 profiles). On 28 December we added [six spell covers from Exu VFX](#r113--exu-vfx-and-blender-spell-effects) and [the ride toward a demon boss by @siliconstall](#r114--the-ride-toward-a-demon-boss).
+
+On 27 December we added [Solunar Studios on sword combat feedback](#r112--sword-combat-feedback-from-swing-to-impact), [Bellfall on game prop design](#r111--nine-passes-for-a-game-prop), [Nasim Bano on rendering a night scene](#r110--ten-rendering-changes-for-a-night-scene), [Mergestorm on humanoid rigs and attack transitions](#r109--humanoid-rigs-and-attack-transitions) and [Jeve Dynamics on active ragdoll reactions](#r108--active-ragdoll-hit-reactions-and-recovery). The [26 December review](#game-development-profiles-reviewed-on-26-december-2026) adds 12 creator profiles with checks for attack timing, enemy behavior and level design. On 22 December we reviewed [GameDevInspire and seven Unity reels](#r88--gamedevinspire-unity-studies) and [Porsuk Games and five Olive Shakers reels](#r82--porsuk-games-and-olive-shakers). See [attack effects by type](#attack-effects-by-type) for a quick comparison. R06 remains the only unresolved URL among the numbered reel entries. R58 is a profile supported by two public reels. R61–R68 are profiles reviewed from screenshots. The [21 December review](#developer-reels-reviewed-on-21-december-2026) includes 12 directly shared reels, 11 public finds and one reel identified from a screenshot. One additional [marked thumbnail](#marked-thumbnails-awaiting-reel-links) has game-development notes pending its original link.
 
 **Repository:** [firewindz96-glitch/Tmk-gaming-](https://github.com/firewindz96-glitch/Tmk-gaming-) · Guide: `docs/references/game-reels.md` · Codex guidance: [AGENTS.md](../../AGENTS.md).
 
@@ -136,6 +138,8 @@ Earlier plans describe a Unity game for Meta Quest and a "zombie 1" development 
 | R110 | [Ten rendering changes for a night scene](https://www.instagram.com/reel/DhZvqKGhVhd/) | Materials, lighting and weather | @aiuniqreate · Caption, selected frames and Three.js documentation | [Test wet ground and glow without hiding an attack warning](#r110--ten-rendering-changes-for-a-night-scene) |
 | R111 | [Nine passes for a game prop](https://www.instagram.com/reel/DhZnhlriG1-/) | 3D prop art and animation | @bellfallonline · Caption, on-screen labels and selected frames | [Check the Fire Wand’s shape, materials and charge cue](#r111--nine-passes-for-a-game-prop) |
 | R112 | [Sword combat feedback from swing to impact](https://www.instagram.com/reel/DhaETgAPWhC/) | Melee combat and hit confirmation | @solunar.studios · Caption, on-screen labels and selected frames | [Compare a Knight hit with a near miss on a phone](#r112--sword-combat-feedback-from-swing-to-impact) |
+| R113 | [Exu VFX](https://www.instagram.com/exu.vfx/) | Blender spell effects | @exu.vfx · Profile screenshot with six covers | [Match meteor warnings to the Fire Wand’s impact areas](#r113--exu-vfx-and-blender-spell-effects) |
+| R114 | [The ride toward a demon boss](https://www.instagram.com/reel/DhdW_P9hK93/) | Gameplay progression and boss reveals | @siliconstall · Caption, quest labels and selected frames | [Keep the Road Warden visible as scenery changes](#r114--the-ride-toward-a-demon-boss) |
 
 R02–R11 are organized from top to bottom in screenshot A, then the new messages in screenshot B. Repeated fragments at the top of B were deduplicated. R12–R43 were supplied as direct links. R44 was identified from a marked thumbnail on 8 December 2026. TMK supplied the individual post links for R45–R48. R45, R46 and R48 resolve markers 1, 2 and 6 respectively. R49 and R50 were supplied on 11 December 2026; R51–R54 were supplied on 12 December 2026; R55 was supplied on 14 December 2026; R56 and R57 were supplied on 16 December 2026. R58 is a profile supplied on 16 December 2026. R59 and R60 are reels supplied on 17 December 2026. R61–R68 come from nine screenshots supplied on 20 December 2026. R63 combines both YorusDevs views. R65 indexes the Piloto Studio profile previously linked from R44. Sharing parameters were removed. R35 keeps the selected carousel slide. All IDs are case-sensitive. An accessible page and caption do not establish that a complete tutorial was watched or its techniques tested.
 
@@ -877,7 +881,7 @@ Start with the effect you need. The links combine creator profiles with individu
 
 | Effect | What to look for | Guide entries |
 | --- | --- | --- |
-| Fire and explosions | Flash at contact, separated smoke puffs and a short scorch mark | [R63](#r63--yorusdevs-blast-effects-and-planted-feet) · [R67](#r67--walldoff-surface-hits-and-portals) · [R66](#r66--motion-by-krit-damage-feedback) |
+| Fire and explosions | Meteor warnings, a flash at contact, smoke puffs and a short scorch mark | [R113](#r113--exu-vfx-and-blender-spell-effects) · [R63](#r63--yorusdevs-blast-effects-and-planted-feet) · [R67](#r67--walldoff-surface-hits-and-portals) · [R66](#r66--motion-by-krit-damage-feedback) |
 | Lightning | Changing branches with a steady endpoint | [R38](#r38--anime-lightning-textures) · [R64](#r64--dotmoss-lightning-and-status-cues) · [R44](#r44--readable-wand-impacts-in-the-storm) · [R102](#r102--hady-studios-and-spell-timing) |
 | Ice and ground spikes | Spear, prison, frost shield, thorn wave and earth cracks | [R61](#r61--kue-labs-elemental-spell-shapes) · [R08](#r08--earth-spell-feedback-upgrades) · [R107](#r107--gabriel-aguiar-and-unity-attack-effects) |
 | Wind and tornadoes | Wind-up, funnel, ground radius and fading wisps | [R35](#r35--wind-meshes-for-the-shroud) · [R22](#r22--elemental-tornado-spell-animation) · [R68](#r68--hovl-studio-bursts-and-tornadoes) · [R61](#r61--kue-labs-elemental-spell-shapes) · [R107](#r107--gabriel-aguiar-and-unity-attack-effects) |
@@ -1451,6 +1455,43 @@ Record a grounded combo against one zombie, then repeat with the zombie just out
 See [R54 for checking weapon reach](#r54--spear-combo-poses) and [R80 for comparing recoil and hit stop](#r80--making-an-axe-hit-feel-heavy).
 
 **Review scope and status.** Reviewed the caption, on-screen labels and selected video frames. The two sound cues come from the labels. Playback was muted, so their sound and timing were not assessed. The Knight checks are proposed tests. No game code, assets or combat settings were changed.
+
+## R113 — Exu VFX and Blender spell effects
+
+[Exu VFX on Instagram](https://www.instagram.com/exu.vfx/) · @exu.vfx · Profile screenshot reviewed 28 December 2026
+
+The bio names Blender. The six covers below belong to one profile. Their descriptions identify what is visible in TMK’s screenshot. The last column gives possible uses in an original spell design.
+
+| Cover | Visible effect | What to try |
+| --- | --- | --- |
+| Top left | Three tilted rings with a bright, blade-like centre | Align the rings as a summon finishes charging. Keep the ground ring fixed so the player can see where it will appear. |
+| Top middle | A gold clock face surrounded by sparks | Use one moving hand to show how much time remains on a delayed spell. Check that the hand stays visible without the sparks. |
+| Top right | A translucent blue cube with bright cracks | Let the cracks spread just before a frozen enemy breaks free. Keep the enemy visible through the ice. |
+| Bottom left | A falling fireball above several red circles | Mark each meteor’s landing area separately. Flash only the circle that takes the hit. |
+| Bottom middle | An orange core inside a dark, root-like cage | Open the cage to expose the core when a charged spell is ready. Close it if the cast is cancelled. |
+| Bottom right | A teal feather touching a gold glyph | Let the glowing tip trace the last part of the glyph to signal that a rune is complete. |
+
+**Fire Wand test for Zombie 1.** For a Meteor Shower prototype, use the same centre and radius for each warning circle and its damage check. Show two nearby landing spots with staggered impacts. Place one target just inside the first circle and another just outside both. At phone size, a viewer should be able to tell which spot was hit and which is still dangerous. Compare the flashes with the hit log. Cancel the second meteor before it lands and check that its warning clears without a flash or damage. See [R27 for the Road Warden’s ground warning](#r27--a-ground-warning-for-the-road-wardens-stomp).
+
+**Review scope and status.** Instagram requested sign-in for the profile grid. The cover descriptions come from the screenshot. Individual reel links, animation timing and runtime cost remain unverified. These are proposed tests only.
+
+## R114 — The ride toward a demon boss
+
+[Watch the demon ride on Instagram](https://www.instagram.com/reel/DhdW_P9hK93/) · @siliconstall · Reviewed 28 December 2026
+
+**What changes along the ride.** The rider’s destination stays visible as the scenery gains detail. A distance counter and speed readout give the viewer two steady points of reference. The following moments are samples from the reel.
+
+| Distance shown | What is visible |
+| --- | --- |
+| 1,480 m | A blocky red demon stands beyond a brightly coloured road. |
+| 926 m | Armoured riders and flowering trees line the route. The blocky demon still towers over them. |
+| 589 m | A quest card calls attention to cloth simulation on the rider’s cape and banner. |
+| 212 m | Bright projectile trails cross the approach. The demon’s silhouette stands out against a fiery sky. |
+| 110 m | A much more detailed demon reaches over the route as the last quest card introduces inverse kinematics. |
+
+**Proposed test for Zombie 1.** Frame the Road Warden at the far end of a street. Record the same approach twice, first with simple scenery and then with cloth, embers and lighting added one layer at a time. Hide the distance counter and pause each version before the first stomp. Ask a viewer to point to the boss and the safe side of the warning ring. If sparks hide the ring or a banner covers the raised foot, adjust that layer and repeat. Keep the camera path, attack timing and damage unchanged. Compare [R84 on progression around one landmark](#r84--progression-around-one-landmark) and [R99 on boss warnings](#r99--rbstuds-and-boss-warnings).
+
+**Review scope and status.** Reviewed the caption, quest labels and selected muted frames. The caption frames the scene as an AI concept. The labels describe the intended effects. The engine, simulation methods and real-time performance remain unverified. The approach test is a proposal. No game code or assets changed.
 
 ## Marked thumbnails awaiting reel links
 

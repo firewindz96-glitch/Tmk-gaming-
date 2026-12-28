@@ -1,6 +1,6 @@
 # TMK Gaming · Reels by category
 
-**87 reels in 11 topics** · [1 reel to verify](#needs-verification) · [1 carousel](#carousel) · [23 creator profiles](#creator-profiles)
+**88 reels in 11 topics** · [1 reel to verify](#needs-verification) · [1 carousel](#carousel) · [24 creator profiles](#creator-profiles)
 
 Choose a topic, then tap a **title** to open Instagram or an **R number** to read the review and proposed game test. Each reel appears once, under its main use.
 
@@ -14,14 +14,14 @@ Choose a topic, then tap a **title** to open Instagram or an **R number** to rea
 | [Animation and rigging](#animation-and-rigging)<br>Motion capture, skeletons, facial animation and transitions | 10 |
 | [Game art and props](#game-art-and-props)<br>Character models, textures, equipment and signs | 9 |
 | [Environments and lighting](#environments-and-lighting)<br>Level layouts, buildings, water, weather and shadows | 8 |
-| [Gameplay and co-op](#gameplay-and-co-op)<br>Shared goals, progression, traversal and interactions | 6 |
+| [Gameplay and co-op](#gameplay-and-co-op)<br>Shared goals, progression, traversal and interactions | 7 |
 | [Performance and physics](#performance-and-physics)<br>Crowds, collisions, navigation, rendering and Quest 3S | 5 |
 | [Sound design](#sound-design)<br>Footsteps and pickup sounds | 2 |
 | [AI and development tools](#ai-and-development-tools)<br>Codex, tool selection, debugging and prototypes | 10 |
 | [Playtesting and production](#playtesting-and-production)<br>Test plans, visual checks, bug reports and launch research | 5 |
-| **Categorized** | **87** |
+| **Categorized** | **88** |
 | [Needs verification](#needs-verification) | 1 |
-| **Total reel entries** | **88** |
+| **Total reel entries** | **89** |
 
 [Compare attacks by effect](game-reels.md#attack-effects-by-type) · [All sources in ID order](game-reels.md#reference-index)
 
@@ -130,6 +130,7 @@ Choose a topic, then tap a **title** to open Instagram or an **R number** to rea
 
 | Reel on Instagram | Game notes |
 | --- | --- |
+| [The ride toward a demon boss](https://www.instagram.com/reel/DhdW_P9hK93/)<br>`@siliconstall` | [R114](game-reels.md#r114--the-ride-toward-a-demon-boss) · Keep the boss and the first attack warning visible as the scene gains detail. |
 | [Shared objectives](https://www.instagram.com/porsukgames/reel/DhJZ54fzdCg/)<br>`@porsukgames` | [R83](game-reels.md#r83--making-the-shared-goal-visible) · Show viewers where their triggered action took effect. |
 | [Landmark progression](https://www.instagram.com/porsukgames/reel/Dg1Es5_BSCc/)<br>`@porsukgames` | [R84](game-reels.md#r84--progression-around-one-landmark) · Make two upgrade stages distinct in the same arena. |
 | [Sharing the helicopter](https://www.instagram.com/porsukgames/reel/Dgyf6GUBhLZ/)<br>`@porsukgames` | [R85](game-reels.md#r85--sharing-the-helicopter) · Test two players claiming an object and one disconnecting. |
@@ -191,7 +192,7 @@ Choose a topic, then tap a **title** to open Instagram or an **R number** to rea
 
 ## Needs verification
 
-[R06](game-reels.md#r06--unresolved-screenshot-reference) · **27 November, 1:53 AM.** The screenshot leaves one letter in the URL unclear. The first reading was unavailable and the alternate reading led to an Instagram login page. The topic and creator remain unknown. This entry counts toward the 88 reel entries.
+[R06](game-reels.md#r06--unresolved-screenshot-reference) · **27 November, 1:53 AM.** The screenshot leaves one letter in the URL unclear. The first reading was unavailable and the alternate reading led to an Instagram login page. The topic and creator remain unknown. This entry counts toward the 89 reel entries.
 
 A separate [Blender tool thumbnail](game-reels.md#marked-thumbnails-awaiting-reel-links) has no source link and sits outside the numbered collection.
 
@@ -207,7 +208,7 @@ A separate [Blender tool thumbnail](game-reels.md#marked-thumbnails-awaiting-ree
 
 ## Creator profiles
 
-These 23 accounts are grouped by specialty and counted separately from individual reels. Open the R number for the review scope, including which studies relied on screenshots.
+These 24 accounts are grouped by specialty and counted separately from individual reels. Open the R number for the review scope, including which studies relied on screenshots.
 
 ### Spells and visual effects
 
@@ -225,6 +226,7 @@ These 23 accounts are grouped by specialty and counted separately from individua
 | [@playphantombyte](https://www.instagram.com/playphantombyte/) | [R104](game-reels.md#r104--phantombyte-and-spell-contrast) · Wand charges and void spells |
 | [@kyr.odev](https://www.instagram.com/kyr.odev/) | [R106](game-reels.md#r106--kyrodev-and-directed-attacks) · Roblox attack previews |
 | [@gabrielaguiarvfx](https://www.instagram.com/gabrielaguiarvfx/) | [R107](game-reels.md#r107--gabriel-aguiar-and-unity-attack-effects) · Unity ice, tornado and impact VFX |
+| [@exu.vfx](https://www.instagram.com/exu.vfx/) | [R113](game-reels.md#r113--exu-vfx-and-blender-spell-effects) · Blender spell rings, meteor warnings and charged cores |
 
 ### Combat and game feel
 
